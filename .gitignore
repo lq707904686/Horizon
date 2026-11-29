@@ -63,3 +63,7 @@ logs/*.log
 todo.txt
 .ruff_cache
 .pytest_cache
+
+# 后台实绩改放私有仓 renxing-actuals（2026-11-30 用户定）
+data/feedback_actuals.jsonl
+_actuals/

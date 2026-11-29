@@ -97,6 +97,24 @@ jobs:
           # BUG-1 根治：上面任一源 404/500 即失败退出；再验 9 个文件本地均非空
           for f in baidu toutiao weixin weibo douyin bilibili zhihu yicai huxiu_hot; do test -s "data/hotlists/$f.xml" || { echo "热榜文件缺失或为空: $f.xml"; exit 1; }; done
 
+      # 2026-11-30 用户定：后台实绩 feedback_actuals.jsonl 改放私有仓 renxing-actuals，
+      # 公开仓不再提交；这里用只读部署密钥拉下来拷进 data/。拉取失败不挡雷达
+      # （load_feedback / make_hotspots 缺文件时只是少了实绩诊断与同母题提示）。
+      - name: 拉取私有实绩（renxing-actuals）
+        continue-on-error: true
+        uses: actions/checkout@v6
+        with:
+          repository: lq707904686/renxing-actuals
+          ssh-key: ${{ secrets.ACTUALS_DEPLOY_KEY }}
+          path: _actuals
+          persist-credentials: false
+
+      - name: 实绩拷入 data/
+        continue-on-error: true
+        run: |
+          if [ -s _actuals/feedback_actuals.jsonl ]; then cp _actuals/feedback_actuals.jsonl data/; wc -l data/feedback_actuals.jsonl; else echo "私有实绩未拉到，本次跳过实绩诊断"; fi
+          rm -rf _actuals
+
       - name: 加载历史反馈加权（v1.8 反馈闭环）
         run: python tools/load_feedback.py --window 14 --log data/feedback_log.jsonl --prompt profiles/renxing/analysis.md
 
