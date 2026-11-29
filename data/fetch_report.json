@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 430,
+  "item_count": 410,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 362,
-      "duration_sec": 562.09
+      "item_count": 341,
+      "duration_sec": 67.04
     },
     {
       "source": "Google News",
       "status": "success",
       "item_count": 60,
-      "duration_sec": 9.5
+      "duration_sec": 8.95
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 8,
-      "duration_sec": 1.26
+      "item_count": 9,
+      "duration_sec": 1.14
     },
     {
       "source": "YouTube",
@@ -34,59 +34,27 @@
   "date": "2026-11-29",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 252,
-    "short_total": 360,
-    "filled_hotlist": 7,
-    "pool": 70,
-    "filled": 16,
+    "hotlist_short": 257,
+    "short_total": 352,
+    "filled_hotlist": 3,
+    "pool": 58,
+    "filled": 5,
     "pairs": [
       {
-        "hot": "中国空间站第九次在轨交接完成",
+        "hot": "河南一饮水工程成糊涂账",
         "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "title_cov": 0.333,
-        "body_cov": 0.583
-      },
-      {
-        "hot": "成毅马伯庸重温《两京十五日》",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "《两京十五日》火烧国本档案黄册库引争议，玄武湖景区：属于文学虚构",
-        "title_cov": 0.4,
-        "body_cov": 0.7
-      },
-      {
-        "hot": "经济日报：稳资本市场就是稳发展大局",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升，A股“政策底”已现",
-        "title_cov": 0.214,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "张凯丽删除92岁母亲肾摘除手术视频",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "演员张凯丽回应“92岁母亲接受肾移植手术”：胡说八道，系原肾摘除",
-        "title_cov": 0.615,
-        "body_cov": 0.692
-      },
-      {
-        "hot": "两京十五日史冠",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "《两京十五日》火烧国本档案黄册库引争议，玄武湖景区：属于文学虚构",
-        "title_cov": 0.667,
-        "body_cov": 0.667
-      },
-      {
-        "hot": "神23神24在轨交接",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "title_cov": 0.6,
+        "src": "中新网·社会",
+        "title": "财经调查丨饮水工程糊涂账 四个部门竟有四种说法",
+        "title_cov": 0.5,
         "body_cov": 0.6
+      },
+      {
+        "hot": "花2800万元建饮水工程却没水喝",
+        "hot_src": "微博热搜榜",
+        "src": "中新网·社会",
+        "title": "财经调查丨投资千万元饮水工程没通水！惠民饮水工程打水漂",
+        "title_cov": 0.364,
+        "body_cov": 0.455
       },
       {
         "hot": "国常会通稿首用“国家队”表述，哪些“增量政策”值得期待？",
@@ -97,78 +65,22 @@
         "body_cov": 0.6
       },
       {
-        "hot": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+        "hot": "上海口岸出入境人员数量突破4000万人次",
         "hot_src": "36氪最新文章",
-        "src": "36氪24小时热榜",
-        "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "src": "中新网·社会",
+        "title": "厦门口岸今年出入境旅客量破600万人次 台胞同比增超25%",
+        "title_cov": 0.333,
+        "body_cov": 0.667
       },
       {
-        "hot": "河南省首个“量超智融合计算系统”上线国家超算互联网",
+        "hot": "今年以来厦门口岸出入境旅客量突破600万人次",
         "hot_src": "36氪最新文章",
-        "src": "财联社电报",
-        "title": "河南省首个“量超智融合计算系统”上线国家超算互联网",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "hot_src": "36氪最新文章",
-        "src": "澎湃·热闻",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "神舟二十三号和神舟二十四号航天员在轨交接仪式开始",
-        "hot_src": "36氪最新文章",
-        "src": "澎湃·热闻",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "title_cov": 0.75,
-        "body_cov": 0.85
-      },
-      {
-        "hot": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行 - 新浪财经",
-        "hot_src": "google_news",
         "src": "中新网·社会",
-        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
-        "title_cov": 0.889,
-        "body_cov": 0.889
-      },
-      {
-        "hot": "宁德市第二届“宁聚英才 智汇闽东”乡村创业大赛决赛举行 - 东南网",
-        "hot_src": "google_news",
-        "src": "中新网·社会",
-        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
-        "title_cov": 0.545,
-        "body_cov": 0.909
-      },
-      {
-        "hot": "“南客北上”，“冰雪+”释放消费热动能 - h.xinhuaxmt.com",
-        "hot_src": "google_news",
-        "src": "中新网·社会",
-        "title": "“南客北上”，“冰雪+”释放消费热动能",
-        "title_cov": 0.833,
-        "body_cov": 0.833
-      },
-      {
-        "hot": "广西北海全域文旅消费地图上线 百万消费券同步投放 - 中国新闻网",
-        "hot_src": "google_news",
-        "src": "中新网·社会",
-        "title": "广西北海全域文旅消费地图上线 百万消费券同步投放",
-        "title_cov": 0.87,
-        "body_cov": 0.913
-      },
-      {
-        "hot": "江西省第二届高层次人才创新创业大赛决赛举办 - 央广网",
-        "hot_src": "google_news",
-        "src": "中新网·社会",
-        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
-        "title_cov": 0.364,
-        "body_cov": 0.455
+        "title": "厦门口岸今年出入境旅客量破600万人次 台胞同比增超25%",
+        "title_cov": 0.667,
+        "body_cov": 0.944
       }
     ]
   },
-  "analyzed": 430
+  "analyzed": 410
 }
