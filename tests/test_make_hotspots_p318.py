@@ -344,6 +344,9 @@ def test_column_zero_alerts_written_to_summary_and_record(
             "count_ge_7": 1, "count_ge_5": 1, "bands": {},
             "per_source": {"虎嗅": 1},
             "per_column": _per_column(selected),
+            # ★2026-11-29 三条线：零入选告警改看 per_line（per_column 照记、只观测）
+            "per_line": {"职场里的人性": {"selected": 1}, "生活里的人性": {"selected": 0},
+                         "人情和过日子": {"selected": 0}, "其他": {"selected": 0}},
         })
     (tmp_path / "score_distribution.json").write_text(
         json.dumps(history), encoding="utf-8")
@@ -362,9 +365,11 @@ def test_column_zero_alerts_written_to_summary_and_record(
     record = json.loads(
         (tmp_path / "score_distribution.json").read_text(encoding="utf-8")
     )["records"][-1]
-    assert "做生意" in record["column_zero_alerts"]
+    assert "人情和过日子" in record["column_zero_alerts"]
+    assert "职场里的人性" not in record["column_zero_alerts"]
+    assert "per_column" in record and "per_line" in record
     summary = summary_path.read_text(encoding="utf-8")
-    assert "做生意" in summary
+    assert "人情和过日子" in summary
     assert "栏目告警" in summary
 
 

@@ -66,6 +66,38 @@ MAX_PER_ITEM = 3     # 每个条目最多保留的选题数 (取块内前 N 行)
 #       fallback_capped_sections），话题数仍受 MAX_PER_ITEM 约束，最多 3 条。
 SOURCE_QUOTA_WARN_PCT = 0.40  # 单源占比告警线（入选话题 / ≥7.0 条目任一超线即 WARN）
 COLUMNS_5 = ("看职场", "带队伍", "做生意", "做销售", "去创业", "过日子")   # ★2026-11-24：长文仓 2026-11-07 起 6 栏，雷达漏了过日子（名字沿用 COLUMNS_5 保兼容）
+# ★2026-11-29 栏目三条线（用户 10:52 拍板）：sets 增 line_3（职场里的人性/生活里的人性/人情和过日子），
+#   由 category_5（6 栏，模型给的子标签，保留不动）+ 题面经 tools/column_lines.py 判出；分布记录增 per_line，
+#   零入选告警改看三条线（per_column 照旧记录，只观测不告警）。线配置源 = 长文仓 标签词表.json，
+#   雷达侧读 tools/line_vocab_mirror.json（自动生成，勿手改）。human_weight 不动。
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    import column_lines as CL  # noqa: E402
+    LINES_3 = tuple(v["name"] for v in CL.lines().values())
+except Exception:  # noqa: BLE001
+    CL, LINES_3 = None, ("职场里的人性", "生活里的人性", "人情和过日子")
+
+
+def line_of_set(category, topic, extra_text=""):
+    """6 栏 category_5 + 题面 → 三条线线名；判不出返回 None。"""
+    if CL is None:
+        return None
+    try:
+        return CL.line_name(CL.line_of(category or "", topic or "", extra_text or "")) or None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def line_stats(sets):
+    """三条线入选统计：{线名: {"selected": n}}，判不出的归「其他」。"""
+    stats = {c: {"selected": 0} for c in LINES_3}
+    stats["其他"] = {"selected": 0}
+    for s in sets:
+        key = s.get("line_3") if isinstance(s, dict) else None
+        stats[key if key in stats else "其他"]["selected"] += 1
+    return stats
+
+
 COLUMN_ZERO_ALERT_DAYS = 3    # 某栏目连续多日（默认 3 日，含当日）入选为 0 即告警
 
 HOTSPOTS_RX = re.compile(r"```hotspots\s*\n(.*?)```", re.S)
@@ -450,7 +482,8 @@ def _write_step_summary_alerts(column_alerts, quota_record):
         pass
 
 
-def column_zero_alerts(records, days=COLUMN_ZERO_ALERT_DAYS, today=None):
+def column_zero_alerts(records, days=COLUMN_ZERO_ALERT_DAYS, today=None,
+                       key="per_column", cols=None):
     """栏目连续零入选告警：返回 [栏目, ...]。
 
     只看以 today 结尾的连续自然日：某栏目在最近 days 天（含当日）每天
@@ -461,7 +494,7 @@ def column_zero_alerts(records, days=COLUMN_ZERO_ALERT_DAYS, today=None):
         today = datetime.date.today()
     by_date = {}
     for r in records:
-        per_column = r.get("per_column")
+        per_column = r.get(key)
         if not isinstance(per_column, dict):
             continue
         try:
@@ -470,7 +503,7 @@ def column_zero_alerts(records, days=COLUMN_ZERO_ALERT_DAYS, today=None):
             continue
         by_date[d] = per_column
     alerts = []
-    for col in COLUMNS_5:
+    for col in (cols if cols is not None else COLUMNS_5):
         run = 0
         for i in range(days):
             day = today - datetime.timedelta(days=i)
@@ -568,6 +601,7 @@ def filter_topics(scored):
             "video_feasibility": feas,
             "video_feasibility_reason": feas_reason,
             "category_5": category,
+            "line_3": line_of_set(category, topic),
             "source": source,
             "source_url": url,
             "source_name": source,
@@ -667,6 +701,7 @@ def main():
     scored = []
     guard_decision, guard_src = None, None  # v3 L8
     column_record = None  # P315 R5：五栏目分流统计（仅正常过滤分支产出）
+    line_record = None    # ★2026-11-29 三条线入选统计（per_line）
     quota_record = None   # P315 R4：入选话题来源占比 + 超线告警清单
     if not files:
         print("未找到简报文件, hotspots.json 写空 topics", file=sys.stderr)
@@ -739,6 +774,9 @@ def main():
             }
             # ★ P315 R5：五栏目分流统计（当日入选数 / ≥7.0 数）。
             column_record = column_stats(scored, sets)
+            line_record = line_stats(sets)
+            for _ln in list(LINES_3) + ["其他"]:
+                print(f"三条线分流（{_ln}）: 入选 {line_record[_ln]['selected']} 个话题")
             for _col in list(COLUMNS_5) + ["其他"]:
                 _cs = column_record[_col]
                 print(f"栏目分流（{_col}）: 简报 {_cs['items']} 条、"
@@ -885,6 +923,8 @@ def main():
             record["source_quota_warn"] = quota_record["source_quota_warn"]
         if column_record is not None:
             record["per_column"] = column_record
+        if line_record is not None:
+            record["per_line"] = line_record
         # P318-8：栏目连续零入选告警进当日分布记录（column_zero_alerts），
         # 并写 job summary。先算后写：keep-best 可能留旧记录，告警按
         # 本轮视角算，不等落盘后再读。
@@ -898,6 +938,8 @@ def main():
                 column_alerts = column_zero_alerts(
                     _read_history_records(dist_path) + [record],
                     today=_alert_day,
+                    key="per_line" if line_record is not None else "per_column",
+                    cols=LINES_3 if line_record is not None else None,
                 )
                 if column_alerts:
                     record["column_zero_alerts"] = column_alerts
