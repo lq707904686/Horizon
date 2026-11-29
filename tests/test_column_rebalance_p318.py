@@ -24,6 +24,14 @@ from src.models import (
     SourceType,
 )
 from src.orchestrator import HorizonOrchestrator
+import pytest
+
+
+@pytest.fixture(autouse=True)
+def _legacy_quota_mode(monkeypatch):
+    """2026-11-29 P1-3：软配额默认关（HORIZON_COLUMN_QUOTA=off）；本文件测的是旧 6 栏
+    逻辑本身，显式切到 legacy。三条线模式与默认关见 test_line_quota_p13.py。"""
+    monkeypatch.setenv("HORIZON_COLUMN_QUOTA", "legacy")
 
 
 def _make_item(item_id, score, video_score, category_5, *,

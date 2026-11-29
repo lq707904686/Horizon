@@ -828,7 +828,7 @@ def main():
     today = datetime.date.today().isoformat()
     note = ("由爆款雷达每日简报自动抽取, 供 v3.4.6 阶段3.5 gen_viral_content 使用。"
             "已按条目分数硬过滤 (低于 min_score 的条目不进), 使用前请人工过一遍: "
-            "只选用与人性/商业判断主题真实相关的话题, 不硬蹭无关热点。"
+            "只选用与人性（三条线）主题真实相关的话题, 不硬蹭无关热点。"
             "Set 规则：同一话题的文章+视频构成一个 Set；文章线按 score 挑，"
             "视频线只拍 video_score >= 7 的话题；video_score 为 null 表示"
             " radar run 未输出，由助理按 rubric 补评后再定拍不拍。"

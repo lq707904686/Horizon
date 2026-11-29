@@ -1310,6 +1310,156 @@ class HorizonOrchestrator:
         score = getattr(analysis, "score", None) if analysis else None
         return int(score) if isinstance(score, (int, float)) else None
 
+    # ---- 2026-11-29 P1-3：三条线软配额（开关 HORIZON_COLUMN_QUOTA，默认 off） ----
+    _LINE_FALLBACK = {
+        "看职场": "line_work", "带队伍": "line_work", "做销售": "line_work",
+        "去创业": "line_work", "做生意": "line_life", "过日子": "line_kin",
+    }
+    _MAIN_LINES = ("line_work", "line_life")
+    _SIDE_LINE = "line_kin"
+    _SIDE_LINE_MAX = 1          # 单日跑内附线最多 1 条入选（每 7 天 ≤2 由流水线管）
+    _PROTECT_SCORE = 8.0        # ≥8.0 永不砍：这一档的题不被换出
+
+    @staticmethod
+    def _column_quota_mode() -> str:
+        import os
+        mode = (os.environ.get("HORIZON_COLUMN_QUOTA") or "off").strip().lower()
+        return mode if mode in ("off", "line", "legacy") else "off"
+
+    @classmethod
+    def _line_mod(cls):
+        """惰性加载 tools/column_lines.py（三仓字节一致的唯一判线入口）；失败返回 None。"""
+        if "_column_lines_mod" in cls.__dict__:
+            return cls.__dict__["_column_lines_mod"]
+        mod = None
+        try:
+            import importlib.util
+            path = Path(__file__).resolve().parents[1] / "tools" / "column_lines.py"
+            spec = importlib.util.spec_from_file_location("_horizon_column_lines", path)
+            if spec and spec.loader:
+                mod = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(mod)
+        except Exception:  # noqa: BLE001 - 判线模块坏了就用内置映射
+            mod = None
+        cls._column_lines_mod = mod
+        return mod
+
+    def _line_key(self, item: ContentItem):
+        """三条线键：category_5 首项 + 标题经 column_lines.line_of 判线（与 hotspots 的 line_3
+        同一判法）；无 category_5 时返回 None（不参与配额）。"""
+        analysis = item.processing.analysis if item.processing else None
+        cats = getattr(analysis, "category_5", None) if analysis else None
+        if not cats:
+            return None
+        cat = cats[0]
+        mod = self._line_mod()
+        if mod is not None:
+            try:
+                return mod.line_of(cat, item.title or "", "")
+            except Exception:  # noqa: BLE001
+                pass
+        return self._LINE_FALLBACK.get(cat)
+
+    @staticmethod
+    def _item_score(item: ContentItem) -> float:
+        analysis = item.processing.analysis if item.processing else None
+        score = getattr(analysis, "score", None) if analysis else None
+        return score if isinstance(score, (int, float)) else -1.0
+
+    def _rebalance_lines(self, selected, unselected, group_key_fn, *, log=True):
+        """P1-3：三条线软配额（HORIZON_COLUMN_QUOTA=line 时启用）。
+
+        1) 附线（人情和过日子）最多 1 条：超出的附线条目（保留分最高的那条；其余按
+           video_score 低者先出）换成同分档、非附线的未入选条目（video_score 高者先补）。
+        2) 主线：单条主线 >60% 且另一条主线零入选时，超额条目换成另一主线的同分档条目。
+        共同约束：score ≥8.0 的条目永不换出；已入选事件的 follow_up 不当补位；同分档无
+        可换条目就不换（digest 不缩水）；少于 5 条不触发。返回 (new_selected, swaps)。
+        """
+        if len(selected) < 5:
+            return selected, 0
+        selected = list(selected)
+        pool = list(unselected)
+        swaps = 0
+
+        def groups_of(sel):
+            return {
+                (it.metadata or {}).get("event_group")
+                for it, _ in sel
+                if (it.metadata or {}).get("event_group")
+            }
+
+        def pick(out_item, accept):
+            band = self._score_band(out_item)
+            sel_groups = groups_of(selected)
+            cands = []
+            for cand in pool:
+                if self._score_band(cand) != band or not accept(self._line_key(cand)):
+                    continue
+                g = (cand.metadata or {}).get("event_group")
+                if g and g in sel_groups and (cand.metadata or {}).get("event_relation") == "follow_up":
+                    continue
+                cands.append(cand)
+            if not cands:
+                return None
+            cands.sort(key=lambda c: (-self._video_score_for_rank(c), -self._item_score(c)))
+            return cands[0]
+
+        def swap(pos, in_item, why):
+            nonlocal swaps
+            out_item = selected[pos][0]
+            pool.remove(in_item)
+            pool.append(out_item)
+            selected[pos] = (in_item, group_key_fn(in_item))
+            swaps += 1
+            if log:
+                self.console.print(
+                    f"      {self.icons['balance']} 三条线软配额（{why}）："
+                    f"换出 {out_item.title[:24]}（{self._line_key(out_item)}，"
+                    f"video {self._video_score_for_rank(out_item):g}），"
+                    f"换入 {in_item.title[:24]}（{self._line_key(in_item)}，"
+                    f"video {self._video_score_for_rank(in_item):g}，同 {self._score_band(out_item)} 分档）"
+                )
+
+        # 1) 附线上限
+        side = [i for i, (it, _) in enumerate(selected) if self._line_key(it) == self._SIDE_LINE]
+        if len(side) > self._SIDE_LINE_MAX:
+            side.sort(key=lambda i: (-self._item_score(selected[i][0]),
+                                     -self._video_score_for_rank(selected[i][0])))
+            excess = side[self._SIDE_LINE_MAX:]
+            excess.sort(key=lambda i: (self._video_score_for_rank(selected[i][0]),
+                                       self._item_score(selected[i][0])))
+            for pos in excess:
+                if self._item_score(selected[pos][0]) >= self._PROTECT_SCORE:
+                    continue
+                in_item = pick(selected[pos][0],
+                               lambda k: k is not None and k != self._SIDE_LINE)
+                if in_item is not None:
+                    swap(pos, in_item, "附线单日最多 1 条")
+
+        # 2) 主线：一条独大且另一条零入选
+        keys = [self._line_key(it) for it, _ in selected]
+        counts = {k: keys.count(k) for k in self._MAIN_LINES}
+        for dom in self._MAIN_LINES:
+            other = [k for k in self._MAIN_LINES if k != dom][0]
+            if counts[dom] <= 0.6 * len(selected) or counts[other] != 0:
+                continue
+            excess = counts[dom] - int(0.6 * len(selected))
+            positions = [i for i, (it, _) in enumerate(selected) if self._line_key(it) == dom]
+            positions.sort(key=lambda i: (self._video_score_for_rank(selected[i][0]),
+                                          self._item_score(selected[i][0])))
+            for pos in positions:
+                if excess <= 0:
+                    break
+                if self._item_score(selected[pos][0]) >= self._PROTECT_SCORE:
+                    continue
+                in_item = pick(selected[pos][0], lambda k, o=other: k == o)
+                if in_item is None:
+                    continue
+                swap(pos, in_item, f"{dom} 独大、{other} 零入选")
+                excess -= 1
+                break  # 另一主线已非零入选：只补 1 条，余下按分数
+        return selected, swaps
+
     def _rebalance_columns(self, selected, unselected, group_key_fn, *, log=True):
         """P319-3：栏目配额软 enforcement。
 
@@ -1498,14 +1648,24 @@ class HorizonOrchestrator:
         # follow_up 不得当凑数补位）。未入选的候选即补位池。
         selected_ids = {id(item) for item, _ in selected}
         unselected = [it for it in sorted_items if id(it) not in selected_ids]
-        selected, rebalanced_count = self._rebalance_columns(
-            selected,
-            unselected,
-            lambda it: self._digest_group_key(
-                it, category_to_group, default_group
-            ),
-            log=log,
+        # 2026-11-29 P1-3：栏目改三条线后，旧 6 栏软配额会按旧栏目换题（11-29 日志：
+        # 「过日子」超额换入「带队伍」），与三条线口径冲突，且同分档换题可能把 ≥8.0 题换出简报
+        # （违反「≥8.0 永不砍」）。开关 HORIZON_COLUMN_QUOTA：off（默认，关）/ line（三条线：
+        # 附线最多 1 条、主线单线 >60% 且另一主线零入选时同分档换入、≥8.0 不换出）/ legacy（旧 6 栏）。
+        quota_mode = self._column_quota_mode()
+        _group_fn = lambda it: self._digest_group_key(  # noqa: E731
+            it, category_to_group, default_group
         )
+        if quota_mode == "legacy":
+            selected, rebalanced_count = self._rebalance_columns(
+                selected, unselected, _group_fn, log=log,
+            )
+        elif quota_mode == "line":
+            selected, rebalanced_count = self._rebalance_lines(
+                selected, unselected, _group_fn, log=log,
+            )
+        else:
+            rebalanced_count = 0
         # 换入换出后按分数重排，保持 digest 的分数降序。
         selected.sort(
             key=lambda pair: (
