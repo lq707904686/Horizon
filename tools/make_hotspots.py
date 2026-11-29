@@ -841,6 +841,22 @@ def main():
     except Exception as _exc:  # noqa: BLE001 - IP 契合是并列观测，不能拦主流程
         print(f"警告: IP 契合计算失败 ({_exc})，hotspots 分数与过滤不受影响", file=sys.stderr)
 
+    # ★ 人/处境/两难 加权进主分 + 视频专用标记（2026-11-29 人性化改造，用户「就是这个味，按这个改流水线」）：
+    #   7.0 硬过滤之后才加（≤+0.5，score_model 保留模型原分），纯政策/关税/财报/行业数据题标 longform_ok=false。
+    #   必须在 radar_v4 打标之后（读 topic_type）；HORIZON_HUMAN_WEIGHT=off 可关；失败只告警、分数保持原样。
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import human_weight as _hw
+        _hw_md = ""
+        if files:
+            with open(latest, encoding="utf-8") as _f:
+                _hw_md = _unescape(_f.read())
+        _hw.annotate_sets(sets, _hw_md)
+        print("人/处境加权：" + "、".join(f"{x['topic']}={x.get('score_model')}→{x.get('score')}"
+                                       + ("（视频专用）" if x.get("longform_ok") is False else "") for x in sets))
+    except Exception as _exc:  # noqa: BLE001 - 加权失败不能拦主流程
+        print(f"警告: 人/处境加权失败 ({_exc})，hotspots 保持模型原分", file=sys.stderr)
+
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
