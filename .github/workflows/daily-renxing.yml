@@ -7,7 +7,52 @@ on:
   workflow_dispatch:      # 允许手动触发（Actions 页面点 Run workflow）
 
 jobs:
+  # P1-4（2026-11-29 审计 P1-1「一天两跑」）：定时跑每天被 GitHub 延迟到北京 11:35–14:51，
+  # 早报其实由看门狗凌晨 dispatch 补跑产出；中午这次定时跑再跑一遍会覆盖当天
+  # hotspots.json 与简报。现在：event == schedule 时先判「北京当天简报已存在」
+  # （tools/brief_exists.py：最新 main 上 hotspots.json 的 date == 北京今天且 topics 非空）
+  # → 已存在则下面的雷达 job 整个跳过（不抓、不跑、不提交），本次运行仍记为成功。
+  # workflow_dispatch（看门狗补跑 / 手动重跑）不做此判定，照跑。
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # 与雷达 job 同一并发组：夜间补跑还在跑时，本判定排队等它跑完再看，不会抢先误判「不存在」。
+    concurrency:
+      group: renxing-daily
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: 定时跑防重：北京当天简报已存在即跳过
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "触发方式 ${{ github.event_name }}：不做防重判定，照跑"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # checkout 拿到的是触发时刻的 SHA（定时触发会被延迟数小时），必须读最新 main
+          HS="$RUNNER_TEMP/hotspots_main.json"
+          if git fetch -q --depth=1 origin main; then
+            git show FETCH_HEAD:hotspots.json > "$HS" || rm -f "$HS"
+          fi
+          # 读不到 / 判定出错一律按「不存在」→ 照跑（宁可多跑，不让当天没简报）
+          if python3 tools/brief_exists.py --hotspots "$HS"; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "## 定时跑跳过：北京当天简报已存在（看门狗凌晨已补跑），不覆盖" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   daily-radar:
+    needs: gate
+    # !cancelled()：判定 job 本身出错（如 checkout 失败）时 skip 为空 → 照跑，不让当天没简报
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 360
     concurrency:
@@ -59,9 +104,7 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           NVIDIA_BUILD_API_KEY: ${{ secrets.NVIDIA_BUILD_API_KEY }}
-          LIGHTVELA_API_KEY: ${{ secrets.LIGHTVELA_API_KEY }}
           LV_GATEWAY_KEY: ${{ secrets.LV_GATEWAY_KEY }}
-          RUNINFRA_API_KEY: ${{ secrets.RUNINFRA_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: uv run horizon --hours 24
 

@@ -3,8 +3,9 @@ name: 雷达补跑检查
 # 背景 (2026-11-04):
 #   雷达主 workflow (daily-renxing.yml) 定在 23:00 UTC (北京时间 07:00),
 #   但 GitHub 调度经常延迟 2-5 小时, 10-27 还整次跳过。
-#   本 workflow 每天 13:00 (北京时间) 检查一次: 12 小时内没有成功的雷达运行
-#   就自动触发一次补跑, 避免当天无内容。
+#   本 workflow 每天 13:00 / 18:00 / 03:00 (北京时间) 检查: 北京当天简报 (hotspots.json
+#   的 date) 还不存在就自动触发一次补跑, 避免当天无内容 (2026-11-29 P1-4 起; 旧判据是
+#   "12 小时内没有成功运行")。
 # 为什么定在 13:00 而不是早上:
 #   延迟的定时任务实测最晚在 11:53 (北京时间) 启动, 13:00 检查时它若存在
 #   一定已被看到, 不会重复触发; 只有真正被跳过的日子才补跑。
@@ -20,6 +21,10 @@ on:
     # 18:00 再查一次，失败即补跑，成功或在跑则跳过（逻辑与 13:00 相同）。
     - cron: '0 5 * * *'
     - cron: '0 10 * * *'
+    # 2026-11-29 P1-4 加第三查：19:00 UTC = 北京时间 03:00，明确的凌晨触发源——
+    # 北京当天简报还不存在就 dispatch，早报（07:10 流水线）不再靠 GitHub 把 18:00 那查
+    # 延迟到凌晨才碰巧成立。
+    - cron: '0 19 * * *'
   workflow_dispatch:  # 手动测试用
 
 jobs:
@@ -28,38 +33,42 @@ jobs:
     permissions:
       actions: write  # P317：旧版 actions 写了两次（重复键，严格解析直接失败，30+ 次全败）；
         # 只留 write：gh run list（读）与 gh workflow run（写）都要它，write 已含读权限
+      contents: read  # P1-4：checkout 取 tools/brief_exists.py 与最新 hotspots.json
     steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
       - name: 检查并补跑
         env:
           GH_TOKEN: ${{ github.token }}
-          # 必须显式指定仓库：本 job 不 checkout，gh 否则报
-          # "not a git repository"（2026-11-06 两次 push 运行都因此失败）
+          # 必须显式指定仓库：gh 否则可能按 checkout 的 remote 猜仓库
+          # （2026-11-06 两次 push 运行都因没 checkout 报 "not a git repository"）
           GH_REPO: lq707904686/Horizon
+        # P1-4（2026-11-29）：判据从「12 小时内没有成功运行」改成「北京当天简报不存在就补」。
+        # 旧判据靠 GitHub 把 18:00 那查延迟 7–12 小时才每天成立（准点时距中午定时跑只有
+        # 3–6 小时，<12h 不补，凌晨版就出不来）。daily-renxing 的定时跑现在也用同一个
+        # tools/brief_exists.py 判定：当天已存在就跳过，不再覆盖凌晨版。
         run: |
           set -e
           RUN_JSON=$(gh run list --workflow daily-renxing.yml --limit 1 \
             --json status,conclusion,createdAt,event)
           echo "最新运行记录: $RUN_JSON"
           COUNT=$(echo "$RUN_JSON" | jq 'length')
-          if [ "$COUNT" -eq 0 ]; then
-            echo "雷达从未运行过, 触发补跑"
-            gh workflow run daily-renxing.yml
+          if [ "$COUNT" -gt 0 ]; then
+            STATUS=$(echo "$RUN_JSON" | jq -r '.[0].status')
+            if [ "$STATUS" != "completed" ]; then
+              echo "雷达正在运行或排队中 (status=$STATUS), 不补跑"
+              exit 0
+            fi
+          fi
+          # checkout 拿到的是触发时刻的 SHA（看门狗常被延迟数小时），读最新 main 上的 hotspots.json
+          HS="$RUNNER_TEMP/hotspots_main.json"
+          if git fetch -q --depth=1 origin main; then
+            git show FETCH_HEAD:hotspots.json > "$HS" || rm -f "$HS"
+          fi
+          if python3 tools/brief_exists.py --hotspots "$HS"; then
+            echo "北京当天简报已存在, 不补跑"
             exit 0
           fi
-          STATUS=$(echo "$RUN_JSON" | jq -r '.[0].status')
-          CONCLUSION=$(echo "$RUN_JSON" | jq -r '.[0].conclusion')
-          CREATED=$(echo "$RUN_JSON" | jq -r '.[0].createdAt')
-          if [ "$STATUS" != "completed" ]; then
-            echo "雷达正在运行或排队中 (status=$STATUS), 不补跑"
-            exit 0
-          fi
-          NOW=$(date -u +%s)
-          TS=$(date -u -d "$CREATED" +%s)
-          AGE_HOURS=$(( (NOW - TS) / 3600 ))
-          echo "最新一次雷达运行: $CREATED (约 ${AGE_HOURS} 小时前), 结论: $CONCLUSION"
-          if [ "$CONCLUSION" = "success" ] && [ "$AGE_HOURS" -lt 12 ]; then
-            echo "12 小时内已有成功运行, 不补跑"
-            exit 0
-          fi
-          echo "12 小时内无成功运行, 触发补跑"
+          echo "北京当天简报不存在, 触发补跑"
           gh workflow run daily-renxing.yml
