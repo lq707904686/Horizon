@@ -1238,69 +1238,80 @@
     {
       "date": "2026-11-29",
       "total_items": 15,
-      "candidate_pool_total": 419,
+      "candidate_pool_total": 430,
       "max_score": 8.25,
-      "count_ge_7": 3,
+      "count_ge_7": 5,
       "count_ge_5": 15,
       "bands": {
         "below_5": 0,
-        "5.0-5.9": 4,
+        "5.0-5.9": 2,
         "6.0-6.9": 8,
-        "7.0-7.9": 2,
+        "7.0-7.9": 4,
         "8.0+": 1
       },
       "funnel": {
-        "fetched": 419,
-        "analyzed": 419,
+        "fetched": 430,
+        "analyzed": 430,
         "ge_5": 15,
-        "ge_7": 3
+        "ge_7": 5
       },
       "opening_types": {
-        "热点": 9,
-        "真实案例": 4,
-        "反常识": 1,
-        "其他": 1
+        "真实案例": 7,
+        "热点": 5,
+        "反常识": 3
       },
       "per_source_unit": "条目数（简报内带分条目，按条目计）",
       "per_source": {
-        "澎湃": 6,
-        "36氪24小时热榜": 4,
-        "虎嗅": 3,
-        "贴吧搜索": 1,
-        "中新网": 1
+        "澎湃": 3,
+        "贴吧搜索": 3,
+        "中新网": 2,
+        "36氪24小时热榜": 2,
+        "虎嗅": 2,
+        "知乎热榜": 2,
+        "湖北日报传媒集团": 1
       },
       "kept_source_shares": [
         {
-          "source": "澎湃",
+          "source": "中新网",
           "count": 6,
-          "share": 0.6667,
+          "share": 0.4,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "36氪24小时热榜",
+          "count": 3,
+          "share": 0.2,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "澎湃",
+          "count": 3,
+          "share": 0.2,
           "unit": "话题数（入选 hotspots 话题，按话题计）"
         },
         {
           "source": "贴吧搜索",
           "count": 3,
-          "share": 0.3333,
+          "share": 0.2,
           "unit": "话题数（入选 hotspots 话题，按话题计）"
         }
       ],
-      "source_quota_warn": [
-        "澎湃"
-      ],
+      "source_quota_warn": [],
       "per_column": {
         "看职场": {
-          "items": 4,
+          "items": 1,
           "ge_7": 0,
           "selected": 0
         },
         "带队伍": {
-          "items": 0,
+          "items": 1,
           "ge_7": 0,
           "selected": 0
         },
         "做生意": {
-          "items": 2,
-          "ge_7": 0,
-          "selected": 0
+          "items": 3,
+          "ge_7": 1,
+          "selected": 3
         },
         "做销售": {
           "items": 0,
@@ -1313,14 +1324,14 @@
           "selected": 0
         },
         "过日子": {
-          "items": 8,
-          "ge_7": 2,
-          "selected": 6
+          "items": 10,
+          "ge_7": 4,
+          "selected": 12
         },
         "其他": {
-          "items": 1,
-          "ge_7": 1,
-          "selected": 3
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
         }
       },
       "column_zero_alerts": [
@@ -1513,13 +1524,28 @@
           },
           "pub": null,
           "published_source": "git:gh-pages（当天无已发布版）"
+        },
+        {
+          "at": "2026-11-29T13:03:29",
+          "action": "overwrite",
+          "new": {
+            "items": 15,
+            "ge7": 5,
+            "max": 8.25
+          },
+          "pub": {
+            "items": 15,
+            "ge7": 3,
+            "max": 8.25
+          },
+          "published_source": "git:gh-pages"
         }
       ],
-      "generations": 1,
-      "overwrites": 0,
+      "generations": 2,
+      "overwrites": 1,
       "kept": 0,
-      "version": 1,
-      "final_ge7": 3,
+      "version": 2,
+      "final_ge7": 5,
       "final_max": 8.25,
       "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
     }

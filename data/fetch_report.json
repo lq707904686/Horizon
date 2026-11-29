@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 419,
+  "item_count": 430,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 349,
-      "duration_sec": 149.67
+      "item_count": 362,
+      "duration_sec": 562.09
     },
     {
       "source": "Google News",
       "status": "success",
       "item_count": 60,
-      "duration_sec": 8.72
+      "duration_sec": 9.5
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 10,
-      "duration_sec": 1.12
+      "item_count": 8,
+      "duration_sec": 1.26
     },
     {
       "source": "YouTube",
@@ -31,17 +31,17 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 249,
-    "short_total": 353,
-    "filled_hotlist": 4,
-    "pool": 66,
-    "filled": 11,
+    "hotlist_short": 252,
+    "short_total": 360,
+    "filled_hotlist": 7,
+    "pool": 70,
+    "filled": 16,
     "pairs": [
       {
-        "hot": "汤洪波祝贺巴航天员完成任务",
+        "hot": "中国空间站第九次在轨交接完成",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
         "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
@@ -49,34 +49,66 @@
         "body_cov": 0.583
       },
       {
-        "hot": "神二十三号将带回什么神秘礼物",
+        "hot": "成毅马伯庸重温《两京十五日》",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
-        "title_cov": 0.25,
+        "title": "《两京十五日》火烧国本档案黄册库引争议，玄武湖景区：属于文学虚构",
+        "title_cov": 0.4,
+        "body_cov": 0.7
+      },
+      {
+        "hot": "经济日报：稳资本市场就是稳发展大局",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升，A股“政策底”已现",
+        "title_cov": 0.214,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "张凯丽删除92岁母亲肾摘除手术视频",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "演员张凯丽回应“92岁母亲接受肾移植手术”：胡说八道，系原肾摘除",
+        "title_cov": 0.615,
+        "body_cov": 0.692
+      },
+      {
+        "hot": "两京十五日史冠",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "《两京十五日》火烧国本档案黄册库引争议，玄武湖景区：属于文学虚构",
+        "title_cov": 0.667,
         "body_cov": 0.667
       },
       {
-        "hot": "官方通报小学卖惨骗捐",
-        "hot_src": "头条热榜",
+        "hot": "神23神24在轨交接",
+        "hot_src": "微博热搜榜",
         "src": "澎湃·热闻",
-        "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕，5人被立案审查",
-        "title_cov": 0.571,
-        "body_cov": 0.571
+        "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
+        "title_cov": 0.6,
+        "body_cov": 0.6
       },
       {
-        "hot": "今天起，电视不得播放开机广告。",
-        "hot_src": "抖音总榜",
-        "src": "36氪24小时热榜",
-        "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
-        "title_cov": 0.4,
-        "body_cov": 0.8
+        "hot": "国常会通稿首用“国家队”表述，哪些“增量政策”值得期待？",
+        "hot_src": "第一财经",
+        "src": "澎湃·热闻",
+        "title": "国常会重磅信号稳市！10位券商首席最新解读：资本市场战略定位提升，A股“政策底”已现",
+        "title_cov": 0.2,
+        "body_cov": 0.6
       },
       {
-        "hot": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
+        "hot": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
         "hot_src": "36氪最新文章",
         "src": "36氪24小时热榜",
-        "title": "9点1氪丨DeepSeek或将推出付费模式；广电正式禁播电视开机广告；李斌：“速成车”是对国产车的污名化",
+        "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "河南省首个“量超智融合计算系统”上线国家超算互联网",
+        "hot_src": "36氪最新文章",
+        "src": "财联社电报",
+        "title": "河南省首个“量超智融合计算系统”上线国家超算互联网",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
@@ -97,38 +129,46 @@
         "body_cov": 0.85
       },
       {
-        "hot": "歼-35A飞抵珠海，将首次真机进馆展出",
-        "hot_src": "36氪最新文章",
-        "src": "澎湃·热闻",
-        "title": "歼-35A飞抵珠海，将首次真机进馆展出",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "hot": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行 - 新浪财经",
+        "hot_src": "google_news",
+        "src": "中新网·社会",
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "title_cov": 0.889,
+        "body_cov": 0.889
       },
       {
-        "hot": "国际金价大幅上涨重返3650美元",
-        "hot_src": "澎湃·热闻",
-        "src": "澎湃·热闻",
-        "title": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
-        "title_cov": 0.455,
-        "body_cov": 0.818
+        "hot": "宁德市第二届“宁聚英才 智汇闽东”乡村创业大赛决赛举行 - 东南网",
+        "hot_src": "google_news",
+        "src": "中新网·社会",
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "title_cov": 0.545,
+        "body_cov": 0.909
       },
       {
-        "hot": "广西北海全域文旅消费地图上线 百万消费券同步投放 - Sohu",
+        "hot": "“南客北上”，“冰雪+”释放消费热动能 - h.xinhuaxmt.com",
+        "hot_src": "google_news",
+        "src": "中新网·社会",
+        "title": "“南客北上”，“冰雪+”释放消费热动能",
+        "title_cov": 0.833,
+        "body_cov": 0.833
+      },
+      {
+        "hot": "广西北海全域文旅消费地图上线 百万消费券同步投放 - 中国新闻网",
         "hot_src": "google_news",
         "src": "中新网·社会",
         "title": "广西北海全域文旅消费地图上线 百万消费券同步投放",
-        "title_cov": 0.952,
-        "body_cov": 0.952
+        "title_cov": 0.87,
+        "body_cov": 0.913
       },
       {
-        "hot": "【每周经济观察】“399元羽绒服卖断货”是消费降级吗 - 西部网",
+        "hot": "江西省第二届高层次人才创新创业大赛决赛举办 - 央广网",
         "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "经济日报刊文：“399元羽绒服卖断货”是消费降级吗？",
-        "title_cov": 0.684,
-        "body_cov": 0.737
+        "src": "中新网·社会",
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "title_cov": 0.364,
+        "body_cov": 0.455
       }
     ]
   },
-  "analyzed": 419
+  "analyzed": 430
 }
