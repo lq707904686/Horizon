@@ -204,6 +204,7 @@ def test_appends_profiles_missing_from_configured_order() -> None:
         "tech-blog",
         "ai-creator",
         "finance-news",
+        "renxing",  # 本仓新增的人性台账 profile（profiles/renxing），缺省时同样补到末尾
     ]
 
 

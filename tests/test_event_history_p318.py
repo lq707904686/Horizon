@@ -107,9 +107,11 @@ def _orchestrator_with_storage(tmp_path):
 def test_cluster_events_marks_history_follow_up_and_deducts_one(
         monkeypatch, tmp_path):
     orch = _orchestrator_with_storage(tmp_path)
-    save_event_history(
-        tmp_path / "event_history.json",
-        [_entry("离岸信托补税 1600 亿：谁在补，补的是什么", SUMMARY)])
+    # cluster_events 用真实当前时间判 48h 窗口；种子条目必须按真实 now 打时间戳，
+    # 否则写死的 NOW（2026-11-16）过了 48h 就不再命中（2026-11-29 P2 清理修正）。
+    seed = _entry("离岸信托补税 1600 亿：谁在补，补的是什么", SUMMARY)
+    seed["date"] = datetime.now(timezone.utc).isoformat()
+    save_event_history(tmp_path / "event_history.json", [seed])
     monkeypatch.setattr(
         orchestrator_module, "create_ai_client",
         lambda cfg: (_ for _ in ()).throw(AssertionError("no AI call expected")))

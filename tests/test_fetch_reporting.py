@@ -34,6 +34,10 @@ def make_orchestrator() -> HorizonOrchestrator:
     orchestrator.last_fetch_report = None
     orchestrator.webhook_notifier = None
     orchestrator.wechat_notifier = None
+    # 2026-11-29：fetch_all_sources 末尾会写 fetch_report.json；没有 storage 时
+    # 落到仓库真实的 data/fetch_report.json（会弄脏生产数据），这里指到临时目录。
+    import tempfile
+    orchestrator.storage = SimpleNamespace(data_dir=tempfile.mkdtemp(prefix="fetch_report_test_"))
     return orchestrator
 
 
@@ -49,6 +53,9 @@ def make_sources(**overrides):  # type: ignore[no-untyped-def]
         "ossinsight": SimpleNamespace(enabled=False),
         "gdelt": None,
         "google_news": None,
+        # 2026-11 雷达扩容新增的两路源（B 站、YouTube），替身须带上，默认关。
+        "bilibili": None,
+        "youtube": None,
     }
     values.update(overrides)
     return SimpleNamespace(**values)
