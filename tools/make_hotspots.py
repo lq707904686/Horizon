@@ -88,6 +88,17 @@ def line_of_set(category, topic, extra_text=""):
         return None
 
 
+SCORE_RULE = "≥8.0 全跑按 score_model（模型原分）判；score 为人性加权后分，只用于排序"
+
+
+def ensure_score_model(sets):
+    """保证每条 set 都有 score_model（模型原分）；已有的不动（human_weight 已写）。"""
+    for s in sets:
+        if isinstance(s, dict) and "score_model" not in s:
+            s["score_model"] = s.get("score")
+    return sets
+
+
 def line_stats(sets):
     """三条线入选统计：{线名: {"selected": n}}，判不出的归「其他」。"""
     stats = {c: {"selected": 0} for c in LINES_3}
@@ -918,6 +929,11 @@ def main():
                                        + ("（视频专用）" if x.get("longform_ok") is False else "") for x in sets))
     except Exception as _exc:  # noqa: BLE001 - 加权失败不能拦主流程
         print(f"警告: 人/处境加权失败 ({_exc})，hotspots 保持模型原分", file=sys.stderr)
+
+    # ★2026-11-29 12:03 用户拍板：「≥8.0 全跑」按 score_model（模型原分）判，score（人性加权后）只用于排序。
+    #   每条 set 必须带 score_model：加权关闭（HORIZON_HUMAN_WEIGHT=off）或加权失败时 score 即原分，照抄过去。
+    ensure_score_model(sets)
+    data["score_rule"] = SCORE_RULE
 
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
