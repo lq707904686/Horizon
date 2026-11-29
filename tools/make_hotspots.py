@@ -183,12 +183,36 @@ def _extract_category(body: str):
     m = _CATEGORY_RX.search(body)
     if not m:
         return None
-    value = m.group(1).strip()
-    if value not in COLUMNS_5:
-        print(f"警告: 归属取值不在 6 真分类内，已丢弃：{value!r}",
+    raw = m.group(1).strip()
+    value = _match_category(raw)
+    if value is None:
+        print(f"警告: 归属取值不在 6 真分类内，已丢弃：{raw!r}",
               file=sys.stderr)
-        return None
     return value
+
+
+# ★2026-11-29 P0-1：模型照 enrichment.md 旧举例回吐「过日子（家庭/消费/法律/教育）」，
+#   整串比白名单不中 → category_5=null（11-29 骗捐题 3/9 条）。先去掉全/半角括号及内容，
+#   再按顿号/斜杠/逗号/空白拆开，逐个比白名单取第一个命中；仍不中返回 None（不兜底任何栏目）。
+_CATEGORY_PAREN_RX = re.compile(r"[（(][^（）()]*[）)]")
+_CATEGORY_SPLIT_RX = re.compile(r"[、/／,，\s|｜]+")
+
+
+def _match_category(raw: str):
+    """归属原值 → 6 真分类之一；括号/顿号/斜杠/逗号写法都能认，认不出返回 None。"""
+    if not raw:
+        return None
+    text = raw.strip()
+    prev = None
+    while prev != text:   # 处理嵌套括号
+        prev, text = text, _CATEGORY_PAREN_RX.sub(" ", text)
+    text = re.sub(r"[（(].*$", " ", text)   # 未闭合的左括号：其后全丢
+    text = text.replace("<", " ").replace(">", " ").replace("《", " ").replace("》", " ")
+    for part in _CATEGORY_SPLIT_RX.split(text):
+        part = part.strip().strip("。.；;:：\"'“”‘’")
+        if part in COLUMNS_5:
+            return part
+    return None
 
 
 def _extract_source(body: str):
