@@ -9,7 +9,7 @@
   line_of(col, title, text)  选题/装包时判线：旧栏目先按 legacy 映射，再按熟人词 / 职场词纠偏
   line_name(x)          → 「职场里的人性」等
   collection(x)         → 后台合集名（三处同名）；认不出线时原样返回
-  newspic_collection(x) → 图片消息合集名（默认同 collection；词表 newspic_collection 非空才不同）
+  newspic_collection(x) → 图片消息合集名（词表 newspic_collection；2026-11-29 12:03 用户定「看透职场·图/看透人心·图/人情冷暖·图」，留空才同 collection）
   tag(x) / hot_tags(x)  → 第 2 位线标签 / 补位话题
   is_new_round(n)       → 第 063 轮起 True
 本文件三仓字节一致（雷达 tools/、视频 scripts/ 各一份）；词表找不到时用内置兜底，保证门禁不因读文件失败而崩。
@@ -97,7 +97,7 @@ def line_id(x):
     if x in L:
         return x
     for k, v in L.items():
-        if x in (v.get("name"), v.get("collection")):
+        if x in (v.get("name"), v.get("collection")) or (v.get("newspic_collection") and x == v.get("newspic_collection")):
             return k
     leg = vocab().get("legacy_column_to_line") or {}
     if x in leg:

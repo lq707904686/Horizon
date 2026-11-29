@@ -34,3 +34,13 @@ def test_zero_alerts_per_line():
     # 旧记录只有 per_column：断开计数、不误报
     assert M.column_zero_alerts([{"date": "2026-12-03", "per_column": {}}], today=today,
                                 key="per_line", cols=M.LINES_3) == []
+
+
+def test_newspic_collection_mirror_20261129():
+    """12:03 用户批：贴图合集后台须全局唯一，用「·图」后缀（U+00B7）；文章/视频号合集名不变。"""
+    CL = M.CL
+    assert CL.newspic_collection("line_work") == "看透职场\u00b7图"
+    assert CL.newspic_collection("line_life") == "看透人心\u00b7图"
+    assert CL.newspic_collection("line_kin") == "人情冷暖\u00b7图"
+    assert [CL.collection(k) for k in ("line_work", "line_life", "line_kin")] == ["看透职场", "看透人心", "人情冷暖"]
+    assert CL.line_id("看透人心\u00b7图") == "line_life"

@@ -1,12 +1,12 @@
 {
  "lines": {
-  "_说明": "2026-11-29 10:52 用户拍板栏目改三条线（第 063 轮起生效；旧轮次 column 保留原 6 栏值，读取时经 legacy_column_to_line 映射）。合集名只在这里配一处（lines.<id>.collection），公众号文章/贴图/视频号三处同名（用户 10:55/10:56 定稿：看透职场/看透人心/人情冷暖）；其余代码一律经 column_lines.py 读这里、不写死。newspic_collection 默认留空=与 collection 同名；2026-11-24 后台实测「图片消息合集须全局唯一、不能与文章合集同名」，若后台建同名图片合集被拒，只在这里填一个图片合集名即可，代码不用改。",
+  "_说明": "2026-11-29 10:52 用户拍板栏目改三条线（第 063 轮起生效；旧轮次 column 保留原 6 栏值，读取时经 legacy_column_to_line 映射）。合集名只在这里配一处（lines.<id>.collection），公众号文章与视频号同名（用户 10:55/10:56 定稿：看透职场/看透人心/人情冷暖）；贴图合集因后台须全局唯一，用 newspic_collection「看透职场·图/看透人心·图/人情冷暖·图」（用户 2026-11-29 12:03 批）；其余代码一律经 column_lines.py 读这里、不写死。newspic_collection 默认留空=与 collection 同名；2026-11-24 后台实测「图片消息合集须全局唯一、不能与文章合集同名」，若后台建同名图片合集被拒，只在这里填一个图片合集名即可，代码不用改。",
   "effective_round": 63,
   "line_work": {
    "name": "职场里的人性",
    "kind": "主线",
    "collection": "看透职场",
-   "newspic_collection": "",
+   "newspic_collection": "看透职场·图",
    "tag": "#职场#",
    "hot_tags": [
     "#打工人#",
@@ -19,7 +19,7 @@
    "name": "生活里的人性",
    "kind": "主线",
    "collection": "看透人心",
-   "newspic_collection": "",
+   "newspic_collection": "看透人心·图",
    "tag": "#生活观察#",
    "hot_tags": [
     "#社会观察#",
@@ -32,7 +32,7 @@
    "name": "人情和过日子",
    "kind": "附线",
    "collection": "人情冷暖",
-   "newspic_collection": "",
+   "newspic_collection": "人情冷暖·图",
    "tag": "#人情#",
    "hot_tags": [
     "#家庭#",
