@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "name": "人性台账 · 大可 IP 视觉宪法（机器可读）",
- "version": "1.2.5",
+ "version": "1.2.6",
  "updated": "2026-11-29",
  "doc": "renxing-changwen-peitu-v3.3/references/IP视觉宪法_v1.md",
  "precedence": "用户最新拍板 > 最新定版脚本 > 旧文档；本文件与宪法 md 冲突时以本文件数值为准，改值须同步三仓字节一致",
@@ -230,6 +230,7 @@
   "max_cards": 8,
   "intro_card_last": "作废（2026-11-24 用户：贴图最后那张带二维码的不要）——贴图不拼介绍卡",
   "first_card_sub": "左滑看大可怎么说。",
+  "first_card_pick": {"from_round": 63, "rule": "首卡优先有人的判断句：① 现有卡里有带人的判断句就挪到首卡；② 没有就从正文逐字取一句带人的判断句（大可第一人称「我」优先，8–24 字）新增为首卡，卡下文案=金句+正文紧跟的 1–2 句（逐字），原 4 张时末张让位、不足 4 张直接加；③ 都没有不改只 WARN。施害方（骗子/嫌疑人等）开头不当首卡主角。贴图标题不跟着换（36 顶层 newspic_title）。金句仍须逐字在正文（iteration_v4），张数 3–4", "when": "写好 36 之后、gen_37 scaffold 之前", "script": "pipeline/daily_run.py firstcard → changwen-e2e-pipeline-v3/scripts/firstcard_pick.py", "gate": "iteration_v6 T1 首卡无人 WARN（认大可第一人称）；tietu firstcard_warn 只 WARN", "approved": "2026-11-29 19:59 用户看静帧后批"},
   "title_punct_squeeze": {"chars": "，、。；：！？", "advance_em": 0.5, "line_end": false},
   "ai_badge_target_ratio": 0.051,
   "newspic_desc": {"structure": ["事实≤2段", "每张金句+一句理由", "大可说", "评论区问题", "话题行"], "para_max": 90, "body_max": 420, "generator": "pipeline/newspic_text.py"},
@@ -556,6 +557,7 @@
   "rx": "金色 RX 圆章 rx-seal-gold.png（#966006）；朱红印章作废",
   "no_own_voice": "视频不加用户本人声音（2026-11-23 17:52 用户定）——配音只用 TTS 合成声，REC-69 起检查",
   "follow_line": "关注大可，每天一个看透人性的真相",
+  "judeng_shot": {"from_rec": 85, "asset": "shipin-workflow/assets/keyframes/judeng_zhaokeng.webp（1120×2240，REC-84 S0 一致性编辑：大可侧身手持油灯、灯光照向下方地坑，石膏浮雕风不变）", "rule": "每集恰好 1 次，只换那一场背景，模板/字卡/配音不动；位置优先级 ① 旁白念 dake_judgment 的那句 ② 金句行 ③ 收尾前最后一场；钩子、立场/口头禅两句与收尾句不放", "motion": "静态关键帧+现有常规推（cam=push）；不加光效扫动、不加转场、不加新运镜（Lemo 教训，2026-11-28 用户否决）", "script": "scripts/judeng_shot.py（anim_plan 生成时自动放；qc_gate 4b：>1 次或带光效/转场 FAIL，缺失 WARN）", "approved": "2026-11-29 19:59 用户看静帧后批"},
   "aigc_meta": "MP4 metadata 带 AIGC"
  },
  "consistency": {
@@ -563,6 +565,7 @@
   "note": "同一篇 封面/插图/贴图 的勾线质感指标（卫衣内部高频）极差超阈值 = 风格不统一"
  },
  "changelog": [
+  "1.2.6 2026-11-29：用户 19:59 看静帧后批「两个都上」——tietu.first_card_pick（贴图首卡优先有人的句子，第 063 轮起）、video.judeng_shot（举灯照坑固定镜头，REC-85 起，静态关键帧+常规推，不加光效/转场）",
   "1.2.5 2026-11-29：随人性化写作规范_20261129 同步——insert.count 3→2（count_legacy 3 只认旧账本体）、插图落位改读者场景段后/行动建议段附近；required 里 heads 写明人性化 0–2 个、插图人性化 2 张；首卡引导句「左滑看大可怎么说。」（tietu.first_card_sub）三仓同步；视频仓/雷达仓副本补齐 heads_flow_max，三仓字节一致",
   "1.2.4 2026-11-25：cover.fixed_figure.geometry 说明字符串更正为现行几何（显示高 350、头顶 33、右缘 ≤641；数值字段未变，四线通查发现）",
   "1.2.3 2026-11-24：长文插图只许图库 illus 母版、不许生图兜底（用户 21:44「长文的插图必须保证人物的一致性，必须从图库选图」）；insert.library_only：插图来源.json、MAD≤8、近 7 天跨篇不重复、I10 人物一致=同一图库角色（illus_provenance.py）",
