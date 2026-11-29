@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "name": "人性台账 · 大可 IP 视觉宪法（机器可读）",
- "version": "1.2.4",
- "updated": "2026-11-25",
+ "version": "1.2.5",
+ "updated": "2026-11-29",
  "doc": "renxing-changwen-peitu-v3.3/references/IP视觉宪法_v1.md",
  "precedence": "用户最新拍板 > 最新定版脚本 > 旧文档；本文件与宪法 md 冲突时以本文件数值为准，改值须同步三仓字节一致",
  "character": {
@@ -229,7 +229,7 @@
   ],
   "max_cards": 8,
   "intro_card_last": "作废（2026-11-24 用户：贴图最后那张带二维码的不要）——贴图不拼介绍卡",
-  "first_card_sub": "左滑看这本账怎么算。",
+  "first_card_sub": "左滑看大可怎么说。",
   "title_punct_squeeze": {"chars": "，、。；：！？", "advance_em": 0.5, "line_end": false},
   "ai_badge_target_ratio": 0.051,
   "newspic_desc": {"structure": ["事实≤2段", "每张金句+一句理由", "大可说", "评论区问题", "话题行"], "para_max": 90, "body_max": 420, "generator": "pipeline/newspic_text.py"},
@@ -364,8 +364,9 @@
    900,
    600
   ],
-  "count": 3,
-  "anchor": "第1节末/第2节末/末节末（_paiban_v1 part_img）",
+  "count": 2,
+  "count_legacy": 3,
+  "anchor": "人性化长文（第063轮起）2 张：第1张放读者场景段后、第2张放行动建议/「三问」段附近；旧账本体 3 张：第1节末/第2节末/末节末（_paiban_v1 part_img）",
   "frame": "无边框无底色",
   "style_same_as": "tietu",
   "offpalette_sat_block_pct": 2.0,
@@ -378,7 +379,7 @@
    "mad_pass": 8.0,
    "mad_basis": "2026-11-24 五篇 15 张实测：图库来源 MAD 0.14–4.65、第二近别图 ≥13.8；生图对最近库图 49–57",
    "recent_days": 7,
-   "consistency": "I10 人物一致 = 三张都可追溯到图库 illus 母版（同一大可设定）；不做脸部识别式自动判同"
+   "consistency": "I10 人物一致 = 全部插图（人性化 2 张 / 旧账本体 3 张）都可追溯到图库 illus 母版（同一大可设定）；不做脸部识别式自动判同"
   },
   "ai_badge": {
    "corner": "右下",
@@ -393,8 +394,8 @@
   "required": [
    "masthead:人性台账 + 双线 border-top:2px",
    "summary:本 篇 讲（恰好 3 条）",
-   "heads:01-0N 3-5 个（h2 或 h3 都计）",
-   "inserts:3",
+   "heads:人性化长文（第063轮起）0–2 个（heads_flow_max）；旧账本体 01-0N 3-5 个（h2 或 h3 都计）",
+   "inserts:人性化 2 / 旧账本体 3",
    "name_card:64px 圆头像 + 大可 + 人性台账 · 持续拆透人性",
    "ai_notice:逐字"
   ],
@@ -412,6 +413,7 @@
   ],
   "heads_min": 3,
   "heads_max": 5,
+ "heads_flow_max": 2,
   "title_in_body": false,
   "order": [
    "masthead",
@@ -561,6 +563,7 @@
   "note": "同一篇 封面/插图/贴图 的勾线质感指标（卫衣内部高频）极差超阈值 = 风格不统一"
  },
  "changelog": [
+  "1.2.5 2026-11-29：随人性化写作规范_20261129 同步——insert.count 3→2（count_legacy 3 只认旧账本体）、插图落位改读者场景段后/行动建议段附近；required 里 heads 写明人性化 0–2 个、插图人性化 2 张；首卡引导句「左滑看大可怎么说。」（tietu.first_card_sub）三仓同步；视频仓/雷达仓副本补齐 heads_flow_max，三仓字节一致",
   "1.2.4 2026-11-25：cover.fixed_figure.geometry 说明字符串更正为现行几何（显示高 350、头顶 33、右缘 ≤641；数值字段未变，四线通查发现）",
   "1.2.3 2026-11-24：长文插图只许图库 illus 母版、不许生图兜底（用户 21:44「长文的插图必须保证人物的一致性，必须从图库选图」）；insert.library_only：插图来源.json、MAD≤8、近 7 天跨篇不重复、I10 人物一致=同一图库角色（illus_provenance.py）",
   "1.2.2 2026-11-24：视频右下角标放大到短边 5%（55px Black、墨高 56px=5.19%，box [758,1792,984,1868]；用户 21:11「视频角标也放大到 5%」），REC-66 起 A1 查 ink_px≥54",
