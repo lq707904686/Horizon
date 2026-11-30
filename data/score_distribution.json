@@ -1446,6 +1446,118 @@
           "selected": 0
         }
       }
+    },
+    {
+      "date": "2026-12-01",
+      "total_items": 14,
+      "candidate_pool_total": 478,
+      "max_score": 8.0,
+      "count_ge_7": 8,
+      "count_ge_5": 14,
+      "bands": {
+        "below_5": 0,
+        "5.0-5.9": 0,
+        "6.0-6.9": 6,
+        "7.0-7.9": 6,
+        "8.0+": 2
+      },
+      "funnel": {
+        "fetched": 478,
+        "analyzed": 475,
+        "ge_5": 14,
+        "ge_7": 8
+      },
+      "opening_types": {
+        "真实案例": 8,
+        "热点": 5,
+        "反常识": 1
+      },
+      "per_source_unit": "条目数（简报内带分条目，按条目计）",
+      "per_source": {
+        "澎湃": 5,
+        "中新网": 4,
+        "36氪24小时热榜": 2,
+        "贴吧搜索": 2,
+        "百度热搜": 1
+      },
+      "kept_source_shares": [
+        {
+          "source": "中新网",
+          "count": 9,
+          "share": 0.3913,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "澎湃",
+          "count": 8,
+          "share": 0.3478,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "36氪24小时热榜",
+          "count": 3,
+          "share": 0.1304,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "贴吧搜索",
+          "count": 3,
+          "share": 0.1304,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        }
+      ],
+      "source_quota_warn": [],
+      "per_column": {
+        "看职场": {
+          "items": 2,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "带队伍": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做生意": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做销售": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "去创业": {
+          "items": 1,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "过日子": {
+          "items": 11,
+          "ge_7": 6,
+          "selected": 17
+        },
+        "其他": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        }
+      },
+      "per_line": {
+        "职场里的人性": {
+          "selected": 7
+        },
+        "生活里的人性": {
+          "selected": 16
+        },
+        "人情和过日子": {
+          "selected": 0
+        },
+        "其他": {
+          "selected": 0
+        }
+      }
     }
   ],
   "brief_runs": {
@@ -1660,6 +1772,28 @@
       "log": [
         {
           "at": "2026-11-30T03:34:35",
+          "action": "first",
+          "new": {
+            "items": 14,
+            "ge7": 8,
+            "max": 8.0
+          },
+          "pub": null,
+          "published_source": "git:gh-pages（当天无已发布版）"
+        }
+      ],
+      "generations": 1,
+      "overwrites": 0,
+      "kept": 0,
+      "version": 1,
+      "final_ge7": 8,
+      "final_max": 8.0,
+      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
+    },
+    "2026-12-01": {
+      "log": [
+        {
+          "at": "2026-12-01T02:13:04",
           "action": "first",
           "new": {
             "items": 14,
