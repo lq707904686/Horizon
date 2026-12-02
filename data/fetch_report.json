@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 510,
+  "item_count": 474,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 444,
-      "duration_sec": 134.2
+      "item_count": 401,
+      "duration_sec": 115.38
     },
     {
       "source": "Google News",
       "status": "success",
       "item_count": 60,
-      "duration_sec": 10.46
+      "duration_sec": 12.66
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 6,
-      "duration_sec": 0.68
+      "item_count": 13,
+      "duration_sec": 1.17
     },
     {
       "source": "YouTube",
@@ -31,128 +31,64 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 329,
-    "short_total": 427,
-    "filled_hotlist": 10,
-    "pool": 80,
-    "filled": 14,
+    "hotlist_short": 292,
+    "short_total": 401,
+    "filled_hotlist": 4,
+    "pool": 73,
+    "filled": 6,
     "pairs": [
       {
-        "hot": "“中餐”申遗成功 带你解码中式生活",
+        "hot": "“金沙江畔有人偷拆成昆铁路”不实",
         "hot_src": "头条热榜",
         "src": "中新网·社会",
-        "title": "中餐申遗成功：一日三餐皆是非遗传承 | 文化中国行",
-        "title_cov": 0.364,
-        "body_cov": 0.455
+        "title": "“金沙江畔有人偷拆成昆铁路”不实（2026·12·02）",
+        "title_cov": 1.0,
+        "body_cov": 1.0
       },
       {
-        "hot": "于东来余承东聚餐",
-        "hot_src": "头条热榜",
-        "src": "虎嗅",
-        "title": "于东来，终究成了车企老板们的“白月光”",
-        "title_cov": 0.286,
-        "body_cov": 0.714
-      },
-      {
-        "hot": "叶寒冰贪2.43亿被判死缓",
+        "hot": "女正部王莉霞贪1.44亿被判无期",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰一审被判死缓",
-        "title_cov": 0.625,
-        "body_cov": 0.75
+        "title": "非法收受财物1.44亿余元，王莉霞一审被判无期",
+        "title_cov": 0.545,
+        "body_cov": 0.545
       },
       {
-        "hot": "专家谈艾滋病防治短板",
+        "hot": "巴菲特的10条投资箴言",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "世界艾滋病日：织密“服务网”“关爱网”",
+        "src": "爱范儿",
+        "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+        "title_cov": 0.25,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "“股神”巴菲特去世",
+        "hot_src": "头条热榜",
+        "src": "爱范儿",
+        "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "巴菲特去世，回顾其“人生建议”：“最好的投资就是投资自己”",
+        "hot_src": "澎湃·热闻",
+        "src": "36氪24小时热榜",
+        "title": "巴菲特逝世，两万字长文深度回顾股神的传奇人生",
         "title_cov": 0.222,
         "body_cov": 0.556
       },
       {
-        "hot": "中餐申遗成功：讲述生生不息中华文明",
-        "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "中餐申遗成功！一餐通山海 看美食如何搭起文明交流之桥",
-        "title_cov": 0.429,
-        "body_cov": 0.571
-      },
-      {
-        "hot": "商家回应狗试穿婴儿衣服后退货",
-        "hot_src": "微博热搜榜",
-        "src": "中新网·社会",
-        "title": "“狗试穿婴儿衣服后退货”上热搜，商家回应",
-        "title_cov": 0.917,
-        "body_cov": 0.917
-      },
-      {
-        "hot": "2026年11月30日，天气：晴！   心情：阴！",
-        "hot_src": "抖音总榜",
-        "src": "中新网·社会",
-        "title": "浙江天气迎“大回暖” 将冲击12月最高气温纪录",
-        "title_cov": 0.2,
-        "body_cov": 0.8
-      },
-      {
-        "hot": "他看不见我们...",
-        "hot_src": "哔哩哔哩全站日榜",
-        "src": "中新网·法治",
-        "title": "“开盒”：一场看不见的“围猎”",
-        "title_cov": 0.5,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "12 月 1 日，朝鲜劳动党总书记、国务委员长金正恩抵达北京，哪些信息值得关注？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "详讯丨习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-        "title_cov": 0.538,
-        "body_cov": 0.654
-      },
-      {
-        "hot": "如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？",
-        "hot_src": "知乎热榜",
-        "src": "36氪24小时热榜",
-        "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
-        "title_cov": 0.231,
-        "body_cov": 0.692
-      },
-      {
-        "hot": "美股三大指数集体收涨，道指日线六连涨",
-        "hot_src": "36氪最新文章",
-        "src": "财联社电报",
-        "title": "周三你需要知道的隔夜全球要闻：美国政府或将入股英伟达，欧美股市全线上涨、道指日线六连涨，特朗普重申不再寻求与伊朗达成协议",
-        "title_cov": 0.467,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "商务部就美国发布中国商业风险提示答问 - ThePaper.cn",
+        "hot": "宁夏出台17条举措 非工程领域欠薪治理有章可循 - 中国新闻网",
         "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "商务部就美国发布中国商业风险提示答问",
-        "title_cov": 0.882,
-        "body_cov": 0.882
-      },
-      {
-        "hot": "商务部新闻发言人就美国发布中国商业风险提示答记者问 - 21财经",
-        "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "商务部就美国发布中国商业风险提示答问",
-        "title_cov": 0.542,
-        "body_cov": 0.542
-      },
-      {
-        "hot": "最高人民法院发布人民法院治理欠薪典型案例 - 新湖南",
-        "hot_src": "google_news",
-        "src": "中新网·法治",
-        "title": "最高检发布6件未成年人民事权益保护典型案例",
-        "title_cov": 0.294,
-        "body_cov": 0.529
+        "src": "中新网·社会",
+        "title": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
+        "title_cov": 0.857,
+        "body_cov": 0.905
       }
     ]
   },
-  "analyzed": 507
+  "analyzed": 474
 }

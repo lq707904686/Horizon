@@ -1,45 +1,40 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "scope": "人性台账爆款选题雷达·每日选题 (Horizon renxing profile, 图文源)",
   "queries": [
     "职场 OR 创业 OR 搞钱 OR 人性 OR 认知 OR 商业"
   ],
   "topics": [
-    "开盒最轻只判九个月",
-    "10 亿条隐私被倒卖",
-    "被开盒后全家遭围猎",
-    "货拉拉运赃漏洞",
-    "上锁车照样被运",
-    "超龄洗碗工摔成九级伤残",
-    "假外包甩锅被法院穿透",
-    "超龄工伤参保率提升 42%",
-    "孩子坐同学电动车被判自担 10%",
-    "交管无责法院照样判赔",
-    "未满 16 岁骑车出事家长赔",
-    "AI 把程序员挤下牌桌",
-    "八年代码被 AI 蒸馏成 skill",
-    "用 AI 省下的时间不是休息",
-    "父亲造假逃 114 万抚养费",
-    "村规把非婚生女儿当外人",
-    "父母抵押孩子房产挥霍",
-    "狗试穿婴儿衣服退货",
-    "七天无理由被玩坏",
-    "退货再卖不透明",
-    "假验资报告 8 个月卖 1 万份",
-    "4000 万假报告产业链",
-    "买包过验资，老板自己埋雷"
+    "陪诊代办弄丢切片",
+    "癌症患者切片丢失赔 2 万",
+    "个人信息维权案激增",
+    "手写后果自负无效",
+    "医美同意书走过场",
+    "九级伤残赔 14 万",
+    "家暴离婚被驳",
+    "不判离拖成血案",
+    "丈夫持刀重伤岳父母",
+    "327 万假债被踢出",
+    "假讨薪演员现形",
+    "造假讨薪的中介被查",
+    "开房记录被明码标价",
+    "你的信息 10 个月卖 198 万",
+    "居民楼藏着信息黑产",
+    "充电桩强制收手机号",
+    "充个电先看广告",
+    "充电桩误触投保"
   ],
   "sets": [
     {
-      "topic": "开盒最轻只判九个月",
-      "score": 8.75,
-      "video_score": 12.0,
+      "topic": "陪诊代办弄丢切片",
+      "score": 8.5,
+      "video_score": 9.0,
       "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
+      "video_feasibility_reason": "文章数字 14 个，可落位模板 5 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740379.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741474.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
@@ -56,14 +51,15 @@
         "金句": 2.0
       },
       "evidence_level": "verified",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_fz.xml:fd3817aee311745d",
+      "event_group": null,
       "opening_type": "真实案例",
       "rumor_stance": null,
-      "topic_type": "人/处境",
+      "topic_type": "政策/制度",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
-      "video_fit": "低",
+      "video_fit": "中",
       "motifs": [
+        "信任",
         "止损",
         "贪怕"
       ],
@@ -71,16 +67,16 @@
       "finance_redline": false,
       "share_family": false,
       "tag_src": "rule-v5",
-      "spread_score": 2.5,
+      "spread_score": 3.5,
       "spread_parts": {
         "person": 1.5,
         "hook": 1.0,
         "family": 0.0,
-        "audience": 0.0
+        "audience": 1.0
       },
       "spread_src": "spread-v1",
       "spread_video": 4.2,
-      "spread_tietu": 0.0,
+      "spread_tietu": 6.0,
       "spread_channel": {
         "video": {
           "score": 4.2,
@@ -88,8 +84,8 @@
           "hook": 1.0
         },
         "tietu": {
-          "score": 0.0,
-          "money": 0.0,
+          "score": 6.0,
+          "money": 3.0,
           "family": 0.0
         },
         "src": "spread-ch-v1"
@@ -101,24 +97,22 @@
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
       "score_model": 8.5,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
+      "human_bonus": 0.0,
+      "human_hits": [],
       "longform_ok": true,
       "form_hint": null,
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "10 亿条隐私被倒卖",
-      "score": 8.75,
-      "video_score": 12.0,
+      "topic": "癌症患者切片丢失赔 2 万",
+      "score": 8.5,
+      "video_score": 9.0,
       "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
+      "video_feasibility_reason": "文章数字 14 个，可落位模板 5 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740379.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741474.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
@@ -135,14 +129,15 @@
         "金句": 2.0
       },
       "evidence_level": "verified",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_fz.xml:fd3817aee311745d",
+      "event_group": null,
       "opening_type": "真实案例",
       "rumor_stance": null,
-      "topic_type": "人/处境",
+      "topic_type": "政策/制度",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
       "video_fit": "中",
       "motifs": [
+        "信任",
         "止损",
         "贪怕"
       ],
@@ -150,16 +145,16 @@
       "finance_redline": false,
       "share_family": false,
       "tag_src": "rule-v5",
-      "spread_score": 2.5,
+      "spread_score": 7.0,
       "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
+        "person": 3.0,
+        "hook": 3.0,
         "family": 0.0,
-        "audience": 0.0
+        "audience": 1.0
       },
       "spread_src": "spread-v1",
       "spread_video": 4.2,
-      "spread_tietu": 0.0,
+      "spread_tietu": 6.0,
       "spread_channel": {
         "video": {
           "score": 4.2,
@@ -167,8 +162,8 @@
           "hook": 1.0
         },
         "tietu": {
-          "score": 0.0,
-          "money": 0.0,
+          "score": 6.0,
+          "money": 3.0,
           "family": 0.0
         },
         "src": "spread-ch-v1"
@@ -182,24 +177,22 @@
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
       "score_model": 8.5,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
+      "human_bonus": 0.0,
+      "human_hits": [],
       "longform_ok": true,
       "form_hint": null,
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "被开盒后全家遭围猎",
+      "topic": "个人信息维权案激增",
       "score": 8.75,
-      "video_score": 12.0,
+      "video_score": 9.0,
       "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
+      "video_feasibility_reason": "文章数字 14 个，可落位模板 5 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740379.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741474.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
@@ -216,650 +209,17 @@
         "金句": 2.0
       },
       "evidence_level": "verified",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_fz.xml:fd3817aee311745d",
+      "event_group": null,
       "opening_type": "真实案例",
       "rumor_stance": null,
-      "topic_type": "人/处境",
+      "topic_type": "政策/制度",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
       "video_fit": "中",
       "motifs": [
+        "信任",
         "止损",
         "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 5.0,
-      "spread_parts": {
-        "person": 3.0,
-        "hook": 2.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 8.3,
-      "spread_tietu": 0.0,
-      "spread_channel": {
-        "video": {
-          "score": 8.3,
-          "person": 3.0,
-          "hook": 2.0
-        },
-        "tietu": {
-          "score": 0.0,
-          "money": 0.0,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "中",
-      "ip_fit_score": 2.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [
-        "人"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.5,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "货拉拉运赃漏洞",
-      "score": 8.5,
-      "video_score": 11.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 6 个，可落位模板 3 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "澎湃",
-      "source_url": "https://m.thepaper.cn/newsDetail_forward_34600817",
-      "source_name": "澎湃",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        8.5
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "信任",
-        "甩锅",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 2.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": 0.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.25,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "上锁车照样被运",
-      "score": 8.5,
-      "video_score": 11.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 6 个，可落位模板 3 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "澎湃",
-      "source_url": "https://m.thepaper.cn/newsDetail_forward_34600817",
-      "source_name": "澎湃",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        8.5
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "信任",
-        "甩锅",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 2.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": 0.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.25,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "超龄洗碗工摔成九级伤残",
-      "score": 8.25,
-      "video_score": 12.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 5 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740542.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "止损",
-        "甩锅"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 4.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 2.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 6.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 6.0,
-          "money": 3.0,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": 0.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.0,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "假外包甩锅被法院穿透",
-      "score": 8.0,
-      "video_score": 12.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 5 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740542.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "政策/制度",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "止损",
-        "甩锅"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 4.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 2.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 6.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 6.0,
-          "money": 3.0,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "中",
-      "ip_fit_score": 2.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [
-        "人性词"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.0,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "超龄工伤参保率提升 42%",
-      "score": 8.25,
-      "video_score": 12.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 7 个，可落位模板 5 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740542.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "中",
-      "motifs": [
-        "止损",
-        "甩锅"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 4.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 2.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 6.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 6.0,
-          "money": 3.0,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": 0.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 8.0,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "孩子坐同学电动车被判自担 10%",
-      "score": 7.75,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 11 个，可落位模板 5 种",
-      "category_5": "过日子",
-      "line_3": "人情和过日子",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.5,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 1.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "政策/制度",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "中",
-      "motifs": [
-        "信任",
-        "止损"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": true,
-      "tag_src": "rule-v5",
-      "spread_score": 10.0,
-      "spread_parts": {
-        "person": 3.0,
-        "hook": 3.0,
-        "family": 2.0,
-        "audience": 2.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 1.7,
-      "spread_tietu": 4.0,
-      "spread_channel": {
-        "video": {
-          "score": 1.7,
-          "person": 0.0,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 4.0,
-          "money": 0.0,
-          "family": 2.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "低",
-      "ip_fit_score": 1.0,
-      "ip_fit_column": "过日子",
-      "ip_fit_hits": [
-        "家人"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.75,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "交管无责法院照样判赔",
-      "score": 7.75,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 11 个，可落位模板 5 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.5,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 1.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "政策/制度",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "信任",
-        "止损"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 4.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 1.0,
-        "audience": 1.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 0.0,
-      "spread_tietu": 2.0,
-      "spread_channel": {
-        "video": {
-          "score": 0.0,
-          "person": 0.0,
-          "hook": 0.0
-        },
-        "tietu": {
-          "score": 2.0,
-          "money": 0.0,
-          "family": 1.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": 0.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.75,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "未满 16 岁骑车出事家长赔",
-      "score": 7.75,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 11 个，可落位模板 5 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.5,
-        8.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 1.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "政策/制度",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "中",
-      "motifs": [
-        "信任",
-        "止损"
       ],
       "repeat_hint": null,
       "finance_redline": false,
@@ -869,22 +229,22 @@
       "spread_parts": {
         "person": 3.0,
         "hook": 3.0,
-        "family": 1.0,
-        "audience": 1.0
+        "family": 0.0,
+        "audience": 2.0
       },
       "spread_src": "spread-v1",
-      "spread_video": 1.7,
-      "spread_tietu": 2.0,
+      "spread_video": 4.2,
+      "spread_tietu": 6.0,
       "spread_channel": {
         "video": {
-          "score": 1.7,
-          "person": 0.0,
+          "score": 4.2,
+          "person": 1.5,
           "hook": 1.0
         },
         "tietu": {
-          "score": 2.0,
-          "money": 0.0,
-          "family": 1.0
+          "score": 6.0,
+          "money": 3.0,
+          "family": 0.0
         },
         "src": "spread-ch-v1"
       },
@@ -896,408 +256,87 @@
       ],
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.75,
-      "human_bonus": 0.0,
-      "human_hits": [],
+      "score_model": 8.5,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "两难:维权"
+      ],
       "longform_ok": true,
       "form_hint": null,
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "AI 把程序员挤下牌桌",
-      "score": 7.5,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 12 个，可落位模板 4 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "36氪24小时热榜",
-      "source_url": "https://www.36kr.com/p/4093141346484997",
-      "source_name": "36氪24小时热榜",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "热点",
-      "rumor_stance": null,
-      "topic_type": "公司/资本",
-      "topic_type_legacy": "公司/资本",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "止损",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 1.0,
-      "spread_parts": {
-        "person": 0.0,
-        "hook": 0.0,
-        "family": 0.0,
-        "audience": 1.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 0.0,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 0.0,
-          "person": 0.0,
-          "hook": 0.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": -2.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [
-        "V5纯科技"
-      ],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.5,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "八年代码被 AI 蒸馏成 skill",
-      "score": 7.5,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 12 个，可落位模板 4 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "36氪24小时热榜",
-      "source_url": "https://www.36kr.com/p/4093141346484997",
-      "source_name": "36氪24小时热榜",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "热点",
-      "rumor_stance": null,
-      "topic_type": "公司/资本",
-      "topic_type_legacy": "公司/资本",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "止损",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 1.0,
-      "spread_parts": {
-        "person": 0.0,
-        "hook": 0.0,
-        "family": 0.0,
-        "audience": 1.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 0.0,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 0.0,
-          "person": 0.0,
-          "hook": 0.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": -2.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [
-        "V5纯科技"
-      ],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.5,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "用 AI 省下的时间不是休息",
-      "score": 7.5,
-      "video_score": 10.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 12 个，可落位模板 4 种",
-      "category_5": "看职场",
-      "line_3": "职场里的人性",
-      "source": "36氪24小时热榜",
-      "source_url": "https://www.36kr.com/p/4093141346484997",
-      "source_name": "36氪24小时热榜",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        8.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 2.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "热点",
-      "rumor_stance": null,
-      "topic_type": "公司/资本",
-      "topic_type_legacy": "公司/资本",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "止损",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 1.0,
-      "spread_parts": {
-        "person": 0.0,
-        "hook": 0.0,
-        "family": 0.0,
-        "audience": 1.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 0.0,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 0.0,
-          "person": 0.0,
-          "hook": 0.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "无",
-      "ip_fit_score": -2.0,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [],
-      "ip_fit_vetoes": [
-        "V5纯科技"
-      ],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.5,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "父亲造假逃 114 万抚养费",
-      "score": 7.5,
-      "video_score": 9.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 4 个，可落位模板 4 种",
+      "topic": "手写后果自负无效",
+      "score": 8.25,
+      "video_score": 11.5,
+      "video_feasibility": "部分可行",
+      "video_feasibility_reason": "文章数字 2 个，可落位模板 4 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740453.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
       "score_rounds": [
-        7.0,
-        7.5
+        8.0,
+        8.0
       ],
       "dual_eval": "dual",
       "dimension_scores": {
         "证据": 2.0,
         "机制": 2.0,
         "决策": 2.0,
-        "张力": 1.0,
+        "张力": 2.0,
         "金句": 2.0
       },
       "evidence_level": "verified",
       "event_group": null,
-      "opening_type": "热点",
-      "rumor_stance": null,
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "高",
-      "motifs": [
-        "分钱",
-        "既得利益",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 8.0,
-      "spread_parts": {
-        "person": 3.0,
-        "hook": 3.0,
-        "family": 1.0,
-        "audience": 1.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 10.0,
-      "spread_tietu": 5.0,
-      "spread_channel": {
-        "video": {
-          "score": 10.0,
-          "person": 3.0,
-          "hook": 3.0
-        },
-        "tietu": {
-          "score": 5.0,
-          "money": 1.5,
-          "family": 1.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "中",
-      "ip_fit_score": 3.5,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [
-        "人",
-        "钱"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.25,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "村规把非婚生女儿当外人",
-      "score": 7.5,
-      "video_score": 9.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 4 个，可落位模板 4 种",
-      "category_5": "过日子",
-      "line_3": "人情和过日子",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740453.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.0,
-        7.5
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 1.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "热点",
+      "opening_type": "真实案例",
       "rumor_stance": null,
       "topic_type": "人/处境",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
       "video_fit": "中",
       "motifs": [
-        "分钱",
-        "既得利益",
+        "信任",
+        "止损",
         "贪怕"
       ],
       "repeat_hint": null,
       "finance_redline": false,
       "share_family": false,
       "tag_src": "rule-v5",
-      "spread_score": 7.0,
+      "spread_score": 3.5,
       "spread_parts": {
-        "person": 3.0,
-        "hook": 2.0,
-        "family": 1.0,
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 0.0,
         "audience": 1.0
       },
       "spread_src": "spread-v1",
-      "spread_video": 8.3,
-      "spread_tietu": 5.0,
+      "spread_video": 4.2,
+      "spread_tietu": 3.0,
       "spread_channel": {
         "video": {
-          "score": 8.3,
-          "person": 3.0,
-          "hook": 2.0
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
         },
         "tietu": {
-          "score": 5.0,
+          "score": 3.0,
           "money": 1.5,
-          "family": 1.0
+          "family": 0.0
         },
         "src": "spread-ch-v1"
       },
-      "ip_fit": "中",
-      "ip_fit_score": 3.0,
-      "ip_fit_column": "过日子",
-      "ip_fit_hits": [
-        "人",
-        "家人"
-      ],
+      "ip_fit": "无",
+      "ip_fit_score": 0.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.25,
+      "score_model": 8.0,
       "human_bonus": 0.25,
       "human_hits": [
         "人"
@@ -1307,42 +346,362 @@
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "父母抵押孩子房产挥霍",
-      "score": 7.5,
-      "video_score": 9.0,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 4 个，可落位模板 4 种",
+      "topic": "医美同意书走过场",
+      "score": 8.25,
+      "video_score": 11.5,
+      "video_feasibility": "部分可行",
+      "video_feasibility_reason": "文章数字 2 个，可落位模板 4 种",
       "category_5": "过日子",
-      "line_3": "人情和过日子",
+      "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740453.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
       "score_rounds": [
-        7.0,
-        7.5
+        8.0,
+        8.0
       ],
       "dual_eval": "dual",
       "dimension_scores": {
         "证据": 2.0,
         "机制": 2.0,
         "决策": 2.0,
-        "张力": 1.0,
+        "张力": 2.0,
         "金句": 2.0
       },
       "evidence_level": "verified",
       "event_group": null,
-      "opening_type": "热点",
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "人/处境",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "中",
+      "motifs": [
+        "信任",
+        "止损",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 3.5,
+      "spread_parts": {
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 0.0,
+        "audience": 1.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 3.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 3.0,
+          "money": 1.5,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "无",
+      "ip_fit_score": 0.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 8.0,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "人"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "九级伤残赔 14 万",
+      "score": 8.25,
+      "video_score": 11.5,
+      "video_feasibility": "部分可行",
+      "video_feasibility_reason": "文章数字 2 个，可落位模板 4 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "中新网",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741274.shtml",
+      "source_name": "中新网",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        8.0,
+        8.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 2.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "人/处境",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "中",
+      "motifs": [
+        "信任",
+        "止损",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 3.5,
+      "spread_parts": {
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 0.0,
+        "audience": 1.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 3.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 3.0,
+          "money": 1.5,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "低",
+      "ip_fit_score": 1.5,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [
+        "钱"
+      ],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 8.0,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "人"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "家暴离婚被驳",
+      "score": 8.25,
+      "video_score": 12.0,
+      "video_feasibility": "不可行",
+      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "category_5": "过日子",
+      "line_3": "人情和过日子",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606859",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        8.0,
+        8.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 2.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
       "rumor_stance": null,
       "topic_type": "人/处境",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
       "video_fit": "低",
       "motifs": [
-        "分钱",
-        "既得利益",
-        "贪怕"
+        "止损"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 5.5,
+      "spread_parts": {
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 1.0,
+        "audience": 2.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 2.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 2.0,
+          "money": 0.0,
+          "family": 1.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "高",
+      "ip_fit_score": 4.0,
+      "ip_fit_column": "过日子",
+      "ip_fit_hits": [
+        "人性词",
+        "栏目",
+        "家人"
+      ],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 8.0,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "人"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "不判离拖成血案",
+      "score": 8.25,
+      "video_score": 12.0,
+      "video_feasibility": "不可行",
+      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606859",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        8.0,
+        8.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 2.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "人/处境",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "止损"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 5.5,
+      "spread_parts": {
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 1.0,
+        "audience": 2.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 2.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 2.0,
+          "money": 0.0,
+          "family": 1.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "无",
+      "ip_fit_score": 0.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 8.0,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "人"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "丈夫持刀重伤岳父母",
+      "score": 8.25,
+      "video_score": 12.0,
+      "video_feasibility": "不可行",
+      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "category_5": "过日子",
+      "line_3": "人情和过日子",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606859",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        8.0,
+        8.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 2.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "人/处境",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "中",
+      "motifs": [
+        "止损"
       ],
       "repeat_hint": null,
       "finance_redline": false,
@@ -1356,31 +715,32 @@
         "audience": 2.0
       },
       "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 7.0,
+      "spread_video": 8.3,
+      "spread_tietu": 4.0,
       "spread_channel": {
         "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
+          "score": 8.3,
+          "person": 3.0,
+          "hook": 2.0
         },
         "tietu": {
-          "score": 7.0,
-          "money": 1.5,
+          "score": 4.0,
+          "money": 0.0,
           "family": 2.0
         },
         "src": "spread-ch-v1"
       },
-      "ip_fit": "中",
-      "ip_fit_score": 2.0,
+      "ip_fit": "高",
+      "ip_fit_score": 4.0,
       "ip_fit_column": "过日子",
       "ip_fit_hits": [
+        "人",
         "栏目",
         "家人"
       ],
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.25,
+      "score_model": 8.0,
       "human_bonus": 0.25,
       "human_hits": [
         "人"
@@ -1390,56 +750,56 @@
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "狗试穿婴儿衣服退货",
-      "score": 7.25,
+      "topic": "327 万假债被踢出",
+      "score": 8.0,
       "video_score": 10.5,
-      "video_feasibility": "不可行",
-      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 13 个，可落位模板 4 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-01/10740983.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
       "source_name": "中新网",
-      "verified": false,
-      "cap_triggered": "未证实7分",
+      "verified": true,
+      "cap_triggered": null,
       "score_rounds": [
-        7.0,
+        8.0,
         7.0
       ],
       "dual_eval": "dual",
       "dimension_scores": {
-        "证据": 1.0,
+        "证据": 2.0,
         "机制": 2.0,
         "决策": 2.0,
-        "张力": 1.0,
+        "张力": 2.0,
         "金句": 2.0
       },
-      "evidence_level": "unconfirmed",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_society.xml:57341173e2130820",
-      "opening_type": "热点",
-      "rumor_stance": "传闻/待核实",
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
       "topic_type": "人/处境",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
-      "video_fit": "低",
+      "video_fit": "中",
       "motifs": [
         "信任",
-        "甩锅"
+        "分钱"
       ],
       "repeat_hint": null,
       "finance_redline": false,
       "share_family": false,
       "tag_src": "rule-v5",
-      "spread_score": 2.5,
+      "spread_score": 4.5,
       "spread_parts": {
         "person": 1.5,
         "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
+        "family": 1.0,
+        "audience": 1.0
       },
       "spread_src": "spread-v1",
       "spread_video": 4.2,
-      "spread_tietu": 0.0,
+      "spread_tietu": 5.0,
       "spread_channel": {
         "video": {
           "score": 4.2,
@@ -1447,80 +807,81 @@
           "hook": 1.0
         },
         "tietu": {
-          "score": 0.0,
-          "money": 0.0,
-          "family": 0.0
+          "score": 5.0,
+          "money": 1.5,
+          "family": 1.0
         },
         "src": "spread-ch-v1"
       },
       "ip_fit": "低",
-      "ip_fit_score": 1.0,
-      "ip_fit_column": "过日子",
+      "ip_fit_score": 1.5,
+      "ip_fit_column": "其他",
       "ip_fit_hits": [
-        "栏目"
+        "钱"
       ],
       "ip_fit_vetoes": [],
       "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.0,
-      "human_bonus": 0.25,
+      "score_model": 7.5,
+      "human_bonus": 0.5,
       "human_hits": [
-        "人"
+        "人",
+        "两难:欠薪"
       ],
       "longform_ok": true,
       "form_hint": null,
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "七天无理由被玩坏",
-      "score": 7.25,
+      "topic": "假讨薪演员现形",
+      "score": 8.0,
       "video_score": 10.5,
-      "video_feasibility": "不可行",
-      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 13 个，可落位模板 4 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-01/10740983.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
       "source_name": "中新网",
-      "verified": false,
-      "cap_triggered": "未证实7分",
+      "verified": true,
+      "cap_triggered": null,
       "score_rounds": [
-        7.0,
+        8.0,
         7.0
       ],
       "dual_eval": "dual",
       "dimension_scores": {
-        "证据": 1.0,
+        "证据": 2.0,
         "机制": 2.0,
         "决策": 2.0,
-        "张力": 1.0,
+        "张力": 2.0,
         "金句": 2.0
       },
-      "evidence_level": "unconfirmed",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_society.xml:57341173e2130820",
-      "opening_type": "热点",
-      "rumor_stance": "传闻/待核实",
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
       "topic_type": "人/处境",
       "topic_type_legacy": "人/处境",
       "topic_type_src": "tt4-v1",
       "video_fit": "低",
       "motifs": [
         "信任",
-        "甩锅"
+        "分钱"
       ],
       "repeat_hint": null,
       "finance_redline": false,
       "share_family": false,
       "tag_src": "rule-v5",
-      "spread_score": 2.5,
+      "spread_score": 5.5,
       "spread_parts": {
         "person": 1.5,
         "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
+        "family": 1.0,
+        "audience": 2.0
       },
       "spread_src": "spread-v1",
       "spread_video": 4.2,
-      "spread_tietu": 0.0,
+      "spread_tietu": 8.0,
       "spread_channel": {
         "video": {
           "score": 4.2,
@@ -1528,8 +889,179 @@
           "hook": 1.0
         },
         "tietu": {
-          "score": 0.0,
-          "money": 0.0,
+          "score": 8.0,
+          "money": 3.0,
+          "family": 1.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "低",
+      "ip_fit_score": 1.5,
+      "ip_fit_column": "看职场",
+      "ip_fit_hits": [
+        "人性词",
+        "钱",
+        "栏目"
+      ],
+      "ip_fit_vetoes": [
+        "V6娱乐"
+      ],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.5,
+      "human_bonus": 0.5,
+      "human_hits": [
+        "人",
+        "两难:讨薪"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "造假讨薪的中介被查",
+      "score": 8.0,
+      "video_score": 10.5,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 13 个，可落位模板 4 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "中新网",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml",
+      "source_name": "中新网",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        8.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 2.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "人/处境",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "分钱"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 5.5,
+      "spread_parts": {
+        "person": 1.5,
+        "hook": 1.0,
+        "family": 1.0,
+        "audience": 2.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 8.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 8.0,
+          "money": 3.0,
+          "family": 1.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "高",
+      "ip_fit_score": 4.5,
+      "ip_fit_column": "看职场",
+      "ip_fit_hits": [
+        "人性词",
+        "钱",
+        "栏目"
+      ],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.5,
+      "human_bonus": 0.5,
+      "human_hits": [
+        "人",
+        "两难:讨薪"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "开房记录被明码标价",
+      "score": 7.25,
+      "video_score": 9.5,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "中新网",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
+      "source_name": "中新网",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        7.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 1.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "其他",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "止损",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 2.0,
+      "spread_parts": {
+        "person": 0.0,
+        "hook": 0.0,
+        "family": 0.0,
+        "audience": 2.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 3.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 3.0,
+          "money": 1.5,
           "family": 0.0
         },
         "src": "spread-ch-v1"
@@ -1550,254 +1082,15 @@
       "human_weight_src": "hw-v1"
     },
     {
-      "topic": "退货再卖不透明",
+      "topic": "你的信息 10 个月卖 198 万",
       "score": 7.25,
-      "video_score": 10.5,
-      "video_feasibility": "不可行",
-      "video_feasibility_reason": "文章数字 0 个，可落位模板 1 种",
+      "video_score": 9.5,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
       "category_5": "过日子",
       "line_3": "生活里的人性",
       "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/sh/2026/12-01/10740983.shtml",
-      "source_name": "中新网",
-      "verified": false,
-      "cap_triggered": "未证实7分",
-      "score_rounds": [
-        7.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 1.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 1.0,
-        "金句": 2.0
-      },
-      "evidence_level": "unconfirmed",
-      "event_group": "evt:rss:www.chinanews.com.cn_rss_society.xml:57341173e2130820",
-      "opening_type": "热点",
-      "rumor_stance": "传闻/待核实",
-      "topic_type": "人/处境",
-      "topic_type_legacy": "人/处境",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "低",
-      "motifs": [
-        "信任",
-        "甩锅"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 2.5,
-      "spread_parts": {
-        "person": 1.5,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 4.2,
-      "spread_tietu": 0.0,
-      "spread_channel": {
-        "video": {
-          "score": 4.2,
-          "person": 1.5,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 0.0,
-          "money": 0.0,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "低",
-      "ip_fit_score": 1.0,
-      "ip_fit_column": "过日子",
-      "ip_fit_hits": [
-        "栏目"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.0,
-      "human_bonus": 0.25,
-      "human_hits": [
-        "人"
-      ],
-      "longform_ok": true,
-      "form_hint": null,
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "假验资报告 8 个月卖 1 万份",
-      "score": 7.0,
-      "video_score": 8.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 6 个，可落位模板 4 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740559.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 1.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "公司/资本",
-      "topic_type_legacy": "公司/资本",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "中",
-      "motifs": [
-        "信任",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 1.0,
-      "spread_parts": {
-        "person": 0.0,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 1.7,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 1.7,
-          "person": 0.0,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "低",
-      "ip_fit_score": 1.5,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [
-        "钱"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.0,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": false,
-      "form_hint": "视频专用（纯政策/关税/财报/行业数据，题面无具体的人：净利）",
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "4000 万假报告产业链",
-      "score": 7.0,
-      "video_score": 8.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 6 个，可落位模板 4 种",
-      "category_5": "过日子",
-      "line_3": "生活里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740559.shtml",
-      "source_name": "中新网",
-      "verified": true,
-      "cap_triggered": null,
-      "score_rounds": [
-        7.0,
-        7.0
-      ],
-      "dual_eval": "dual",
-      "dimension_scores": {
-        "证据": 2.0,
-        "机制": 2.0,
-        "决策": 2.0,
-        "张力": 1.0,
-        "金句": 2.0
-      },
-      "evidence_level": "verified",
-      "event_group": null,
-      "opening_type": "真实案例",
-      "rumor_stance": null,
-      "topic_type": "公司/资本",
-      "topic_type_legacy": "公司/资本",
-      "topic_type_src": "tt4-v1",
-      "video_fit": "中",
-      "motifs": [
-        "信任",
-        "贪怕"
-      ],
-      "repeat_hint": null,
-      "finance_redline": false,
-      "share_family": false,
-      "tag_src": "rule-v5",
-      "spread_score": 1.0,
-      "spread_parts": {
-        "person": 0.0,
-        "hook": 1.0,
-        "family": 0.0,
-        "audience": 0.0
-      },
-      "spread_src": "spread-v1",
-      "spread_video": 1.7,
-      "spread_tietu": 3.0,
-      "spread_channel": {
-        "video": {
-          "score": 1.7,
-          "person": 0.0,
-          "hook": 1.0
-        },
-        "tietu": {
-          "score": 3.0,
-          "money": 1.5,
-          "family": 0.0
-        },
-        "src": "spread-ch-v1"
-      },
-      "ip_fit": "低",
-      "ip_fit_score": 1.5,
-      "ip_fit_column": "其他",
-      "ip_fit_hits": [
-        "钱"
-      ],
-      "ip_fit_vetoes": [],
-      "ip_fit_src": "ip-fit-v1",
-      "score_model": 7.0,
-      "human_bonus": 0.0,
-      "human_hits": [],
-      "longform_ok": false,
-      "form_hint": "视频专用（纯政策/关税/财报/行业数据，题面无具体的人：净利）",
-      "human_weight_src": "hw-v1"
-    },
-    {
-      "topic": "买包过验资，老板自己埋雷",
-      "score": 7.25,
-      "video_score": 8.5,
-      "video_feasibility": "可视化可行",
-      "video_feasibility_reason": "文章数字 6 个，可落位模板 4 种",
-      "category_5": "过日子",
-      "line_3": "职场里的人性",
-      "source": "中新网",
-      "source_url": "https://www.chinanews.com.cn/fz/2026/12-01/10740559.shtml",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
       "source_name": "中新网",
       "verified": true,
       "cap_triggered": null,
@@ -1818,11 +1111,12 @@
       "opening_type": "真实案例",
       "rumor_stance": null,
       "topic_type": "人/处境",
-      "topic_type_legacy": "公司/资本",
+      "topic_type_legacy": "其他",
       "topic_type_src": "tt4-v1",
-      "video_fit": "高",
+      "video_fit": "中",
       "motifs": [
         "信任",
+        "止损",
         "贪怕"
       ],
       "repeat_hint": null,
@@ -1837,13 +1131,95 @@
         "audience": 2.0
       },
       "spread_src": "spread-v1",
-      "spread_video": 10.0,
+      "spread_video": 4.2,
       "spread_tietu": 3.0,
       "spread_channel": {
         "video": {
-          "score": 10.0,
-          "person": 3.0,
-          "hook": 3.0
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
+        },
+        "tietu": {
+          "score": 3.0,
+          "money": 1.5,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "低",
+      "ip_fit_score": 1.5,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [
+        "钱"
+      ],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.0,
+      "human_bonus": 0.25,
+      "human_hits": [
+        "人"
+      ],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "居民楼藏着信息黑产",
+      "score": 7.25,
+      "video_score": 9.5,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 4 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "中新网",
+      "source_url": "https://www.chinanews.com.cn/fz/2026/12-02/10741273.shtml",
+      "source_name": "中新网",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        7.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 1.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "人/处境",
+      "topic_type_legacy": "其他",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "止损",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 2.0,
+      "spread_parts": {
+        "person": 0.0,
+        "hook": 0.0,
+        "family": 0.0,
+        "audience": 2.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 4.2,
+      "spread_tietu": 3.0,
+      "spread_channel": {
+        "video": {
+          "score": 4.2,
+          "person": 1.5,
+          "hook": 1.0
         },
         "tietu": {
           "score": 3.0,
@@ -1866,6 +1242,244 @@
       "longform_ok": true,
       "form_hint": null,
       "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "充电桩强制收手机号",
+      "score": 7.0,
+      "video_score": 12.0,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 2 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606768",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        7.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 1.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "行业冷账",
+      "topic_type_legacy": "其他",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "既得利益",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 1.0,
+      "spread_parts": {
+        "person": 0.0,
+        "hook": 0.0,
+        "family": 0.0,
+        "audience": 1.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 0.0,
+      "spread_tietu": 0.0,
+      "spread_channel": {
+        "video": {
+          "score": 0.0,
+          "person": 0.0,
+          "hook": 0.0
+        },
+        "tietu": {
+          "score": 0.0,
+          "money": 0.0,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "无",
+      "ip_fit_score": -2.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
+      "ip_fit_vetoes": [
+        "V5纯科技"
+      ],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.0,
+      "human_bonus": 0.0,
+      "human_hits": [],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "充个电先看广告",
+      "score": 7.0,
+      "video_score": 12.0,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 2 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606768",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        7.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 1.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "行业冷账",
+      "topic_type_legacy": "其他",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "既得利益",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 1.0,
+      "spread_parts": {
+        "person": 0.0,
+        "hook": 0.0,
+        "family": 0.0,
+        "audience": 1.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 0.0,
+      "spread_tietu": 0.0,
+      "spread_channel": {
+        "video": {
+          "score": 0.0,
+          "person": 0.0,
+          "hook": 0.0
+        },
+        "tietu": {
+          "score": 0.0,
+          "money": 0.0,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "无",
+      "ip_fit_score": 0.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
+      "ip_fit_vetoes": [
+        "V3广告/课程"
+      ],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.0,
+      "human_bonus": 0.0,
+      "human_hits": [],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
+    },
+    {
+      "topic": "充电桩误触投保",
+      "score": 7.0,
+      "video_score": 12.0,
+      "video_feasibility": "可视化可行",
+      "video_feasibility_reason": "文章数字 7 个，可落位模板 2 种",
+      "category_5": "过日子",
+      "line_3": "生活里的人性",
+      "source": "澎湃",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34606768",
+      "source_name": "澎湃",
+      "verified": true,
+      "cap_triggered": null,
+      "score_rounds": [
+        7.0,
+        7.0
+      ],
+      "dual_eval": "dual",
+      "dimension_scores": {
+        "证据": 2.0,
+        "机制": 2.0,
+        "决策": 2.0,
+        "张力": 1.0,
+        "金句": 2.0
+      },
+      "evidence_level": "verified",
+      "event_group": null,
+      "opening_type": "真实案例",
+      "rumor_stance": null,
+      "topic_type": "行业冷账",
+      "topic_type_legacy": "其他",
+      "topic_type_src": "tt4-v1",
+      "video_fit": "低",
+      "motifs": [
+        "信任",
+        "既得利益",
+        "贪怕"
+      ],
+      "repeat_hint": null,
+      "finance_redline": false,
+      "share_family": false,
+      "tag_src": "rule-v5",
+      "spread_score": 1.0,
+      "spread_parts": {
+        "person": 0.0,
+        "hook": 0.0,
+        "family": 0.0,
+        "audience": 1.0
+      },
+      "spread_src": "spread-v1",
+      "spread_video": 0.0,
+      "spread_tietu": 0.0,
+      "spread_channel": {
+        "video": {
+          "score": 0.0,
+          "person": 0.0,
+          "hook": 0.0
+        },
+        "tietu": {
+          "score": 0.0,
+          "money": 0.0,
+          "family": 0.0
+        },
+        "src": "spread-ch-v1"
+      },
+      "ip_fit": "无",
+      "ip_fit_score": 0.0,
+      "ip_fit_column": "其他",
+      "ip_fit_hits": [],
+      "ip_fit_vetoes": [],
+      "ip_fit_src": "ip-fit-v1",
+      "score_model": 7.0,
+      "human_bonus": 0.0,
+      "human_hits": [],
+      "longform_ok": true,
+      "form_hint": null,
+      "human_weight_src": "hw-v1"
     }
   ],
   "min_score": 7.0,
@@ -1873,12 +1487,12 @@
   "note": "由爆款雷达每日简报自动抽取, 供 v3.4.6 阶段3.5 gen_viral_content 使用。已按条目分数硬过滤 (低于 min_score 的条目不进), 使用前请人工过一遍: 只选用与人性（三条线）主题真实相关的话题, 不硬蹭无关热点。Set 规则：同一话题的文章+视频构成一个 Set；文章线按 score 挑，视频线只拍 video_score >= 7 的话题；video_score 为 null 表示 radar run 未输出，由助理按 rubric 补评后再定拍不拍。video_feasibility 为 null 表示未复核；“不可行”表示文章没有可上画面的数字，剧本无米下锅，选题会前先看这档。",
   "feedback_diag": {
     "window_days": 30,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "min_score": 7.0,
     "article": {
       "metric": "公众号阅读",
-      "n_ge7": 26,
-      "median_ge7": 2.0,
+      "n_ge7": 25,
+      "median_ge7": 1,
       "n_lt7": 16,
       "median_lt7": 2.0
     },
@@ -1889,8 +1503,8 @@
       "n_lt7": 8,
       "median_lt7": 763.0
     },
-    "line": "实绩诊断（近 30 天，截至 2026-12-02，只诊断不改分）：公众号阅读中位 ≥7.0 2（26 条）vs <7.0 2（16 条）；视频号播放中位 ≥7.0 777（17 条）vs <7.0 763（8 条）",
-    "actual_records": 231
+    "line": "实绩诊断（近 30 天，截至 2026-12-03，只诊断不改分）：公众号阅读中位 ≥7.0 1（25 条）vs <7.0 2（16 条）；视频号播放中位 ≥7.0 777（17 条）vs <7.0 763（8 条）",
+    "actual_records": 232
   },
   "score_rule": "≥8.0 全跑按 score_model（模型原分）判；score 为人性加权后分，只用于排序"
 }
