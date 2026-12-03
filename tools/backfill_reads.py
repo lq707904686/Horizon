@@ -9,6 +9,8 @@
   --registry   长文仓 _published_registry.json（type/title/日期/entry_id）
   --wx-csv     公众号「发表记录」导出：序号,日期,时间,类型,标题,阅读,点赞,分享,在看,留言,状态,…
   --wx-ch-csv  公众号「单篇渠道阅读」：ch,date(YYYYMMDD),title,n,pct（取 ch=推荐 作 rec；无行 = 未知，不写 0）
+               注意：渠道 CSV 无「类型」列，同标题同日可能有文章+贴图两行，rec 只给阅读数 >= rec 的那行
+               （2026-12-03 P2-9：此前直接按 (date,title) 匹配，把贴图的推荐 100 错配给阅读 1 的文章行）
   --sph-csv    视频号「单篇视频表」：视频描述,视频ID,发布时间,完播率,平均播放时长,播放量,推荐,喜欢,评论量,分享量,关注量,…
   --changwen   长文仓根目录（条目标题索引 + 各轮 _ID台账.json 的 score = 选题时的雷达分）
 雷达分优先取条目台账 score（radar_score_src=台账）；对不上条目时再用 gh-pages 简报标题相似 ≥0.6
@@ -231,16 +233,34 @@ def wx_records(wx_csv, ch_csv, registry, idx, items, as_of):
                 d = f"{d[:4]}-{d[4:6]}-{d[6:8]}" if len(d) == 8 else d
                 rec_map[(d, r.get("title", ""))] = _int(r.get("n"))
     reg = (registry or {}).get("entries", [])
-    out = []
-    for r in csv.DictReader(open(wx_csv, encoding="utf-8-sig")):
-        if r.get("状态") and r["状态"] != "已发表":
+    wx_rows = [r for r in csv.DictReader(open(wx_csv, encoding="utf-8-sig"))
+               if not r.get("状态") or r["状态"] == "已发表"]
+    # 2026-12-03 P2-9：渠道 CSV 无「类型」列，同标题同日可能有文章+贴图两行。
+    # rec 只归属阅读数 >= rec 且最大的那行（文件顺序优先）；其余行 rec=None 并标 rec_ambiguous、留 rec_orig。
+    rec_owner = {}
+    for i, r in enumerate(wx_rows):
+        cand = rec_map.get((r["日期"], r["标题"]))
+        rd = _int(r.get("阅读"))
+        if cand is None or rd is None or cand > rd:
             continue
+        cur = rec_owner.get((r["日期"], r["标题"]))
+        if cur is None or rd > _int(wx_rows[cur].get("阅读")):
+            rec_owner[(r["日期"], r["标题"])] = i
+    out = []
+    for i, r in enumerate(wx_rows):
         d, title, typ = r["日期"], r["标题"], r["类型"]
+        cand = rec_map.get((d, title))
+        if cand is not None and rec_owner.get((d, title)) != i:
+            rec_val, amb, orig = None, True, cand
+        else:
+            rec_val, amb, orig = cand, False, None
         rec = {"key": f"wx:{d}:{typ}:{title}", "kind": "article", "platform": "公众号",
                "date": d, "time": r.get("时间") or None, "type": typ, "title": title,
                "reads": _int(r.get("阅读")), "likes": _int(r.get("点赞")), "shares": _int(r.get("分享")),
                "wow": _int(r.get("在看")), "comments": _int(r.get("留言")),
-               "rec": rec_map.get((d, title)), "as_of": as_of, "source_file": os.path.basename(wx_csv)}
+               "rec": rec_val, "as_of": as_of, "source_file": os.path.basename(wx_csv)}
+        if amb:
+            rec.update(rec_ambiguous=True, rec_orig=orig)
         eid = ""
         for e in reg:
             if e.get("title") == title and e.get("published_date") == d and e.get("entry_id"):
@@ -344,6 +364,16 @@ def merge(path, new):
     return rows, added, updated
 
 
+def check_consistency(rows):
+    """P2-9 一致性检查：推荐 > 阅读 即错。返回 [错误…]。"""
+    errs = []
+    for r in rows:
+        rec, rd = r.get("rec"), r.get("reads")
+        if isinstance(rec, (int, float)) and isinstance(rd, (int, float)) and rec > rd:
+            errs.append(f"{r.get('key')}: rec={rec} > reads={rd}")
+    return errs
+
+
 def stats(rows, lo="2026-10-21", hi="2026-11-22"):
     wx = [r for r in rows if r["kind"] == "article" and lo <= r["date"] <= hi]
     v = [r for r in rows if r["kind"] == "video"]
@@ -372,6 +402,8 @@ def main(argv=None):
     if os.path.isfile(a.sph_csv):
         new += sph_records(a.sph_csv, idx, items, a.as_of, video_set_map(a.video_repo))
     rows, added, updated = merge(a.out, new)
+    for e in check_consistency(rows):
+        print(f"一致性检查 FAIL：{e}")
     st = stats(rows)
     print(f"条目索引 {len(idx)} 个、简报条目 {len(items)} 条；本次 {len(new)} 条（新增 {added}、更新 {updated}）")
     print("10-21～11-22 公众号 {wx_window} 条：阅读 {wx_reads}、对上条目 {wx_eid}、带雷达分 {wx_radar}；"

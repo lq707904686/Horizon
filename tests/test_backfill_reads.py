@@ -139,3 +139,32 @@ def test_video_set_map_fallback(tmp_path):
     idx = [{"eid": "2935", "round": "057", "score": 8.0, "titles": ["200元就能买一张明星脸"]}]
     r = br.sph_records(str(csvp), idx, [], "2026-11-25T20:33", m)[0]
     assert r["eid"] == "2935" and r["eid_src"] == "视频仓对账" and r["set_id"] == "REC-70"
+
+
+def test_rec_same_title_article_and_newspic(tmp_path):
+    """2026-12-03 P2-9：渠道 CSV 无「类型」列，同标题同日文章+贴图两行时，
+    rec（贴图的推荐 100）只能给阅读 101 的贴图行，阅读 1 的文章行 rec=None 并标 rec_ambiguous、留 rec_orig。"""
+    cw = _changwen(tmp_path)
+    wx = tmp_path / "wx.csv"
+    _write_csv(wx, ["序号", "日期", "时间", "类型", "标题", "阅读", "点赞", "分享", "在看", "留言", "状态", "原创", "已修改"], [
+        [1, "2026-10-25", "", "文章", "1万多的项链熔了，退货这条路就没了", 1, 1, 0, 0, 0, "已发表", "True", "False"],
+        [2, "2026-10-25", "", "贴图", "1万多的项链熔了，退货这条路就没了", 101, 1, 0, 0, 0, "已发表", "False", "False"],
+    ])
+    ch = tmp_path / "ch.csv"
+    _write_csv(ch, ["ch", "date", "title", "n", "pct"],
+               [["全部", "20261025", "1万多的项链熔了，退货这条路就没了", 101, 0.05],
+                ["推荐", "20261025", "1万多的项链熔了，退货这条路就没了", 100, 0.06]])
+    reg = tmp_path / "reg.json"
+    reg.write_text(json.dumps({"entries": []}), encoding="utf-8")
+    rows = bf.wx_records(str(wx), str(ch), {"entries": []}, [], [], "2026-12-03T17:30")
+    by = {r["type"]: r for r in rows}
+    assert by["贴图"]["rec"] == 100, by["贴图"]
+    assert by["文章"]["rec"] is None and by["文章"].get("rec_ambiguous") is True \
+        and by["文章"].get("rec_orig") == 100, by["文章"]
+    assert bf.check_consistency(rows) == []
+
+
+def test_check_consistency_flags_rec_gt_reads():
+    assert bf.check_consistency([{"key": "a", "rec": 100, "reads": 1}])
+    assert bf.check_consistency([{"key": "a", "rec": 100, "reads": 101}]) == []
+    assert bf.check_consistency([{"key": "a", "rec": None, "reads": 1}]) == []
