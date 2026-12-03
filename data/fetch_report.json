@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 474,
+  "item_count": 533,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 401,
-      "duration_sec": 115.38
+      "item_count": 441,
+      "duration_sec": 94.51
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 60,
-      "duration_sec": 12.66
+      "item_count": 78,
+      "duration_sec": 14.55
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 13,
-      "duration_sec": 1.17
+      "item_count": 14,
+      "duration_sec": 1.43
     },
     {
       "source": "YouTube",
@@ -31,64 +31,124 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 292,
-    "short_total": 401,
-    "filled_hotlist": 4,
-    "pool": 73,
-    "filled": 6,
+    "hotlist_short": 328,
+    "short_total": 454,
+    "filled_hotlist": 5,
+    "pool": 76,
+    "filled": 7,
     "pairs": [
       {
-        "hot": "“金沙江畔有人偷拆成昆铁路”不实",
+        "hot": "女子称妇科手术后体内发现一只手套",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "“金沙江畔有人偷拆成昆铁路”不实（2026·12·02）",
+        "src": "澎湃·热闻",
+        "title": "女子称妇科手术后体内发现一只手套：院方质疑女子自行塞入，云南卫健部门已介入处理",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "女正部王莉霞贪1.44亿被判无期",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "非法收受财物1.44亿余元，王莉霞一审被判无期",
-        "title_cov": 0.545,
-        "body_cov": 0.545
-      },
-      {
-        "hot": "巴菲特的10条投资箴言",
+        "hot": "人类最复杂的密码体系或被AI攻破",
         "hot_src": "头条热榜",
         "src": "爱范儿",
-        "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
+        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+        "title_cov": 0.231,
+        "body_cov": 0.462
+      },
+      {
+        "hot": "巴菲特语录",
+        "hot_src": "微博热搜榜",
+        "src": "36氪24小时热榜",
+        "title": "8点1氪丨可口可乐发文悼念巴菲特，股神曾自曝每天喝5听可乐；2027年电脑数码国补将取消？多平台客服回应；字节剪映系换帅：支颖任负责人",
+        "title_cov": 0.5,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "人民的大师",
+        "hot_src": "哔哩哔哩全站日榜",
+        "src": "中新网·法治",
+        "title": "壹时评：让宪法走进人民群众，让法治融入日常生活",
         "title_cov": 0.25,
         "body_cov": 0.5
       },
       {
-        "hot": "“股神”巴菲特去世",
-        "hot_src": "头条热榜",
+        "hot": "怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？",
+        "hot_src": "知乎热榜",
         "src": "爱范儿",
-        "title": "「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+        "title_cov": 0.2,
+        "body_cov": 0.75
       },
       {
-        "hot": "巴菲特去世，回顾其“人生建议”：“最好的投资就是投资自己”",
+        "hot": "微信推送8.0.81版本更新，正式完成iPhone Duo适配",
+        "hot_src": "36氪最新文章",
+        "src": "爱范儿",
+        "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+        "title_cov": 0.286,
+        "body_cov": 0.786
+      },
+      {
+        "hot": "沈晓明被查，湖南省人大常委会党组、省政府党组、省政协党组：坚决拥护党中央决定",
         "hot_src": "澎湃·热闻",
-        "src": "36氪24小时热榜",
-        "title": "巴菲特逝世，两万字长文深度回顾股神的传奇人生",
-        "title_cov": 0.222,
-        "body_cov": 0.556
-      },
-      {
-        "hot": "宁夏出台17条举措 非工程领域欠薪治理有章可循 - 中国新闻网",
-        "hot_src": "google_news",
-        "src": "中新网·社会",
-        "title": "宁夏出台17条举措 非工程领域欠薪治理有章可循",
-        "title_cov": 0.857,
-        "body_cov": 0.905
+        "src": "澎湃·热闻",
+        "title": "沈晓明被查，湖南省委常委会召开会议：坚决拥护党中央决定",
+        "title_cov": 0.615,
+        "body_cov": 0.654
       }
     ]
   },
-  "analyzed": 474
+  "fulltext_fill_direct": {
+    "direct_candidates": 40,
+    "direct_filled": 9,
+    "direct_failed": 31,
+    "direct_pairs": [
+      {
+        "hot": "50亿棕榈油诈骗大案二审维持原判，金龙鱼回应继续申诉",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "平安产险龙泉：让创新更有底气、成长更有保障、出海更有信心",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "是时候重估中芯国际了",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "董明珠痛骂的造车害虫，到底是谁？",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "两个女性，一个25岁，一个31岁，都从事那种行业",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "世界第一大国，人口也要负增长了",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "一个简单但非常顶级的社交原则",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "停产风波中的娃哈哈员工：“搞不懂宗馥莉要干什么”",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      }
+    ]
+  },
+  "analyzed": 530
 }
