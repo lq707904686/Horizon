@@ -86,6 +86,26 @@ class GoogleNewsScraper(BaseScraper):
         if not base_query:
             return []
 
+        runs = [(base_query, self.gn_config.category, self.gn_config.max_results, None)]
+        for ex in getattr(self.gn_config, "extra_queries", None) or []:
+            q = (ex.query or "").strip()
+            if q:
+                runs.append((q, ex.category or self.gn_config.category, ex.max_results, ex.name))
+
+        items: List[ContentItem] = []
+        seen: set = set()
+        for q, cat, cap, name in runs:
+            got = await self._fetch_query(q, since, cat, cap, name)
+            for it in got:
+                key = str(it.url)
+                if key in seen:
+                    continue
+                seen.add(key)
+                items.append(it)
+        return items
+
+    async def _fetch_query(self, base_query: str, since: datetime, category, cap: int, name=None) -> List[ContentItem]:
+        """一路查询；失败只告警返回 []，不影响其他路。"""
         query = f"{base_query} {self._time_operator(since)}"
 
         ceid = self.gn_config.ceid or f"{self.gn_config.country}:{self.gn_config.language}"
@@ -106,9 +126,9 @@ class GoogleNewsScraper(BaseScraper):
 
             items: List[ContentItem] = []
             for entry in feed.entries:
-                if len(items) >= self.gn_config.max_results:
+                if len(items) >= cap:
                     break
-                item = await self._entry_to_item(entry)
+                item = await self._entry_to_item(entry, query=base_query, category=category, feed_name=name)
                 if item is not None:
                     items.append(item)
             return items
@@ -136,7 +156,7 @@ class GoogleNewsScraper(BaseScraper):
             return f"when:{hours}h"
         return f"after:{since_utc.strftime('%Y-%m-%d')}"
 
-    async def _entry_to_item(self, entry: Any) -> Optional[ContentItem]:
+    async def _entry_to_item(self, entry: Any, query=None, category=None, feed_name=None) -> Optional[ContentItem]:
         """Map one Google News RSS entry into a ContentItem.
 
         Returns None when the entry has no title/link or an unparseable
@@ -173,9 +193,10 @@ class GoogleNewsScraper(BaseScraper):
             entry_hash = hashlib.sha256(str(entry_id).encode("utf-8")).hexdigest()[:16]
 
             meta = {
-                "gn_query": self.gn_config.query,
+                "gn_query": query if query is not None else self.gn_config.query,
                 "source_name": source_name,
-                "category": self.gn_config.category,
+                "category": category if category is not None else self.gn_config.category,
+                "feed_name": feed_name,
             }
 
             return ContentItem(

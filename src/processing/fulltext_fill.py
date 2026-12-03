@@ -182,3 +182,67 @@ def fill_hotlist_fulltext(items: List) -> dict:
                                                                 and "fulltext_fill" in t.metadata),
             "pool": len(pool),
             "filled": len(filled), "pairs": filled}
+
+
+# ---------------------------------------------------------------------------
+# L7b（2026-12-03 v2 定案 #3 补缺口）：本地池匹配不上的短条目，若链接本身就是正规媒体的
+# 文章页（不是热榜跳转/平台页），直接抓原文补上。有上限、有超时，失败只计数不拦主流程。
+# 11-23 起的 L7 只做本地匹配：12-02 实测短条目 401 条只补上 6 条，缺口就在这里。
+# ---------------------------------------------------------------------------
+DIRECT_FETCH_DOMAINS = (
+    "chinanews.com.cn", "chinanews.com", "thepaper.cn", "36kr.com", "huxiu.com", "ifanr.com",
+    "sspai.com", "bjnews.com.cn", "yicai.com", "legaldaily.com.cn", "jfdaily.com",
+    "shobserver.com", "news.cctv.com", "people.com.cn", "xinhuanet.com", "news.cn",
+)
+DIRECT_FETCH_CAP = 40
+DIRECT_FETCH_CONCURRENCY = 5
+DIRECT_MARKER = "--- 原文全文（L7b 直抓"
+
+
+def _host(url: str) -> str:
+    m = re.match(r"https?://([^/:?#]+)", url or "")
+    return (m.group(1).lower() if m else "")
+
+
+def direct_fetchable(item) -> bool:
+    if not needs_fill(item) or "fulltext_fill" in (getattr(item, "metadata", None) or {}):
+        return False
+    h = _host(str(getattr(item, "url", "") or ""))
+    return any(h == d or h.endswith("." + d) for d in DIRECT_FETCH_DOMAINS)
+
+
+async def fill_direct_fulltext(items: List, extractor, client, cap: int = DIRECT_FETCH_CAP,
+                               concurrency: int = DIRECT_FETCH_CONCURRENCY) -> dict:
+    """对 direct_fetchable 的条目抓原文（≥300 字才接上）。返回统计。"""
+    import asyncio
+
+    targets = [it for it in items if direct_fetchable(it)][:cap]
+    sem = asyncio.Semaphore(concurrency)
+    done, failed = [], 0
+
+    async def one(it):
+        nonlocal failed
+        async with sem:
+            try:
+                txt = await extractor.extract(str(it.url), client)
+            except Exception:  # noqa: BLE001
+                txt = None
+        txt = clean_text(txt or "")
+        if len(txt) < MIN_FULLTEXT_CHARS:
+            failed += 1
+            return
+        block = f"\n\n{DIRECT_MARKER}）---\n" + txt[:MAX_APPEND_CHARS]
+        content = it.content or ""
+        marker = "--- Top Comments ---"
+        if marker in content:
+            head, tail = content.split(marker, 1)
+            it.content = head.rstrip() + block + "\n\n" + marker + tail
+        else:
+            it.content = content.rstrip() + block
+        it.metadata["fulltext_fill"] = {"src": "direct", "url": str(it.url), "title": it.title,
+                                        "version": VERSION + "+direct"}
+        done.append({"hot": it.title, "src": _label(it), "host": _host(str(it.url))})
+
+    await asyncio.gather(*(one(it) for it in targets))
+    return {"direct_candidates": len(targets), "direct_filled": len(done), "direct_failed": failed,
+            "direct_pairs": done[:20]}

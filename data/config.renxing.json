@@ -44,7 +44,15 @@
       "max_results": 60,
       "profile": "renxing",
       "query": "搞钱 OR 商业 OR 消费 OR 做生意 OR 职场 OR 欠薪 OR 销售 OR 创业 OR 团队管理 OR 人性",
-      "content_extractor": "trafilatura"
+      "content_extractor": "trafilatura",
+      "extra_queries": [
+        {
+          "name": "Google News·职场",
+          "query": "劳动仲裁 OR 违法解除劳动合同 OR 加班费 OR 被辞退 OR 试用期 OR 年假 OR 竞业限制",
+          "category": "职场",
+          "max_results": 30
+        }
+      ]
     },
     "hackernews": {
       "enabled": false

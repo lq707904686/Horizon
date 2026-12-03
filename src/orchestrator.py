@@ -362,6 +362,8 @@ class HorizonOrchestrator:
 
             # 3b. v3 L7：热榜短条目本地补同事件全文（零外网请求；失败只告警，不拦主流程）
             self._fill_hotlist_fulltext(merged_items)
+            # 3c. L7b（2026-12-03）：本地补不上、链接本身是正规媒体文章页的短条目直接抓原文
+            await self._fill_direct_fulltext(merged_items)
 
             # 4. Analyze with AI
             analyzed_items = await self.analyze_items(merged_items)
@@ -823,6 +825,24 @@ class HorizonOrchestrator:
             self._update_fetch_report(fulltext_fill={k: v for k, v in stats.items()})
         except Exception as exc:  # noqa: BLE001
             self.console.print(f"[yellow]警告: L7 热榜补全文失败（{exc}），按原正文打分[/yellow]")
+
+    async def _fill_direct_fulltext(self, items) -> None:
+        """L7b：有上限（40 条、并发 5、单条 15 秒），任何异常只打警告。结果并入 fetch_report.fulltext_fill。"""
+        try:
+            import httpx
+            from .extractors import ExtractorRegistry
+            from .processing.fulltext_fill import fill_direct_fulltext
+            ex = ExtractorRegistry(self.config.extractors).get("trafilatura")
+            if ex is None:
+                return
+            async with httpx.AsyncClient(timeout=15.0) as client:
+                stats = await fill_direct_fulltext(items, ex, client)
+            self.console.print(
+                f"[cyan]L7b 短条目直抓原文：候选 {stats['direct_candidates']} 条，补上 {stats['direct_filled']} 条[/cyan]"
+            )
+            self._update_fetch_report(fulltext_fill_direct=stats)
+        except Exception as exc:  # noqa: BLE001
+            self.console.print(f"[yellow]警告: L7b 直抓原文失败（{exc}），按原正文打分[/yellow]")
 
     def merge_cross_source_duplicates(self, items: List[ContentItem]) -> List[ContentItem]:
         """Merge items that point to the same URL from different sources.

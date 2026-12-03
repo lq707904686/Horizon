@@ -550,6 +550,15 @@ class GDELTConfig(BaseModel):
     profile: ProfileRoute = None
 
 
+class GoogleNewsExtraQuery(BaseModel):
+    """额外一路 Google News 搜索（2026-12-03 v2 定案 #3：雷达补职场方向来源）。"""
+
+    query: str
+    category: Optional[str] = None
+    max_results: int = 30
+    name: Optional[str] = None
+
+
 class GoogleNewsConfig(BaseModel):
     """Google News RSS search source configuration.
 
@@ -570,6 +579,8 @@ class GoogleNewsConfig(BaseModel):
     # the full article text behind each feed entry. Same key as
     # RSSSourceConfig.content_extractor; None keeps the feed summary only.
     content_extractor: Optional[str] = None
+    # 额外搜索（每路独立 max_results / category；与主查询按链接去重）。空列表＝旧行为。
+    extra_queries: List[GoogleNewsExtraQuery] = Field(default_factory=list)
 
 
 class BilibiliConfig(BaseModel):
