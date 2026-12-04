@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 533,
+  "item_count": 472,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 441,
-      "duration_sec": 94.51
+      "item_count": 385,
+      "duration_sec": 121.08
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 78,
-      "duration_sec": 14.55
+      "item_count": 73,
+      "duration_sec": 12.91
     },
     {
       "source": "Bilibili",
       "status": "success",
       "item_count": 14,
-      "duration_sec": 1.43
+      "duration_sec": 1.27
     },
     {
       "source": "YouTube",
@@ -31,70 +31,30 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 328,
-    "short_total": 454,
-    "filled_hotlist": 5,
-    "pool": 76,
-    "filled": 7,
+    "hotlist_short": 285,
+    "short_total": 405,
+    "filled_hotlist": 1,
+    "pool": 67,
+    "filled": 2,
     "pairs": [
       {
-        "hot": "女子称妇科手术后体内发现一只手套",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "女子称妇科手术后体内发现一只手套：院方质疑女子自行塞入，云南卫健部门已介入处理",
+        "hot": "如何评价「全面实行中小学生每天一节体育课」？",
+        "hot_src": "知乎热榜",
+        "src": "中新网·社会",
+        "title": "每天一节体育课 浙江为儿童身心健康划硬指标",
+        "title_cov": 0.375,
+        "body_cov": 0.688
+      },
+      {
+        "hot": "8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低",
+        "hot_src": "36氪最新文章",
+        "src": "36氪24小时热榜",
+        "title": "8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低",
         "title_cov": 1.0,
         "body_cov": 1.0
-      },
-      {
-        "hot": "人类最复杂的密码体系或被AI攻破",
-        "hot_src": "头条热榜",
-        "src": "爱范儿",
-        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-        "title_cov": 0.231,
-        "body_cov": 0.462
-      },
-      {
-        "hot": "巴菲特语录",
-        "hot_src": "微博热搜榜",
-        "src": "36氪24小时热榜",
-        "title": "8点1氪丨可口可乐发文悼念巴菲特，股神曾自曝每天喝5听可乐；2027年电脑数码国补将取消？多平台客服回应；字节剪映系换帅：支颖任负责人",
-        "title_cov": 0.5,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "人民的大师",
-        "hot_src": "哔哩哔哩全站日榜",
-        "src": "中新网·法治",
-        "title": "壹时评：让宪法走进人民群众，让法治融入日常生活",
-        "title_cov": 0.25,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？",
-        "hot_src": "知乎热榜",
-        "src": "爱范儿",
-        "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
-        "title_cov": 0.2,
-        "body_cov": 0.75
-      },
-      {
-        "hot": "微信推送8.0.81版本更新，正式完成iPhone Duo适配",
-        "hot_src": "36氪最新文章",
-        "src": "爱范儿",
-        "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
-        "title_cov": 0.286,
-        "body_cov": 0.786
-      },
-      {
-        "hot": "沈晓明被查，湖南省人大常委会党组、省政府党组、省政协党组：坚决拥护党中央决定",
-        "hot_src": "澎湃·热闻",
-        "src": "澎湃·热闻",
-        "title": "沈晓明被查，湖南省委常委会召开会议：坚决拥护党中央决定",
-        "title_cov": 0.615,
-        "body_cov": 0.654
       }
     ]
   },
@@ -104,7 +64,7 @@
     "direct_failed": 31,
     "direct_pairs": [
       {
-        "hot": "50亿棕榈油诈骗大案二审维持原判，金龙鱼回应继续申诉",
+        "hot": "中国将探索延长义务教育年限",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -114,17 +74,32 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "是时候重估中芯国际了",
+        "hot": "50亿棕榈油诈骗大案二审维持原判，金龙鱼回应继续申诉",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "跟着产业链“出海”  金融护航新能源企业一体化突围与全球征途",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "晚间公告丨12月2日这些公告有看头",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "绝望的年轻人，正让国家变成恐惧之地",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "董明珠痛骂的造车害虫，到底是谁？",
-        "src": "虎嗅网热文",
+        "hot": "2.74万亿参数的M4发了，能破密码的那部分没放出来",
+        "src": "虎嗅",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "两个女性，一个25岁，一个31岁，都从事那种行业",
+        "hot": "湖南零食帮：把价格打穿，然后被价格困住",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -132,23 +107,8 @@
         "hot": "世界第一大国，人口也要负增长了",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
-      },
-      {
-        "hot": "一个简单但非常顶级的社交原则",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "沃伦·巴菲特：一个伟大的美国人，一位了不起的老师",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "停产风波中的娃哈哈员工：“搞不懂宗馥莉要干什么”",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 530
+  "analyzed": 472
 }
