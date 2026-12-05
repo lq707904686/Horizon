@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 472,
+  "item_count": 447,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 385,
-      "duration_sec": 121.08
+      "item_count": 362,
+      "duration_sec": 76.56
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 73,
-      "duration_sec": 12.91
+      "item_count": 74,
+      "duration_sec": 8.33
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 14,
-      "duration_sec": 1.27
+      "item_count": 11,
+      "duration_sec": 0.44
     },
     {
       "source": "YouTube",
@@ -31,37 +31,133 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 285,
-    "short_total": 405,
-    "filled_hotlist": 1,
-    "pool": 67,
-    "filled": 2,
+    "hotlist_short": 266,
+    "short_total": 384,
+    "filled_hotlist": 10,
+    "pool": 63,
+    "filled": 14,
     "pairs": [
       {
-        "hot": "如何评价「全面实行中小学生每天一节体育课」？",
+        "hot": "“生1个奖励1万 生10个奖励10万”",
+        "hot_src": "百度热搜",
+        "src": "36氪24小时热榜",
+        "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+        "title_cov": 0.5,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "国务院安委会挂牌督办26死隧道事故",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "中国国务院安委会挂牌督办宁德福鼎段吉坑隧道车辆着火事故查处",
+        "title_cov": 0.786,
+        "body_cov": 0.786
+      },
+      {
+        "hot": "“机器虎”亮相中国航展",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
+        "title_cov": 0.333,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "长三角多地暖意升级民众短袖返场",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "长三角多地暖意“爆棚” 民众短袖“返场”",
+        "title_cov": 0.714,
+        "body_cov": 0.786
+      },
+      {
+        "hot": "菲船抵近中方科考船 中方喷射水炮",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "菲海警船蓄意抵近中方科考船，中国海警局：立即停止挑衅滋扰和虚假叙事",
+        "title_cov": 0.5,
+        "body_cov": 0.75
+      },
+      {
+        "hot": "沈海高速隧道事故救援进展",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "沈海高速隧道着火事故最新通报：客车及货车驾驶员等5人被控制",
+        "title_cov": 0.545,
+        "body_cov": 0.636
+      },
+      {
+        "hot": "沈海高速隧道事故已致26人死亡",
+        "hot_src": "微博热搜榜",
+        "src": "中新网·社会",
+        "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
+        "title_cov": 0.583,
+        "body_cov": 0.75
+      },
+      {
+        "hot": "国务院安委会对沈海高速隧道起火事故挂牌督办",
         "hot_src": "知乎热榜",
         "src": "中新网·社会",
-        "title": "每天一节体育课 浙江为儿童身心健康划硬指标",
-        "title_cov": 0.375,
+        "title": "直击沈海高速一隧道起火事故现场：滞留车辆疏导完毕 隧道仍限制通行",
+        "title_cov": 0.4,
+        "body_cov": 0.8
+      },
+      {
+        "hot": "如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？",
+        "hot_src": "知乎热榜",
+        "src": "36氪24小时热榜",
+        "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+        "title_cov": 0.5,
+        "body_cov": 0.714
+      },
+      {
+        "hot": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+        "hot_src": "36氪最新文章",
+        "src": "36氪24小时热榜",
+        "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "12月5日至8日 我国将出现大范围雨雪和寒潮天气",
+        "hot_src": "财联社电报",
+        "src": "中新网·社会",
+        "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
+        "title_cov": 0.222,
+        "body_cov": 0.722
+      },
+      {
+        "hot": "沈海高速福鼎段吉坑隧道起火现场示意图",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
+        "title_cov": 0.625,
         "body_cov": 0.688
       },
       {
-        "hot": "8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低",
-        "hot_src": "36氪最新文章",
-        "src": "36氪24小时热榜",
-        "title": "8点1氪丨12306新增“不要分配静音车厢”功能；iPhone Duo被曝因破裂太多，替换屏幕和零件不够用；比特币创2年来价格新低",
+        "hot": "沈海高速隧道被困者多为大巴车上人员，大巴车司机被警方控制",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "沈海高速福鼎隧道着火事故：大巴司机被警方控制",
+        "title_cov": 0.478,
+        "body_cov": 0.609
+      },
+      {
+        "hot": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
         "title_cov": 1.0,
         "body_cov": 1.0
       }
     ]
   },
   "fulltext_fill_direct": {
-    "direct_candidates": 40,
-    "direct_filled": 9,
-    "direct_failed": 31,
+    "direct_candidates": 37,
+    "direct_filled": 5,
+    "direct_failed": 32,
     "direct_pairs": [
       {
         "hot": "中国将探索延长义务教育年限",
@@ -69,17 +165,7 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "平安产险龙泉：让创新更有底气、成长更有保障、出海更有信心",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "50亿棕榈油诈骗大案二审维持原判，金龙鱼回应继续申诉",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "跟着产业链“出海”  金融护航新能源企业一体化突围与全球征途",
+        "hot": "美银警告！市场正闪现2008金融危机与日本房地产泡沫破裂前信号",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -89,26 +175,16 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "绝望的年轻人，正让国家变成恐惧之地",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
+        "hot": "跟着产业链“出海”  金融护航新能源企业一体化突围与全球征途",
+        "src": "第一财经",
+        "host": "www.yicai.com"
       },
       {
-        "hot": "2.74万亿参数的M4发了，能破密码的那部分没放出来",
-        "src": "虎嗅",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "湖南零食帮：把价格打穿，然后被价格困住",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "世界第一大国，人口也要负增长了",
+        "hot": "又一个大师进去了",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 472
+  "analyzed": 447
 }
