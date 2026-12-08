@@ -108,6 +108,20 @@
       {
         "category": "热榜",
         "enabled": true,
+        "name": "头条推荐(OpenCLI)",
+        "profile": "renxing",
+        "url": "http://127.0.0.1:8123/opencli_toutiao_recommend.xml"
+      },
+      {
+        "category": "热榜",
+        "enabled": true,
+        "name": "牛客热帖(OpenCLI)",
+        "profile": "renxing",
+        "url": "http://127.0.0.1:8123/opencli_nowcoder_trending.xml"
+      },
+      {
+        "category": "热榜",
+        "enabled": true,
         "name": "微信24h热文榜",
         "profile": "renxing",
         "url": "http://127.0.0.1:8123/weixin.xml"

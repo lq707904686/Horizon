@@ -87,6 +87,23 @@ jobs:
       - name: 抓取热榜（百度/头条/今日热榜5节点）
         run: python tools/fetch_hotlists.py --out-dir data/hotlists
 
+      # 2026-12-08 用户令「OpenCLI 2.0.3 服务于我们的雷达」：免登录源（头条推荐 / 牛客热帖）。
+      # 版本锁 2.0.3；整步软失败（装不上 / 超时 / 报错 → 该源写空文件 0 条），
+      # 不进下面 test -s 的 9 文件硬检查，不影响其他源和整轮。
+      - name: Set up Node（OpenCLI 用）
+        continue-on-error: true
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 抓取 OpenCLI 免登录源（软失败）
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          npm install -g @jackwener/opencli@2.0.3 || { echo "opencli 安装失败，本轮 OpenCLI 源 0 条"; exit 0; }
+          opencli --version || true
+          python tools/fetch_opencli.py --out-dir data/hotlists --bin opencli
+
       - name: 本地 serving 热榜 RSS
         run: |
           nohup python3 -m http.server 8123 --directory data/hotlists >/tmp/hotlists-server.log 2>&1 &
@@ -159,7 +176,7 @@ jobs:
           git add hotspots.json data/score_distribution.json
           # P318-6/7/9：抓取报告、热榜首见日、跨轮事件库随 hotspots 一起提交，
           # 否则 runner 是一次性的、跨日状态全丢（文件不存在时跳过，不报错）。
-          for f in data/fetch_report.json data/hotlists_seen.json data/event_history.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/fetch_report.json data/hotlists_seen.json data/opencli_seen.json data/event_history.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || git commit -m "🎯 每日爆款选题 $(date +'%Y-%m-%d')"
           # 2026-11-25 通查：雷达一跑 1–4 小时，期间 main 常被同步提交推进（11-24 14:51 那次
           # 延迟定时跑跑完 3h48m 后 push 被 rejected (fetch first)，hotspots 与 gh-pages 简报全丢）。
