@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 528,
+  "item_count": 519,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 441,
-      "duration_sec": 106.16
+      "item_count": 427,
+      "duration_sec": 94.61
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 78,
-      "duration_sec": 17.08
+      "item_count": 80,
+      "duration_sec": 13.43
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 9,
-      "duration_sec": 1.43
+      "item_count": 12,
+      "duration_sec": 0.55
     },
     {
       "source": "YouTube",
@@ -31,88 +31,72 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 337,
-    "short_total": 458,
-    "filled_hotlist": 8,
-    "pool": 70,
-    "filled": 8,
+    "hotlist_short": 331,
+    "short_total": 462,
+    "filled_hotlist": 3,
+    "pool": 57,
+    "filled": 6,
     "pairs": [
       {
-        "hot": "“22亿巨贪”杨有林被执行死刑",
+        "hot": "小米18起售价5499元",
         "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "涉案金额超22亿，杨有林被执行死刑",
-        "title_cov": 0.8,
-        "body_cov": 0.8
-      },
-      {
-        "hot": "媒体：对巨贪适用死刑击碎腐败侥幸",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "马上评｜对巨贪适用死刑，击碎腐败侥幸",
-        "title_cov": 0.846,
-        "body_cov": 0.846
-      },
-      {
-        "hot": "梁杰财声援渠道",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "梁杰财之死引发三重追问：地铁暴力、少年司法与亚裔安全",
-        "title_cov": 0.333,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "杨有林受贿22.14亿余元",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "涉案金额超22亿，杨有林被执行死刑",
-        "title_cov": 0.286,
-        "body_cov": 0.857
-      },
-      {
-        "hot": "杨有林被执行死刑",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "涉案金额超22亿，杨有林被执行死刑",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "梁杰财案15岁女嫌犯8次被捕",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "梁杰财案涉案13岁少年家庭曝光：父亲离家不归，母亲酗酒开派对",
-        "title_cov": 0.3,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "WTT 香港总决赛，林诗栋 1-4 户上隼辅，一轮游止步 16 强，如何评价本场比赛？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "林诗栋不敌户上隼辅遭一轮游，WTT单赛季最佳仅冠军赛四强",
-        "title_cov": 0.348,
-        "body_cov": 0.783
-      },
-      {
-        "hot": "刚刚，Nano Banana 3炸场，这次直接瞄准Photoshop？",
-        "hot_src": "36氪24小时热榜",
         "src": "爱范儿",
-        "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
-        "title_cov": 0.273,
-        "body_cov": 0.455
+        "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+        "title_cov": 0.6,
+        "body_cov": 0.6
+      },
+      {
+        "hot": "小米手表6",
+        "hot_src": "微博热搜榜",
+        "src": "爱范儿",
+        "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+        "title_cov": 0.25,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点",
+        "hot_src": "第一财经",
+        "src": "澎湃·热闻",
+        "title": "美联储如期加息25个基点，点阵图预计明年或再加息两次（附声明全文）",
+        "title_cov": 0.4,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "小米18正式发布，5499元起售",
+        "hot_src": "36氪最新文章",
+        "src": "爱范儿",
+        "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+        "title_cov": 0.571,
+        "body_cov": 0.571
+      },
+      {
+        "hot": "小米AI眼镜Pro正式发布",
+        "hot_src": "36氪最新文章",
+        "src": "爱范儿",
+        "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+        "title_cov": 0.333,
+        "body_cov": 0.667
+      },
+      {
+        "hot": "烟台科技学院通报“师生互扇巴掌”：已与涉事老师解除合同",
+        "hot_src": "澎湃·热闻",
+        "src": "澎湃·热闻",
+        "title": "“与学生互扇巴掌”当事教师：从业近30年，为此事感到寒心与丢人",
+        "title_cov": 0.2,
+        "body_cov": 0.6
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 11,
-    "direct_failed": 29,
+    "direct_filled": 10,
+    "direct_failed": 30,
     "direct_pairs": [
       {
-        "hot": "11月销量前十仅一款燃油车",
+        "hot": "茶饮品牌密集“买一送一”，存量市场下的行业转向",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -127,22 +111,12 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "急刹车！美国11月非农意外下滑，美联储明年重启降息？",
+        "hot": "特斯拉、蔚来、小鹏等：智驾要收费了",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "一个足以改变你人生的人性潜规则",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "美团被撞了一下腰",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "一夜之间，它凭啥从斩杀线翻红？",
+        "hot": "永远不要在朋友圈分享3件事",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -152,21 +126,26 @@
         "host": "www.huxiu.com"
       },
       {
-        "hot": "电商已死，死于“利润”而不是“交易”",
+        "hot": "50元一条，新型擦边围猎中老年人",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "性早熟的中国孩子，越来越多了",
+        "hot": "一夜之间，它凭啥从斩杀线翻红？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "永远不要在朋友圈分享3件事",
+        "hot": "具身最大自我欺骗：假装有商业模式",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "张一鸣2800亿重仓",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 528
+  "analyzed": 519
 }
