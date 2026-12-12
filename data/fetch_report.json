@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 549,
+  "item_count": 509,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 449,
-      "duration_sec": 99.48
+      "item_count": 423,
+      "duration_sec": 93.51
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 83,
-      "duration_sec": 12.46
+      "item_count": 76,
+      "duration_sec": 11.23
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 17,
-      "duration_sec": 0.65
+      "item_count": 10,
+      "duration_sec": 1.2
     },
     {
       "source": "YouTube",
@@ -31,156 +31,135 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 347,
-    "short_total": 481,
-    "filled_hotlist": 12,
-    "pool": 68,
-    "filled": 14,
+    "hotlist_short": 338,
+    "short_total": 451,
+    "filled_hotlist": 11,
+    "pool": 58,
+    "filled": 12,
     "pairs": [
       {
-        "hot": "“数”读中央经济工作会议",
+        "hot": "塞尔维亚爆炸致14名中国公民留院治疗",
         "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "中央经济工作会议深读｜明年养老金将继续提高，持续发力托举“养老底”",
-        "title_cov": 0.875,
-        "body_cov": 0.875
+        "src": "财联社电报",
+        "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+        "title_cov": 0.214,
+        "body_cov": 0.5
       },
       {
-        "hot": "湖北原省长王晓东被双开",
+        "hot": "女副部卢小青被查",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "王晓东被“双开”，湖北：坚决拥护党中央决定",
+        "title": "江西省委原常委、宣传部原部长卢小青被查",
+        "title_cov": 0.571,
+        "body_cov": 0.571
+      },
+      {
+        "hot": "航拍塞尔维亚爆炸现场",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
         "title_cov": 0.5,
         "body_cov": 0.5
       },
       {
-        "hot": "中国文联新一届领导名单公布",
-        "hot_src": "头条热榜",
+        "hot": "塞尔维亚爆炸已超1000人受伤",
+        "hot_src": "微博热搜榜",
         "src": "澎湃·热闻",
-        "title": "新一届中国作协主席团委员名单公布，上海作家孙甘露、马伯庸在列",
-        "title_cov": 0.455,
-        "body_cov": 0.727
+        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
+        "title_cov": 0.8,
+        "body_cov": 0.8
       },
       {
-        "hot": "王晓东被双开 湖北省委表态",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "王晓东被“双开”，湖北：坚决拥护党中央决定",
-        "title_cov": 0.5,
-        "body_cov": 0.7
-      },
-      {
-        "hot": "G20迈阿密峰会邀请名单的“门道”",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "一图世界｜G20@迈阿密：要划的重点都在这里",
-        "title_cov": 0.273,
-        "body_cov": 0.545
-      },
-      {
-        "hot": "中国作协新一届领导机构产生",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "新一届中国作协主席团委员名单公布，上海作家孙甘露、马伯庸在列",
-        "title_cov": 0.364,
+        "hot": "《影之刃零》TGA2026 获最佳动作游戏",
+        "hot_src": "哔哩哔哩全站日榜",
+        "src": "爱范儿",
+        "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "title_cov": 0.818,
         "body_cov": 0.818
       },
       {
-        "hot": "美联储宣布加息25个基点",
-        "hot_src": "微信24h热文榜",
+        "hot": "《影之刃零》获TGA最佳动作游戏",
+        "hot_src": "哔哩哔哩全站日榜",
+        "src": "爱范儿",
+        "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
+        "hot_src": "财联社电报",
+        "src": "中新网·社会",
+        "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "title_cov": 0.579,
+        "body_cov": 0.684
+      },
+      {
+        "hot": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
+        "hot_src": "财联社电报",
         "src": "澎湃·热闻",
-        "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？",
+        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
         "title_cov": 0.333,
-        "body_cov": 0.889
+        "body_cov": 0.542
       },
       {
-        "hot": "特朗普抗议无效！美联储鹰派加息，明年或再上调50个基点",
-        "hot_src": "第一财经",
-        "src": "澎湃·热闻",
-        "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？",
-        "title_cov": 0.25,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "美股大型科技股盘前涨跌不一，Meta涨超1%",
-        "hot_src": "36氪最新文章",
-        "src": "财联社电报",
-        "title": "美股三大指数收盘涨跌不一 费城半导体指数大涨超4%",
-        "title_cov": 0.333,
-        "body_cov": 0.733
-      },
-      {
-        "hot": "CFTC：截至12月8日当周 股票基金投机者将标普500 CME期货净空头头寸减少18,082份合约",
+        "hot": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
         "hot_src": "财联社电报",
         "src": "财联社电报",
-        "title": "CFTC：截至12月8日当周 投机者将CBOT美国2年期国债期货净空头头寸减少88,385份合约",
-        "title_cov": 0.655,
-        "body_cov": 0.655
+        "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+        "title_cov": 0.211,
+        "body_cov": 0.632
       },
       {
-        "hot": "CFTC：截至12月8日当周 COMEX黄金投机者将净多头头寸增加9,409份合约",
+        "hot": "安徽省启动低温雨雪冰冻灾害四级应急响应",
         "hot_src": "财联社电报",
-        "src": "财联社电报",
-        "title": "CFTC：截至12月8日当周 投机者将CBOT美国2年期国债期货净空头头寸减少88,385份合约",
-        "title_cov": 0.565,
-        "body_cov": 0.652
+        "src": "中新网·社会",
+        "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "title_cov": 0.833,
+        "body_cov": 0.833
       },
       {
-        "hot": "CFTC：截至12月8日当周 投机者将WTI原油期货净多头头寸减少20,366份合约",
-        "hot_src": "财联社电报",
-        "src": "财联社电报",
-        "title": "CFTC：截至12月8日当周 投机者将CBOT美国2年期国债期货净空头头寸减少88,385份合约",
-        "title_cov": 0.708,
-        "body_cov": 0.792
-      },
-      {
-        "hot": "《时代》26年年度人物，只给了Claude之父",
+        "hot": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
         "hot_src": "36氪24小时热榜",
         "src": "爱范儿",
-        "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
-        "title_cov": 0.2,
-        "body_cov": 0.6
+        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+        "title_cov": 1.0,
+        "body_cov": 1.0
       },
       {
-        "hot": "我国新增4个联合国旅游组织“最佳旅游乡村”",
-        "hot_src": "澎湃·热闻",
-        "src": "中新网·社会",
-        "title": "（走进中国乡村）“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
-        "title_cov": 0.333,
-        "body_cov": 0.667
+        "hot": "财政部：明年要实施更加积极有效的财政政策 更加注重惠民生、促消费、增后劲 - 证券之星",
+        "hot_src": "google_news",
+        "src": "财联社电报",
+        "title": "财政部：明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度",
+        "title_cov": 0.571,
+        "body_cov": 0.893
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 7,
-    "direct_failed": 33,
+    "direct_filled": 6,
+    "direct_failed": 34,
     "direct_pairs": [
-      {
-        "hot": "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "茶饮品牌密集“买一送一”，存量市场下的行业转向",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
       {
         "hot": "中央定调生育政策，促进人口长期均衡可持续发展",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "大众前CEO：别买中国车，五年后或一文不值",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
+        "hot": "明年1月1日起，多项汽车新国标要强制执行了",
+        "src": "第一财经",
+        "host": "www.yicai.com"
       },
       {
-        "hot": "张一鸣2800亿重仓",
+        "hot": "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "“中产的第一块表”，中国年轻人不想买了",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -190,11 +169,11 @@
         "host": "www.huxiu.com"
       },
       {
-        "hot": "具身最大自我欺骗：假装有商业模式",
+        "hot": "大众前CEO：别买中国车，五年后或一文不值",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 549
+  "analyzed": 509
 }

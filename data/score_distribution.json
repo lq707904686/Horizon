@@ -2774,6 +2774,105 @@
           "selected": 0
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "total_items": 13,
+      "candidate_pool_total": 509,
+      "max_score": 9.0,
+      "count_ge_7": 3,
+      "count_ge_5": 13,
+      "bands": {
+        "below_5": 0,
+        "5.0-5.9": 7,
+        "6.0-6.9": 3,
+        "7.0-7.9": 1,
+        "8.0+": 2
+      },
+      "funnel": {
+        "fetched": 509,
+        "analyzed": 509,
+        "ge_5": 13,
+        "ge_7": 3
+      },
+      "opening_types": {
+        "热点": 10,
+        "真实案例": 3
+      },
+      "per_source_unit": "条目数（简报内带分条目，按条目计）",
+      "per_source": {
+        "澎湃": 4,
+        "Google News": 2,
+        "百度热搜": 1,
+        "头条推荐(OpenCLI)": 1,
+        "微信24h热文榜": 1,
+        "中新网": 1,
+        "头条热榜": 1,
+        "牛客热帖(OpenCLI)": 1,
+        "知乎热榜": 1
+      },
+      "kept_source_shares": [
+        {
+          "source": "澎湃",
+          "count": 9,
+          "share": 1.0,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        }
+      ],
+      "source_quota_warn": [
+        "澎湃"
+      ],
+      "per_column": {
+        "看职场": {
+          "items": 3,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "带队伍": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做生意": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做销售": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "去创业": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "过日子": {
+          "items": 10,
+          "ge_7": 2,
+          "selected": 6
+        },
+        "其他": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        }
+      },
+      "per_line": {
+        "职场里的人性": {
+          "selected": 3
+        },
+        "生活里的人性": {
+          "selected": 6
+        },
+        "人情和过日子": {
+          "selected": 0
+        },
+        "其他": {
+          "selected": 0
+        }
+      }
     }
   ],
   "brief_runs": {
@@ -3268,6 +3367,28 @@
       "version": 1,
       "final_ge7": 8,
       "final_max": 8.5,
+      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
+    },
+    "2026-12-13": {
+      "log": [
+        {
+          "at": "2026-12-13T05:27:57",
+          "action": "first",
+          "new": {
+            "items": 13,
+            "ge7": 3,
+            "max": 9.0
+          },
+          "pub": null,
+          "published_source": "git:gh-pages（当天无已发布版）"
+        }
+      ],
+      "generations": 1,
+      "overwrites": 0,
+      "kept": 0,
+      "version": 1,
+      "final_ge7": 3,
+      "final_max": 9.0,
       "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
     }
   }
