@@ -9,20 +9,20 @@
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 423,
-      "duration_sec": 93.51
+      "item_count": 434,
+      "duration_sec": 77.38
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 76,
-      "duration_sec": 11.23
+      "item_count": 71,
+      "duration_sec": 10.89
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 10,
-      "duration_sec": 1.2
+      "item_count": 4,
+      "duration_sec": 1.14
     },
     {
       "source": "YouTube",
@@ -31,110 +31,78 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 338,
-    "short_total": 451,
-    "filled_hotlist": 11,
-    "pool": 58,
-    "filled": 12,
+    "hotlist_short": 357,
+    "short_total": 462,
+    "filled_hotlist": 6,
+    "pool": 47,
+    "filled": 8,
     "pairs": [
       {
-        "hot": "塞尔维亚爆炸致14名中国公民留院治疗",
-        "hot_src": "头条热榜",
-        "src": "财联社电报",
-        "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-        "title_cov": 0.214,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "女副部卢小青被查",
-        "hot_src": "头条热榜",
+        "hot": "习近平抵达美国迈阿密出席G20峰会",
+        "hot_src": "百度热搜",
         "src": "澎湃·热闻",
-        "title": "江西省委原常委、宣传部原部长卢小青被查",
-        "title_cov": 0.571,
-        "body_cov": 0.571
+        "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
+        "title_cov": 0.231,
+        "body_cov": 0.462
       },
       {
-        "hot": "航拍塞尔维亚爆炸现场",
+        "hot": "顺风车司机猥亵女乘客被行拘6日",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
-        "title_cov": 0.5,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "塞尔维亚爆炸已超1000人受伤",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
-        "title_cov": 0.8,
-        "body_cov": 0.8
-      },
-      {
-        "hot": "《影之刃零》TGA2026 获最佳动作游戏",
-        "hot_src": "哔哩哔哩全站日榜",
-        "src": "爱范儿",
-        "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-        "title_cov": 0.818,
-        "body_cov": 0.818
-      },
-      {
-        "hot": "《影之刃零》获TGA最佳动作游戏",
-        "hot_src": "哔哩哔哩全站日榜",
-        "src": "爱范儿",
-        "title": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
+        "title": "顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
-        "hot_src": "财联社电报",
+        "hot": "G20迈阿密峰会",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
+        "title_cov": 0.6,
+        "body_cov": 0.8
+      },
+      {
+        "hot": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
+        "hot_src": "哔哩哔哩全站日榜",
         "src": "中新网·社会",
-        "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
         "title_cov": 0.579,
         "body_cov": 0.684
       },
       {
-        "hot": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天",
-        "hot_src": "财联社电报",
+        "hot": "如何评价 OpenAI 提出「算术张量几何」，解决了包括 ABC 、 ERH 、沙努尔猜想等一众难题？",
+        "hot_src": "知乎热榜",
         "src": "澎湃·热闻",
-        "title": "军工厂爆炸已致超1000人受伤，塞尔维亚取消总统选举竞选活动",
-        "title_cov": 0.333,
-        "body_cov": 0.542
+        "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+        "title_cov": 0.208,
+        "body_cov": 0.458
       },
       {
-        "hot": "塞军工厂爆炸波及邻近中企 20余名中方员工受伤",
-        "hot_src": "财联社电报",
-        "src": "财联社电报",
-        "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
-        "title_cov": 0.211,
-        "body_cov": 0.632
+        "hot": "OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？",
+        "hot_src": "知乎热榜",
+        "src": "澎湃·热闻",
+        "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+        "title_cov": 0.286,
+        "body_cov": 0.536
       },
       {
-        "hot": "安徽省启动低温雨雪冰冻灾害四级应急响应",
-        "hot_src": "财联社电报",
+        "hot": "直播丨“铭记历史 珍爱和平”2026年南京大屠杀死难者国家公祭日",
+        "hot_src": "澎湃·热闻",
         "src": "中新网·社会",
-        "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
-        "title_cov": 0.833,
-        "body_cov": 0.833
+        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
+        "title_cov": 0.524,
+        "body_cov": 0.857
       },
       {
-        "hot": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-        "hot_src": "36氪24小时热榜",
-        "src": "爱范儿",
-        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "财政部：明年要实施更加积极有效的财政政策 更加注重惠民生、促消费、增后劲 - 证券之星",
-        "hot_src": "google_news",
-        "src": "财联社电报",
-        "title": "财政部：明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度",
-        "title_cov": 0.571,
-        "body_cov": 0.893
+        "hot": "南京大屠杀死难者国家公祭日｜以国之名，悼我同胞",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
+        "title_cov": 0.647,
+        "body_cov": 0.706
       }
     ]
   },
@@ -144,7 +112,7 @@
     "direct_failed": 34,
     "direct_pairs": [
       {
-        "hot": "中央定调生育政策，促进人口长期均衡可持续发展",
+        "hot": "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -154,7 +122,12 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "平安产险龙泉：以农业保险“四张名片”服务乡村全面振兴",
+        "hot": "多地政策引导住房品质提升，“好房子”建设新一轮周期开启",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "羊年生肖酒扎堆上新：热度下降、渠道观望，“换皮”玩法难以为继",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -164,12 +137,7 @@
         "host": "www.huxiu.com"
       },
       {
-        "hot": "一个分销时代的终结，卖一箱倒亏4元、巨头狂砍数百家渠道，经销商年底集体掀桌子",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "大众前CEO：别买中国车，五年后或一文不值",
+        "hot": "现在的年轻人，找对象到底有多能装？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
