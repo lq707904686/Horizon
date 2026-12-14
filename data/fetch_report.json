@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 509,
+  "item_count": 536,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 434,
-      "duration_sec": 77.38
+      "item_count": 448,
+      "duration_sec": 111.57
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 71,
-      "duration_sec": 10.89
+      "item_count": 78,
+      "duration_sec": 14.67
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 4,
-      "duration_sec": 1.14
+      "item_count": 10,
+      "duration_sec": 1.39
     },
     {
       "source": "YouTube",
@@ -31,98 +31,152 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 357,
-    "short_total": 462,
-    "filled_hotlist": 6,
-    "pool": 47,
-    "filled": 8,
+    "hotlist_short": 346,
+    "short_total": 467,
+    "filled_hotlist": 11,
+    "pool": 68,
+    "filled": 16,
     "pairs": [
       {
-        "hot": "习近平抵达美国迈阿密出席G20峰会",
+        "hot": "习近平出席G20峰会并发表重要讲话",
         "hot_src": "百度热搜",
         "src": "澎湃·热闻",
-        "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
-        "title_cov": 0.231,
-        "body_cov": 0.462
+        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "title_cov": 0.923,
+        "body_cov": 0.923
       },
       {
-        "hot": "顺风车司机猥亵女乘客被行拘6日",
+        "hot": "甘肃会宁地震已致62人遇难",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
+        "title_cov": 0.5,
+        "body_cov": 0.9
+      },
+      {
+        "hot": "多方救援力量抵达甘肃会宁震中",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
+        "title_cov": 0.308,
+        "body_cov": 0.615
+      },
+      {
+        "hot": "小汽车摩托车消费税征收移至零售环节",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+        "title_cov": 0.312,
+        "body_cov": 0.812
       },
       {
-        "hot": "G20迈阿密峰会",
+        "hot": "问GPT6.3如何毁掉年轻人",
+        "hot_src": "微博热搜榜",
+        "src": "爱范儿",
+        "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+        "title_cov": 0.571,
+        "body_cov": 0.571
+      },
+      {
+        "hot": "调整消费税",
         "hot_src": "微博热搜榜",
         "src": "澎湃·热闻",
-        "title": "G20@迈阿密｜“人多”却未必“势众”，欧洲的关切会被边缘化吗",
-        "title_cov": 0.6,
-        "body_cov": 0.8
+        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+        "title_cov": 0.75,
+        "body_cov": 0.75
       },
       {
-        "hot": "第十三个南京大屠杀死难者国家公祭日，请留一分钟",
+        "hot": "会宁5.8级地震已安置甘肃受灾群众7525人",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
+        "title_cov": 0.357,
+        "body_cov": 0.643
+      },
+      {
+        "hot": "会宁地震亲历者说救援物资陆续到了",
+        "hot_src": "微博热搜榜",
+        "src": "中新网·社会",
+        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
+        "title_cov": 0.2,
+        "body_cov": 0.533
+      },
+      {
+        "hot": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
         "hot_src": "哔哩哔哩全站日榜",
-        "src": "中新网·社会",
-        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
-        "title_cov": 0.579,
-        "body_cov": 0.684
+        "src": "澎湃·热闻",
+        "title": "《上海书评》2026年度书单：在答案唾手可得的年代",
+        "title_cov": 0.5,
+        "body_cov": 0.5
       },
       {
-        "hot": "如何评价 OpenAI 提出「算术张量几何」，解决了包括 ABC 、 ERH 、沙努尔猜想等一众难题？",
+        "hot": "明年起消费税部分应税消费品征收环节后移，涵盖小汽车、珠宝玉石等品目，哪些信息值得关注？",
         "hot_src": "知乎热榜",
         "src": "澎湃·热闻",
-        "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-        "title_cov": 0.208,
-        "body_cov": 0.458
+        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+        "title_cov": 0.242,
+        "body_cov": 0.576
       },
       {
-        "hot": "OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？",
+        "hot": "明年起，我国调整部分消费税征收环节、税目、税率，有哪些信息值得关注？",
         "hot_src": "知乎热榜",
         "src": "澎湃·热闻",
-        "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-        "title_cov": 0.286,
-        "body_cov": 0.536
+        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+        "title_cov": 0.696,
+        "body_cov": 0.696
       },
       {
-        "hot": "直播丨“铭记历史 珍爱和平”2026年南京大屠杀死难者国家公祭日",
-        "hot_src": "澎湃·热闻",
-        "src": "中新网·社会",
-        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
-        "title_cov": 0.524,
-        "body_cov": 0.857
+        "hot": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
+        "hot_src": "36氪最新文章",
+        "src": "财联社电报",
+        "title": "美股收盘：三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低",
+        "title_cov": 0.2,
+        "body_cov": 0.533
       },
       {
-        "hot": "南京大屠杀死难者国家公祭日｜以国之名，悼我同胞",
+        "hot": "视频丨习近平出席二十国集团领导人第二十一次峰会",
+        "hot_src": "澎湃·热闻",
+        "src": "澎湃·热闻",
+        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "title_cov": 0.95,
+        "body_cov": 0.95
+      },
+      {
+        "hot": "直播丨甘肃会宁5.8级地震新闻发布会",
         "hot_src": "澎湃·热闻",
         "src": "中新网·社会",
-        "title": "侨乡腾冲市举行南京大屠杀死难者国家公祭日悼念活动",
-        "title_cov": 0.647,
-        "body_cov": 0.706
+        "title": "会宁5.8级地震致甘肃60人遇难  共救治伤员142人",
+        "title_cov": 0.385,
+        "body_cov": 0.769
+      },
+      {
+        "hot": "甘肃会宁5.8级地震已致61人遇难、百余人受伤",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "甘肃会宁5.8级地震属浅源逆冲型 仍可能有4至5级地震",
+        "title_cov": 0.4,
+        "body_cov": 0.667
+      },
+      {
+        "hot": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+        "hot_src": "bilibili",
+        "src": "澎湃·热闻",
+        "title": "《上海书评》2026年度书单：在答案唾手可得的年代",
+        "title_cov": 0.5,
+        "body_cov": 0.5
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 6,
-    "direct_failed": 34,
+    "direct_filled": 11,
+    "direct_failed": 29,
     "direct_pairs": [
       {
         "hot": "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "明年1月1日起，多项汽车新国标要强制执行了",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "多地政策引导住房品质提升，“好房子”建设新一轮周期开启",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -132,7 +186,32 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "“中产的第一块表”，中国年轻人不想买了",
+        "hot": "财政部确定明年财政十大工作要点，将适当提高养老金",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "多地政策引导住房品质提升，“好房子”建设新一轮周期开启",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "A股重要调整，明起实施",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "独家｜李笛炮轰沈向洋：小冰是怎样湮灭的",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "为什么“宁波炒饭情侣”让这么多人感到不适？其实，比彩礼更重要的，是谋生权与财权",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -140,8 +219,18 @@
         "hot": "现在的年轻人，找对象到底有多能装？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
+      },
+      {
+        "hot": "大模型，更残酷的一仗要来了",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 509
+  "analyzed": 535
 }
