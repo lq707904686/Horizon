@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 536,
+  "item_count": 555,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 448,
-      "duration_sec": 111.57
+      "item_count": 477,
+      "duration_sec": 167.74
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 78,
-      "duration_sec": 14.67
+      "item_count": 71,
+      "duration_sec": 16.37
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 10,
-      "duration_sec": 1.39
+      "item_count": 7,
+      "duration_sec": 1.56
     },
     {
       "source": "YouTube",
@@ -31,110 +31,94 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 346,
-    "short_total": 467,
-    "filled_hotlist": 11,
-    "pool": 68,
-    "filled": 16,
+    "hotlist_short": 375,
+    "short_total": 489,
+    "filled_hotlist": 10,
+    "pool": 65,
+    "filled": 11,
     "pairs": [
       {
-        "hot": "习近平出席G20峰会并发表重要讲话",
+        "hot": "习近平出席G20峰会第二阶段会议",
         "hot_src": "百度热搜",
         "src": "澎湃·热闻",
         "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "title_cov": 0.923,
-        "body_cov": 0.923
+        "title_cov": 0.5,
+        "body_cov": 0.833
       },
       {
-        "hot": "甘肃会宁地震已致62人遇难",
+        "hot": "国防部：日本公然撕下和平假面",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
-        "title_cov": 0.5,
+        "src": "澎湃·热闻",
+        "title": "国防部二问高市政府：到底想把日本的未来与地区和平安全引向何方",
+        "title_cov": 0.364,
+        "body_cov": 0.909
+      },
+      {
+        "hot": "特朗普亲自安排G20晚宴座次",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
+        "title_cov": 0.4,
         "body_cov": 0.9
       },
       {
-        "hot": "多方救援力量抵达甘肃会宁震中",
+        "hot": "甘肃会宁地震救援进展",
         "hot_src": "头条热榜",
         "src": "中新网·社会",
-        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
-        "title_cov": 0.308,
-        "body_cov": 0.615
+        "title": "甘肃会宁地震震中见闻：受灾民众生活保障有力有序",
+        "title_cov": 0.556,
+        "body_cov": 0.667
       },
       {
-        "hot": "小汽车摩托车消费税征收移至零售环节",
+        "hot": "甘肃会宁地震后各方救灾物资运抵震区",
         "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
+        "src": "中新网·社会",
+        "title": "甘肃会宁地震震中见闻：受灾民众生活保障有力有序",
         "title_cov": 0.312,
-        "body_cov": 0.812
+        "body_cov": 0.562
       },
       {
-        "hot": "问GPT6.3如何毁掉年轻人",
-        "hot_src": "微博热搜榜",
-        "src": "爱范儿",
-        "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
-        "title_cov": 0.571,
-        "body_cov": 0.571
-      },
-      {
-        "hot": "调整消费税",
+        "hot": "中美领导人在G20晚宴上交谈",
         "hot_src": "微博热搜榜",
         "src": "澎湃·热闻",
-        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
-        "title_cov": 0.75,
-        "body_cov": 0.75
-      },
-      {
-        "hot": "会宁5.8级地震已安置甘肃受灾群众7525人",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
-        "title_cov": 0.357,
-        "body_cov": 0.643
-      },
-      {
-        "hot": "会宁地震亲历者说救援物资陆续到了",
-        "hot_src": "微博热搜榜",
-        "src": "中新网·社会",
-        "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
-        "title_cov": 0.2,
-        "body_cov": 0.533
-      },
-      {
-        "hot": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-        "hot_src": "哔哩哔哩全站日榜",
-        "src": "澎湃·热闻",
-        "title": "《上海书评》2026年度书单：在答案唾手可得的年代",
-        "title_cov": 0.5,
+        "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
+        "title_cov": 0.4,
         "body_cov": 0.5
       },
       {
-        "hot": "明年起消费税部分应税消费品征收环节后移，涵盖小汽车、珠宝玉石等品目，哪些信息值得关注？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
-        "title_cov": 0.242,
-        "body_cov": 0.576
+        "hot": "你升级iOS27.3了吗",
+        "hot_src": "微博热搜榜",
+        "src": "少数派",
+        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+        "title_cov": 0.4,
+        "body_cov": 0.6
       },
       {
-        "hot": "明年起，我国调整部分消费税征收环节、税目、税率，有哪些信息值得关注？",
-        "hot_src": "知乎热榜",
+        "hot": "习近平出席二十国集团领导人第二十一次峰会第二阶段会议",
+        "hot_src": "财联社电报",
         "src": "澎湃·热闻",
-        "title": "明年起，我国调整部分消费税征收环节、税目、税率",
-        "title_cov": 0.696,
-        "body_cov": 0.696
+        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "title_cov": 0.783,
+        "body_cov": 0.957
       },
       {
-        "hot": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
-        "hot_src": "36氪最新文章",
-        "src": "财联社电报",
-        "title": "美股收盘：三大指数高开低走均收跌超1% 英伟达跌超3%创年内新低",
-        "title_cov": 0.2,
-        "body_cov": 0.533
+        "hot": "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+        "hot_src": "36氪24小时热榜",
+        "src": "爱范儿",
+        "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
+        "title_cov": 0.95,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "hot_src": "36氪24小时热榜",
+        "src": "爱范儿",
+        "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "title_cov": 1.0,
+        "body_cov": 1.0
       },
       {
         "hot": "视频丨习近平出席二十国集团领导人第二十一次峰会",
@@ -143,55 +127,16 @@
         "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
         "title_cov": 0.95,
         "body_cov": 0.95
-      },
-      {
-        "hot": "直播丨甘肃会宁5.8级地震新闻发布会",
-        "hot_src": "澎湃·热闻",
-        "src": "中新网·社会",
-        "title": "会宁5.8级地震致甘肃60人遇难  共救治伤员142人",
-        "title_cov": 0.385,
-        "body_cov": 0.769
-      },
-      {
-        "hot": "甘肃会宁5.8级地震已致61人遇难、百余人受伤",
-        "hot_src": "澎湃·热闻",
-        "src": "中新网·社会",
-        "title": "甘肃会宁5.8级地震属浅源逆冲型 仍可能有4至5级地震",
-        "title_cov": 0.4,
-        "body_cov": 0.667
-      },
-      {
-        "hot": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-        "hot_src": "bilibili",
-        "src": "澎湃·热闻",
-        "title": "《上海书评》2026年度书单：在答案唾手可得的年代",
-        "title_cov": 0.5,
-        "body_cov": 0.5
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 11,
-    "direct_failed": 29,
+    "direct_filled": 10,
+    "direct_failed": 30,
     "direct_pairs": [
       {
-        "hot": "独家｜宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "羊年生肖酒扎堆上新：热度下降、渠道观望，“换皮”玩法难以为继",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
         "hot": "财政部确定明年财政十大工作要点，将适当提高养老金",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "多地政策引导住房品质提升，“好房子”建设新一轮周期开启",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -201,9 +146,24 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "独家｜李笛炮轰沈向洋：小冰是怎样湮灭的",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
+        "hot": "上海国际金融中心“十五五”规划出炉：离岸金融、全球资管中心建设提速",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "国家医保局：辅助生殖进医保一年多生30万个娃",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "《复仇者联盟5》预售破1.7亿，能否拉升全年电影市场｜乐言商业",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "晚间公告丨12月11日这些公告有看头",
+        "src": "第一财经",
+        "host": "www.yicai.com"
       },
       {
         "hot": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
@@ -216,21 +176,16 @@
         "host": "www.huxiu.com"
       },
       {
-        "hot": "现在的年轻人，找对象到底有多能装？",
+        "hot": "骂谷爱凌=正确",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "大模型，更残酷的一仗要来了",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "曾把高铁静音车厢吹上热搜的人，怎么突然集体求“别把我分进去”",
+        "hot": "人民币，强得可怕",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 535
+  "analyzed": 554
 }

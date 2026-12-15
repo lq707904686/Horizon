@@ -3102,6 +3102,113 @@
       "column_zero_alerts": [
         "人情和过日子"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "total_items": 15,
+      "candidate_pool_total": 555,
+      "max_score": 8.0,
+      "count_ge_7": 3,
+      "count_ge_5": 15,
+      "bands": {
+        "below_5": 0,
+        "5.0-5.9": 7,
+        "6.0-6.9": 5,
+        "7.0-7.9": 2,
+        "8.0+": 1
+      },
+      "funnel": {
+        "fetched": 555,
+        "analyzed": 554,
+        "ge_5": 15,
+        "ge_7": 3
+      },
+      "opening_types": {
+        "真实案例": 10,
+        "热点": 4,
+        "反常识": 1
+      },
+      "per_source_unit": "条目数（简报内带分条目，按条目计）",
+      "per_source": {
+        "贴吧搜索": 5,
+        "澎湃": 4,
+        "爱范儿": 2,
+        "头条推荐(OpenCLI)": 1,
+        "微信24h热文榜": 1,
+        "中新网": 1,
+        "Google News": 1
+      },
+      "kept_source_shares": [
+        {
+          "source": "澎湃",
+          "count": 6,
+          "share": 0.6667,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "爱范儿",
+          "count": 3,
+          "share": 0.3333,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        }
+      ],
+      "source_quota_warn": [
+        "澎湃"
+      ],
+      "per_column": {
+        "看职场": {
+          "items": 4,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "带队伍": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做生意": {
+          "items": 1,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做销售": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "去创业": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "过日子": {
+          "items": 10,
+          "ge_7": 2,
+          "selected": 6
+        },
+        "其他": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        }
+      },
+      "per_line": {
+        "职场里的人性": {
+          "selected": 3
+        },
+        "生活里的人性": {
+          "selected": 6
+        },
+        "人情和过日子": {
+          "selected": 0
+        },
+        "其他": {
+          "selected": 0
+        }
+      },
+      "column_zero_alerts": [
+        "人情和过日子"
+      ]
     }
   ],
   "brief_runs": {
@@ -3662,6 +3769,28 @@
       "version": 1,
       "final_ge7": 4,
       "final_max": 7.5,
+      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
+    },
+    "2026-12-16": {
+      "log": [
+        {
+          "at": "2026-12-16T01:52:25",
+          "action": "first",
+          "new": {
+            "items": 15,
+            "ge7": 3,
+            "max": 8.0
+          },
+          "pub": null,
+          "published_source": "git:gh-pages（当天无已发布版）"
+        }
+      ],
+      "generations": 1,
+      "overwrites": 0,
+      "kept": 0,
+      "version": 1,
+      "final_ge7": 3,
+      "final_max": 8.0,
       "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
     }
   }
