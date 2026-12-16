@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 555,
+  "item_count": 580,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 477,
-      "duration_sec": 167.74
+      "item_count": 492,
+      "duration_sec": 143.4
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 71,
-      "duration_sec": 16.37
+      "item_count": 74,
+      "duration_sec": 9.32
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 7,
-      "duration_sec": 1.56
+      "item_count": 14,
+      "duration_sec": 1.04
     },
     {
       "source": "YouTube",
@@ -31,117 +31,64 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 375,
-    "short_total": 489,
-    "filled_hotlist": 10,
-    "pool": 65,
-    "filled": 11,
+    "hotlist_short": 394,
+    "short_total": 517,
+    "filled_hotlist": 5,
+    "pool": 63,
+    "filled": 5,
     "pairs": [
       {
-        "hot": "习近平出席G20峰会第二阶段会议",
-        "hot_src": "百度热搜",
-        "src": "澎湃·热闻",
-        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "title_cov": 0.5,
-        "body_cov": 0.833
-      },
-      {
-        "hot": "国防部：日本公然撕下和平假面",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "国防部二问高市政府：到底想把日本的未来与地区和平安全引向何方",
-        "title_cov": 0.364,
-        "body_cov": 0.909
-      },
-      {
-        "hot": "特朗普亲自安排G20晚宴座次",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
-        "title_cov": 0.4,
-        "body_cov": 0.9
-      },
-      {
-        "hot": "甘肃会宁地震救援进展",
+        "hot": "网络辟谣沙龙第四季在西安举行",
         "hot_src": "头条热榜",
         "src": "中新网·社会",
-        "title": "甘肃会宁地震震中见闻：受灾民众生活保障有力有序",
-        "title_cov": 0.556,
-        "body_cov": 0.667
+        "title": "西北网络辟谣联盟在西安启动",
+        "title_cov": 0.385,
+        "body_cov": 0.846
       },
       {
-        "hot": "甘肃会宁地震后各方救灾物资运抵震区",
+        "hot": "《复联5》口碑出炉",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "甘肃会宁地震震中见闻：受灾民众生活保障有力有序",
-        "title_cov": 0.312,
-        "body_cov": 0.562
-      },
-      {
-        "hot": "中美领导人在G20晚宴上交谈",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
-        "title_cov": 0.4,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "你升级iOS27.3了吗",
-        "hot_src": "微博热搜榜",
-        "src": "少数派",
-        "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-        "title_cov": 0.4,
-        "body_cov": 0.6
-      },
-      {
-        "hot": "习近平出席二十国集团领导人第二十一次峰会第二阶段会议",
-        "hot_src": "财联社电报",
-        "src": "澎湃·热闻",
-        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "title_cov": 0.783,
-        "body_cov": 0.957
-      },
-      {
-        "hot": "刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-        "hot_src": "36氪24小时热榜",
         "src": "爱范儿",
-        "title": "ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了",
-        "title_cov": 0.95,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
-        "hot_src": "36氪24小时热榜",
-        "src": "爱范儿",
-        "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+        "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "视频丨习近平出席二十国集团领导人第二十一次峰会",
-        "hot_src": "澎湃·热闻",
+        "hot": "哈尔滨冰雪大世界万人蹦迪嗨翻全场",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
+        "title_cov": 0.467,
+        "body_cov": 0.533
+      },
+      {
+        "hot": "民航局回应充电宝新规",
+        "hot_src": "微博热搜榜",
         "src": "澎湃·热闻",
-        "title": "详讯丨习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "title_cov": 0.95,
-        "body_cov": 0.95
+        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
+        "title_cov": 0.75,
+        "body_cov": 0.875
+      },
+      {
+        "hot": "网络辟谣标签",
+        "hot_src": "微博热搜榜",
+        "src": "中新网·社会",
+        "title": "西北网络辟谣联盟在西安启动",
+        "title_cov": 0.6,
+        "body_cov": 0.6
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 10,
-    "direct_failed": 30,
+    "direct_filled": 8,
+    "direct_failed": 32,
     "direct_pairs": [
       {
-        "hot": "财政部确定明年财政十大工作要点，将适当提高养老金",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "A股重要调整，明起实施",
+        "hot": "晚间公告丨12月11日这些公告有看头",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -151,27 +98,27 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "国家医保局：辅助生殖进医保一年多生30万个娃",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
         "hot": "《复仇者联盟5》预售破1.7亿，能否拉升全年电影市场｜乐言商业",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "晚间公告丨12月11日这些公告有看头",
+        "hot": "国家医保局：辅助生殖进医保一年多生30万个娃",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "中央经济工作会议简评：别等楼市大招了，2027年真正的“灰犀牛”已经浮出水面",
+        "hot": "豆包手机核心功能下线：AI想接管手机，为什么这么难？",
+        "src": "虎嗅",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "美的估值为何高于格力？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "为什么“宁波炒饭情侣”让这么多人感到不适？其实，比彩礼更重要的，是谋生权与财权",
+        "hot": "“彻底解决JEPA”意味着什么，世界模型迎来突破？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -179,13 +126,8 @@
         "hot": "骂谷爱凌=正确",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
-      },
-      {
-        "hot": "人民币，强得可怕",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 554
+  "analyzed": 580
 }
