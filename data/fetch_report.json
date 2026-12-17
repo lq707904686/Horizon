@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 580,
+  "item_count": 547,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 492,
-      "duration_sec": 143.4
+      "item_count": 465,
+      "duration_sec": 78.74
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 74,
-      "duration_sec": 9.32
+      "item_count": 71,
+      "duration_sec": 19.45
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 14,
-      "duration_sec": 1.04
+      "item_count": 11,
+      "duration_sec": 1.69
     },
     {
       "source": "YouTube",
@@ -31,103 +31,101 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 394,
-    "short_total": 517,
+    "hotlist_short": 374,
+    "short_total": 486,
     "filled_hotlist": 5,
-    "pool": 63,
-    "filled": 5,
+    "pool": 61,
+    "filled": 6,
     "pairs": [
       {
-        "hot": "网络辟谣沙龙第四季在西安举行",
+        "hot": "《广州风云》登陆CCTV-8首播",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "西北网络辟谣联盟在西安启动",
-        "title_cov": 0.385,
-        "body_cov": 0.846
+        "src": "澎湃·热闻",
+        "title": "90岁焦晃《广州风云》中再演乾隆，观众：和画上的好像啊！",
+        "title_cov": 0.429,
+        "body_cov": 0.857
       },
       {
-        "hot": "《复联5》口碑出炉",
+        "hot": "网传“甘肃定西5.8级地震”不实",
         "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "应急管理部、中国地震局发布甘肃会宁5.8级地震烈度图",
+        "title_cov": 0.5,
+        "body_cov": 0.625
+      },
+      {
+        "hot": "2030年全国算力或将吃掉8个三峡大坝",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
+        "title_cov": 0.714,
+        "body_cov": 0.714
+      },
+      {
+        "hot": "美股大型科技股盘前普涨，英伟达涨超4%",
+        "hot_src": "36氪最新文章",
+        "src": "财联社电报",
+        "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
+        "title_cov": 0.467,
+        "body_cov": 0.467
+      },
+      {
+        "hot": "刚刚，谷歌全新模型Gemini Titanium上线",
+        "hot_src": "36氪24小时热榜",
         "src": "爱范儿",
-        "title": "《复联 5》口碑出炉，看电影前你需要知道这些｜附影院指南",
+        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "title_cov": 0.444,
+        "body_cov": 0.667
+      },
+      {
+        "hot": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "hot_src": "36氪24小时热榜",
+        "src": "爱范儿",
+        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
         "title_cov": 1.0,
         "body_cov": 1.0
-      },
-      {
-        "hot": "哈尔滨冰雪大世界万人蹦迪嗨翻全场",
-        "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘”",
-        "title_cov": 0.467,
-        "body_cov": 0.533
-      },
-      {
-        "hot": "民航局回应充电宝新规",
-        "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "民航局回应“充电宝新国标”：考虑到存量等因素，会广泛听取意见，预留合理过渡期",
-        "title_cov": 0.75,
-        "body_cov": 0.875
-      },
-      {
-        "hot": "网络辟谣标签",
-        "hot_src": "微博热搜榜",
-        "src": "中新网·社会",
-        "title": "西北网络辟谣联盟在西安启动",
-        "title_cov": 0.6,
-        "body_cov": 0.6
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 8,
-    "direct_failed": 32,
+    "direct_filled": 6,
+    "direct_failed": 34,
     "direct_pairs": [
       {
-        "hot": "晚间公告丨12月11日这些公告有看头",
+        "hot": "48港元到2.5港元，椰子水第一股“打0.5折”",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "上海国际金融中心“十五五”规划出炉：离岸金融、全球资管中心建设提速",
+        "hot": "华为最新发文：昇腾发货量突破百万，未来五年有望十倍增长",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "《复仇者联盟5》预售破1.7亿，能否拉升全年电影市场｜乐言商业",
+        "hot": "中央部署明年化债，融资平台将按时出清",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "国家医保局：辅助生殖进医保一年多生30万个娃",
+        "hot": "黄仁勋：将对经营方式作出重大调整",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "豆包手机核心功能下线：AI想接管手机，为什么这么难？",
-        "src": "虎嗅",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "美的估值为何高于格力？",
+        "hot": "小米穿越逆境",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "“彻底解决JEPA”意味着什么，世界模型迎来突破？",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "骂谷爱凌=正确",
+        "hot": "南方周末的这个文章，说上几句",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 580
+  "analyzed": 547
 }
