@@ -4,25 +4,25 @@
   "successful": 4,
   "empty": 1,
   "failed": 0,
-  "item_count": 547,
+  "item_count": 538,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 465,
-      "duration_sec": 78.74
+      "item_count": 448,
+      "duration_sec": 88.51
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 71,
-      "duration_sec": 19.45
+      "item_count": 73,
+      "duration_sec": 9.56
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 11,
-      "duration_sec": 1.69
+      "item_count": 17,
+      "duration_sec": 1.02
     },
     {
       "source": "YouTube",
@@ -31,72 +31,66 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 374,
-    "short_total": 486,
-    "filled_hotlist": 5,
-    "pool": 61,
-    "filled": 6,
+    "hotlist_short": 349,
+    "short_total": 473,
+    "filled_hotlist": 4,
+    "pool": 65,
+    "filled": 4,
     "pairs": [
       {
-        "hot": "《广州风云》登陆CCTV-8首播",
+        "hot": "三张图读懂中央农村工作会议",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "90岁焦晃《广州风云》中再演乾隆，观众：和画上的好像啊！",
-        "title_cov": 0.429,
-        "body_cov": 0.857
+        "title": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示",
+        "title_cov": 0.583,
+        "body_cov": 0.583
       },
       {
-        "hot": "网传“甘肃定西5.8级地震”不实",
-        "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "应急管理部、中国地震局发布甘肃会宁5.8级地震烈度图",
-        "title_cov": 0.5,
-        "body_cov": 0.625
-      },
-      {
-        "hot": "2030年全国算力或将吃掉8个三峡大坝",
+        "hot": "我国又一重复使用火箭验证垂直起降",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
-        "title_cov": 0.714,
-        "body_cov": 0.714
+        "title": "智神星一号火箭垂直起降技术验证飞行试验成功，飞行高度5公里",
+        "title_cov": 0.333,
+        "body_cov": 0.6
       },
       {
-        "hot": "美股大型科技股盘前普涨，英伟达涨超4%",
-        "hot_src": "36氪最新文章",
-        "src": "财联社电报",
-        "title": "美股科技股涨幅扩大 英伟达涨超8% 纳指涨幅扩大至3%",
-        "title_cov": 0.467,
-        "body_cov": 0.467
-      },
-      {
-        "hot": "刚刚，谷歌全新模型Gemini Titanium上线",
-        "hot_src": "36氪24小时热榜",
-        "src": "爱范儿",
-        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
-        "title_cov": 0.444,
-        "body_cov": 0.667
-      },
-      {
-        "hot": "刚刚，Gemini 又发新模型，但这次不敢给你用",
-        "hot_src": "36氪24小时热榜",
-        "src": "爱范儿",
-        "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+        "hot": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+        "hot_src": "微信24h热文榜",
+        "src": "澎湃·热闻",
+        "title": "中央农村工作会议在京召开，习近平对做好“三农”工作作出重要指示",
         "title_cov": 1.0,
         "body_cov": 1.0
+      },
+      {
+        "hot": "梁杰财葬礼",
+        "hot_src": "微博热搜榜",
+        "src": "澎湃·热闻",
+        "title": "12岁与17岁的法律分野，难以认定的仇恨犯罪：梁杰财案拷问美国司法",
+        "title_cov": 0.5,
+        "body_cov": 0.5
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 6,
-    "direct_failed": 34,
+    "direct_filled": 10,
+    "direct_failed": 30,
     "direct_pairs": [
       {
         "hot": "48港元到2.5港元，椰子水第一股“打0.5折”",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "一文读懂消费税改革：为何改？怎么改？有何影响？",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "多方呵护资本市场，稳市部署转向制度化",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -106,17 +100,27 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "中央部署明年化债，融资平台将按时出清",
+        "hot": "晚间公告丨12月14日这些公告有看头",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "黄仁勋：将对经营方式作出重大调整",
+        "hot": "靠前发力保持明年经济平稳运行，国常会重磅部署",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "小米穿越逆境",
+        "hot": "无情的算法和傲慢的盒马",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "香港楼市为何一个月变天？",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "被杀的53岁站街女，养出了三个不孝女？",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
@@ -127,5 +131,5 @@
       }
     ]
   },
-  "analyzed": 547
+  "analyzed": 538
 }
