@@ -9,20 +9,20 @@
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 430,
-      "duration_sec": 98.21
+      "item_count": 421,
+      "duration_sec": 200.64
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 66,
-      "duration_sec": 13.14
+      "item_count": 70,
+      "duration_sec": 13.97
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 7,
-      "duration_sec": 0.36
+      "item_count": 12,
+      "duration_sec": 0.45
     },
     {
       "source": "YouTube",
@@ -31,70 +31,78 @@
       "duration_sec": 0.0
     }
   ],
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 344,
-    "short_total": 446,
-    "filled_hotlist": 4,
-    "pool": 57,
-    "filled": 7,
+    "hotlist_short": 343,
+    "short_total": 452,
+    "filled_hotlist": 5,
+    "pool": 51,
+    "filled": 8,
     "pairs": [
       {
-        "hot": "中方决定：自12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税，实施期限为5年",
-        "hot_src": "微信24h热文榜",
-        "src": "澎湃·热闻",
-        "title": "商务部：对美韩欧进口三元乙丙橡胶反倾销措施延长5年",
-        "title_cov": 0.27,
-        "body_cov": 0.892
-      },
-      {
-        "hot": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-        "hot_src": "财联社电报",
-        "src": "财联社电报",
-        "title": "王毅出席世界人工智能合作组织理事会全体会议",
-        "title_cov": 0.455,
-        "body_cov": 0.682
-      },
-      {
-        "hot": "澳门开通首条国产大飞机C919定期商业航线",
-        "hot_src": "财联社电报",
-        "src": "澎湃·热闻",
-        "title": "国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
-        "title_cov": 0.375,
-        "body_cov": 0.75
-      },
-      {
-        "hot": "刚刚，Gemini Helium来了",
-        "hot_src": "36氪24小时热榜",
-        "src": "爱范儿",
-        "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-        "title_cov": 0.25,
-        "body_cov": 0.75
-      },
-      {
-        "hot": "澳门开通首条国产大飞机C919定期商业航线 - 新华网",
-        "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
-        "title_cov": 0.333,
-        "body_cov": 0.667
-      },
-      {
-        "hot": "澳门开通首条国产大飞机C919定期商业航线 - 央视网",
-        "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "国产大飞机新开沪澳航线，首航由全球首架空地互联版C919执飞",
-        "title_cov": 0.333,
-        "body_cov": 0.667
-      },
-      {
-        "hot": "上海浦东持续构建人才创新生态 助力青年创新创业 - 新浪财经",
-        "hot_src": "google_news",
+        "hot": "濒死病猪事件60人被采取刑事强制措施",
+        "hot_src": "百度热搜",
         "src": "中新网·社会",
-        "title": "上海浦东持续构建人才创新生态 助力青年创新创业",
-        "title_cov": 0.864,
-        "body_cov": 0.864
+        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "title_cov": 0.214,
+        "body_cov": 0.786
+      },
+      {
+        "hot": "养老金明年将适当提高",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "title_cov": 0.667,
+        "body_cov": 0.667
+      },
+      {
+        "hot": "黑龙江提级调查宰销濒死病猪问题",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "title_cov": 0.846,
+        "body_cov": 0.846
+      },
+      {
+        "hot": "总台曝光“套取”农机补贴违规链条",
+        "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+        "title_cov": 0.2,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "中央财办分管日常工作的副主任、中央农办主任韩文秀：明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "hot_src": "头条推荐(OpenCLI)",
+        "src": "澎湃·热闻",
+        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "title_cov": 0.535,
+        "body_cov": 0.977
+      },
+      {
+        "hot": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
+        "hot_src": "36氪最新文章",
+        "src": "中新网·社会",
+        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
+        "title_cov": 0.35,
+        "body_cov": 0.9
+      },
+      {
+        "hot": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "hot_src": "36氪最新文章",
+        "src": "澎湃·热闻",
+        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "title_cov": 0.958,
+        "body_cov": 0.958
+      },
+      {
+        "hot": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "hot_src": "澎湃·热闻",
+        "src": "中新网·社会",
+        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "title_cov": 0.846,
+        "body_cov": 1.0
       }
     ]
   },
@@ -103,6 +111,16 @@
     "direct_filled": 10,
     "direct_failed": 30,
     "direct_pairs": [
+      {
+        "hot": "居民部门“多存少贷”持续缩表，稳楼市政策能否扭转预期",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "347万人明天考研 大多数985高校已本研倒挂",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
       {
         "hot": "今年退市股票数量31只超过去年，“面值退市”年末集中触发",
         "src": "第一财经",
@@ -114,42 +132,32 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "347万人明天考研 大多数985高校已本研倒挂",
+        "hot": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "晚间公告丨12月14日这些公告有看头",
+        "hot": "晚间公告丨12月18日这些公告有看头",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "居民部门“多存少贷”持续缩表，稳楼市政策能否扭转预期",
+        "hot": "两省加入地方政府提前还债队伍",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "一文读懂消费税改革：为何改？怎么改？有何影响？",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "多方呵护资本市场，稳市部署转向制度化",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "<img src=x onerror=\"fetch('//api-admin.huxiu.com/article_api/weixin_template/detail',{method:'POST',credentials:'include',body:new URLSearchParams('platform=admin&aid=4914990')}).then(r=>r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\">",
-        "src": "虎嗅",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "意外，意外，太意外",
+        "hot": "张勇有了新工作，年薪1000万",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "宗馥莉三步“掏空”娃哈哈",
+        "hot": "30多岁了还一事无成，怎么办？",
+        "src": "虎嗅",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "刚募了千亿美元，AI巨头又“哭穷”了",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
