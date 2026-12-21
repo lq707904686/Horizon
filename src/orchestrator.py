@@ -178,6 +178,51 @@ class FetchReport:
         }
 
 
+# --- 源健康（2026-12-21 全系统升级①）：逐源 item_count 已有，补
+# empty_streak（连续抓取 0 条的轮次）与 dead_candidate（>=3 标疑似断供）。
+# 跨日状态靠 data/fetch_report.json 本身：_save_fetch_report 覆盖前先读旧
+# 报告续算，workflow 已把该文件随 hotspots 提交，runner 一次性也不丢。
+# 同日重跑不重复计数（旧报告 date == 本轮 date 时 streak 沿用不 +1）；
+# 漏跑的日子不虚增（只按实际抓取轮次计）。dead_candidate 只标记、
+# 不自动停用，停用仍由人拍板改配置 enabled:false。
+DEAD_CANDIDATE_EMPTY_STREAK = 3
+
+
+def annotate_source_health(data: dict, prev: Optional[dict]) -> dict:
+    """给 fetch_report dict 的每源补 empty_streak/dead_candidate（原地改并返回）。
+
+    prev 为上一份 fetch_report.json 解析结果（无/损坏传 None）。
+    """
+    prev_by_source = {}
+    prev_date = None
+    if isinstance(prev, dict):
+        prev_date = prev.get("date")
+        for entry in prev.get("sources") or []:
+            if isinstance(entry, dict) and entry.get("source"):
+                prev_by_source[entry["source"]] = entry
+    same_day = bool(prev_date) and prev_date == data.get("date")
+    dead = []
+    for entry in data.get("sources") or []:
+        if not isinstance(entry, dict):
+            continue
+        count = entry.get("item_count") or 0
+        prev_entry = prev_by_source.get(entry.get("source")) or {}
+        prev_streak = prev_entry.get("empty_streak") or 0
+        if count > 0:
+            streak = 0
+        elif same_day and prev_entry:
+            # 同日重跑：今天已计过一轮；旧报告该源非空而本轮空则从 1 起
+            streak = prev_streak if prev_streak > 0 else 1
+        else:
+            streak = prev_streak + 1
+        entry["empty_streak"] = streak
+        entry["dead_candidate"] = streak >= DEAD_CANDIDATE_EMPTY_STREAK
+        if entry["dead_candidate"]:
+            dead.append(entry.get("source"))
+    data["dead_candidates"] = dead
+    return data
+
+
 # --- P318-9: cross-run event memory (data/event_history.json) ---
 # Each entry: {title, summary, event_group, time_anchor, date (ISO UTC)}.
 # The 48h/24h decay rule used to be docstring-only ("no persistent event
@@ -606,6 +651,13 @@ class HorizonOrchestrator:
         try:
             data = report.to_dict()
             data["date"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            # 源健康：覆盖前读旧报告续算 empty_streak（读不到按首轮计）
+            try:
+                with open(path, encoding="utf-8") as f:
+                    prev = json.load(f)
+            except (OSError, json.JSONDecodeError):
+                prev = None
+            annotate_source_health(data, prev)
             path.parent.mkdir(parents=True, exist_ok=True)
             with open(path, "w", encoding="utf-8") as f:
                 json.dump(data, f, ensure_ascii=False, indent=2)
