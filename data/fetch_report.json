@@ -1,136 +1,101 @@
 {
   "status": "success",
-  "attempted": 4,
-  "successful": 4,
-  "empty": 1,
+  "attempted": 3,
+  "successful": 3,
+  "empty": 0,
   "failed": 0,
-  "item_count": 503,
+  "item_count": 529,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 421,
-      "duration_sec": 200.64
+      "item_count": 451,
+      "duration_sec": 159.24,
+      "empty_streak": 0,
+      "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 70,
-      "duration_sec": 13.97
+      "item_count": 73,
+      "duration_sec": 11.12,
+      "empty_streak": 0,
+      "dead_candidate": false
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 12,
-      "duration_sec": 0.45
-    },
-    {
-      "source": "YouTube",
-      "status": "empty",
-      "item_count": 0,
-      "duration_sec": 0.0
+      "item_count": 5,
+      "duration_sec": 1.11,
+      "empty_streak": 0,
+      "dead_candidate": false
     }
   ],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
+  "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 343,
-    "short_total": 452,
-    "filled_hotlist": 5,
-    "pool": 51,
-    "filled": 8,
+    "hotlist_short": 345,
+    "short_total": 462,
+    "filled_hotlist": 4,
+    "pool": 67,
+    "filled": 6,
     "pairs": [
       {
-        "hot": "濒死病猪事件60人被采取刑事强制措施",
-        "hot_src": "百度热搜",
-        "src": "中新网·社会",
-        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "title_cov": 0.214,
-        "body_cov": 0.786
-      },
-      {
-        "hot": "养老金明年将适当提高",
+        "hot": "上海出租车司机称流水翻倍",
         "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "title_cov": 0.667,
-        "body_cov": 0.667
+        "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
+        "title_cov": 0.273,
+        "body_cov": 0.545
       },
       {
-        "hot": "黑龙江提级调查宰销濒死病猪问题",
+        "hot": "上海清退几万辆网约车？官方回应",
         "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "title_cov": 0.846,
-        "body_cov": 0.846
-      },
-      {
-        "hot": "总台曝光“套取”农机补贴违规链条",
-        "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+        "src": "澎湃·热闻",
+        "title": "上海虹桥枢纽乘客打车等待时间变长？管理方回应",
         "title_cov": 0.2,
         "body_cov": 0.5
       },
       {
-        "hot": "中央财办分管日常工作的副主任、中央农办主任韩文秀：明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "hot_src": "头条推荐(OpenCLI)",
+        "hot": "人民日报谈濒死猪肉事件",
+        "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "title_cov": 0.535,
-        "body_cov": 0.977
+        "title": "人民日报评哈尔滨宰销濒死猪肉事件：让“合格证”真合格才放行",
+        "title_cov": 0.778,
+        "body_cov": 0.778
       },
       {
-        "hot": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
-        "hot_src": "36氪最新文章",
-        "src": "中新网·社会",
-        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
-        "title_cov": 0.35,
-        "body_cov": 0.9
+        "hot": "OpenAI推出Voyager计划",
+        "hot_src": "头条热榜",
+        "src": "爱范儿",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "title_cov": 0.25,
+        "body_cov": 0.75
       },
       {
-        "hot": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "hot": "OpenAI高管否认GPT-6.3 Astra被“降智”",
         "hot_src": "36氪最新文章",
+        "src": "爱范儿",
+        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+        "title_cov": 0.25,
+        "body_cov": 0.5
+      },
+      {
+        "hot": "三问濒死病猪非法屠宰销售事件 - 北京日报",
+        "hot_src": "google_news",
         "src": "澎湃·热闻",
-        "title": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-        "title_cov": 0.958,
-        "body_cov": 0.958
-      },
-      {
-        "hot": "黑龙江省委、省政府对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "hot_src": "澎湃·热闻",
-        "src": "中新网·社会",
-        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
-        "title_cov": 0.846,
-        "body_cov": 1.0
+        "title": "新华社评哈尔滨宰销濒死病猪事件：织密从田间到餐桌的监管网络",
+        "title_cov": 0.267,
+        "body_cov": 0.467
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 10,
-    "direct_failed": 30,
+    "direct_filled": 9,
+    "direct_failed": 31,
     "direct_pairs": [
-      {
-        "hot": "居民部门“多存少贷”持续缩表，稳楼市政策能否扭转预期",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "347万人明天考研 大多数985高校已本研倒挂",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "今年退市股票数量31只超过去年，“面值退市”年末集中触发",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
       {
         "hot": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
         "src": "第一财经",
@@ -147,13 +112,28 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "张勇有了新工作，年薪1000万",
+        "hot": "壹快评丨民航拟出充电宝乘机新规，如何兼顾安全与权益？",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "电网，正在重新划分中国重卡的市场版图",
+        "src": "虎嗅",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "字节这步棋，赌大了",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
-        "hot": "30多岁了还一事无成，怎么办？",
-        "src": "虎嗅",
+        "hot": "第一性原理，是人生最大的捷径",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "被美国盯上的343台光刻机",
+        "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       },
       {
@@ -163,5 +143,5 @@
       }
     ]
   },
-  "analyzed": 503
+  "analyzed": 529
 }
