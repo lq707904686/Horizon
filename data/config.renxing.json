@@ -227,7 +227,8 @@
       },
       {
         "category": "热榜",
-        "enabled": true,
+        "enabled": false,
+        "_disabled_note": "2026-12-21 停用：疑断供（雷达源健康复盘），配置保留不删；恢复时改回 enabled:true 并删本字段",
         "name": "36氪24小时热榜",
         "profile": "renxing",
         "url": "https://www.sinrowa.com/36kr/hot-list",
@@ -295,7 +296,8 @@
       "profile": "renxing"
     },
     "youtube": {
-      "enabled": true,
+      "enabled": false,
+      "_disabled_note": "2026-12-21 停用：YouTube 关键词源疑断供（雷达源健康复盘），配置保留不删；恢复时改回 enabled:true 并删本字段",
       "queries": ["看职场", "带队伍", "做生意", "做销售", "去创业"],
       "max_results": 10,
       "api_key_env": "YOUTUBE_API_KEY",
