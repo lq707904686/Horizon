@@ -4,110 +4,92 @@
   "successful": 3,
   "empty": 0,
   "failed": 0,
-  "item_count": 529,
+  "item_count": 525,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 451,
-      "duration_sec": 159.24,
+      "item_count": 442,
+      "duration_sec": 98.29,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 73,
-      "duration_sec": 11.12,
+      "item_count": 72,
+      "duration_sec": 9.33,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 5,
-      "duration_sec": 1.11,
+      "item_count": 11,
+      "duration_sec": 1.29,
       "empty_streak": 0,
       "dead_candidate": false
     }
   ],
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 345,
-    "short_total": 462,
-    "filled_hotlist": 4,
-    "pool": 67,
-    "filled": 6,
+    "hotlist_short": 346,
+    "short_total": 457,
+    "filled_hotlist": 2,
+    "pool": 68,
+    "filled": 5,
     "pairs": [
       {
-        "hot": "上海出租车司机称流水翻倍",
-        "hot_src": "头条热榜",
+        "hot": "中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年，甘肃队被通报批评",
+        "hot_src": "微信24h热文榜",
         "src": "澎湃·热闻",
-        "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
-        "title_cov": 0.273,
-        "body_cov": 0.545
+        "title": "中国乒协：周雨比赛中两次摔拍并对裁判员出言不逊，被禁赛1年",
+        "title_cov": 0.786,
+        "body_cov": 0.929
       },
       {
-        "hot": "上海清退几万辆网约车？官方回应",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "上海虹桥枢纽乘客打车等待时间变长？管理方回应",
-        "title_cov": 0.2,
-        "body_cov": 0.5
-      },
-      {
-        "hot": "人民日报谈濒死猪肉事件",
-        "hot_src": "头条热榜",
-        "src": "澎湃·热闻",
-        "title": "人民日报评哈尔滨宰销濒死猪肉事件：让“合格证”真合格才放行",
-        "title_cov": 0.778,
-        "body_cov": 0.778
-      },
-      {
-        "hot": "OpenAI推出Voyager计划",
-        "hot_src": "头条热榜",
+        "hot": "Note18系列今晚7点见",
+        "hot_src": "微博热搜榜",
         "src": "爱范儿",
-        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-        "title_cov": 0.25,
-        "body_cov": 0.75
+        "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+        "title_cov": 0.286,
+        "body_cov": 0.571
       },
       {
-        "hot": "OpenAI高管否认GPT-6.3 Astra被“降智”",
+        "hot": "REDMI Note 18系列正式发布",
         "hot_src": "36氪最新文章",
         "src": "爱范儿",
-        "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-        "title_cov": 0.25,
-        "body_cov": 0.5
+        "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+        "title_cov": 0.429,
+        "body_cov": 0.857
       },
       {
-        "hot": "三问濒死病猪非法屠宰销售事件 - 北京日报",
+        "hot": "全国首个“Token自由岛”落地浙江黄龙岛，创业者上岛可获赠10亿Token - 21财经",
         "hot_src": "google_news",
-        "src": "澎湃·热闻",
-        "title": "新华社评哈尔滨宰销濒死病猪事件：织密从田间到餐桌的监管网络",
-        "title_cov": 0.267,
-        "body_cov": 0.467
+        "src": "爱范儿",
+        "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+        "title_cov": 0.318,
+        "body_cov": 0.591
+      },
+      {
+        "hot": "广西开展建筑农民工、环卫工人群体欠薪治理 - 中国新闻网",
+        "hot_src": "google_news",
+        "src": "中新网·社会",
+        "title": "广西开展建筑农民工、环卫工人群体欠薪治理",
+        "title_cov": 0.85,
+        "body_cov": 0.9
       }
     ]
   },
   "fulltext_fill_direct": {
-    "direct_candidates": 40,
-    "direct_filled": 9,
-    "direct_failed": 31,
+    "direct_candidates": 38,
+    "direct_filled": 5,
+    "direct_failed": 33,
     "direct_pairs": [
       {
-        "hot": "流动性收缩向全球传导，美股AI信仰遭遇加息现实",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "晚间公告丨12月18日这些公告有看头",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "两省加入地方政府提前还债队伍",
+        "hot": "税务总局：拟要求互联网财税软件企业报送涉税信息",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -117,31 +99,21 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "电网，正在重新划分中国重卡的市场版图",
-        "src": "虎嗅",
-        "host": "www.huxiu.com"
+        "hot": "全球央行加息节奏分化，2027资产配置转向",
+        "src": "第一财经",
+        "host": "www.yicai.com"
       },
       {
-        "hot": "字节这步棋，赌大了",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
+        "hot": "暴雪冻雨下的消费分化：蔬菜价格温和上涨，火锅与保暖服饰生意升温",
+        "src": "第一财经",
+        "host": "www.yicai.com"
       },
       {
-        "hot": "第一性原理，是人生最大的捷径",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "被美国盯上的343台光刻机",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "刚募了千亿美元，AI巨头又“哭穷”了",
+        "hot": "有人总结了一张帮尊界刹车洗地的大V黑榜",
         "src": "虎嗅网热文",
         "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 529
+  "analyzed": 525
 }
