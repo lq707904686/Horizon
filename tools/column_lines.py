@@ -10,7 +10,11 @@
   line_name(x)          → 「职场里的人性」等
   collection(x)         → 后台合集名（三处同名）；认不出线时原样返回
   newspic_collection(x) → 图片消息合集名（词表 newspic_collection；2026-11-29 12:03 用户定「看透职场·图/看透人心·图/人情冷暖·图」，留空才同 collection）
-  tag(x) / hot_tags(x)  → 第 2 位线标签 / 补位话题
+  tag(x) / hot_tags(x)  → 线标签（话题第 3 位）/ 补位话题
+  collection_tag(x)     → #<合集名>#（话题第 2 位，2026-12-22 深度分类，086 轮起）
+  subcollections(x)     → 二级子类列表 [{name,tag,scope,keywords}]（微信合集只有一级，子类靠话题标签承载）
+  subclass_tag(x, sub)  → 子类名/标签 → 子类话题标签（不属本线返回 ""）
+  classify_sub(x, text) → 按子类 keywords 命中判子类名（03 未填 subcollection 时兜底）
   is_new_round(n)       → 第 063 轮起 True
 本文件三仓字节一致（雷达 tools/、视频 scripts/ 各一份）；词表找不到时用内置兜底，保证门禁不因读文件失败而崩。
 """
@@ -172,6 +176,33 @@ def tag(x):
 def hot_tags(x):
     return list(_get(x, "hot_tags", []) or [])
 
+
+def collection_tag(x):
+    """话题第 2 位：#<合集名>#（文章/视频/贴图三处统一用不带·图的合集名，保证三处一致）。"""
+    c = collection(x)
+    return f"#{c}#" if c and line_id(x) else ""
+
+
+def subcollections(x):
+    return list(_get(x, "subcollections", []) or [])
+
+
+def subclass_tag(x, sub):
+    sub = (sub or "").strip().strip("#")
+    for s_ in subcollections(x):
+        if sub in (s_.get("name"), (s_.get("tag") or "").strip("#")):
+            return s_.get("tag", "")
+    return ""
+
+
+def classify_sub(x, text):
+    """按子类 keywords 命中数判子类名；全零返回第一个子类（不空转，装包留痕靠 03 显式填）。"""
+    subs = subcollections(x)
+    if not subs:
+        return ""
+    scored = [(sum((text or "").count(w) for w in s_.get("keywords", [])), -i, s_.get("name", ""))
+              for i, s_ in enumerate(subs)]
+    return max(scored)[2]
 
 def is_new_round(n):
     try:
