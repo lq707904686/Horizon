@@ -4,131 +4,126 @@
   "successful": 3,
   "empty": 0,
   "failed": 0,
-  "item_count": 544,
+  "item_count": 539,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 457,
-      "duration_sec": 227.21,
+      "item_count": 456,
+      "duration_sec": 228.48,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 73,
-      "duration_sec": 9.02,
+      "item_count": 71,
+      "duration_sec": 13.32,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 14,
-      "duration_sec": 1.02,
+      "item_count": 12,
+      "duration_sec": 1.18,
       "empty_streak": 0,
       "dead_candidate": false
     }
   ],
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 355,
-    "short_total": 480,
-    "filled_hotlist": 8,
-    "pool": 64,
+    "hotlist_short": 362,
+    "short_total": 482,
+    "filled_hotlist": 5,
+    "pool": 57,
     "filled": 8,
     "pairs": [
       {
-        "hot": "山西运城一厂区发生爆炸",
+        "hot": "货车高速起火 路过大学生协助扑救",
         "hot_src": "头条热榜",
         "src": "中新网·社会",
-        "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-        "title_cov": 0.9,
-        "body_cov": 0.9
+        "title": "高速上一辆运载新能源汽车的半挂货车轮胎起火，4名“00后”大学生教科书式救火：“喊我们一声爷们！”",
+        "title_cov": 0.385,
+        "body_cov": 0.462
       },
       {
-        "hot": "“陕北版孙小果”郭二娃被执行死刑",
+        "hot": "京冀首条跨省地铁周六通车",
         "hot_src": "头条热榜",
+        "src": "中新网·社会",
+        "title": "北京地铁22号线周六通车",
+        "title_cov": 0.364,
+        "body_cov": 0.818
+      },
+      {
+        "hot": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+        "hot_src": "微信24h热文榜",
         "src": "澎湃·热闻",
-        "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
-        "title_cov": 0.583,
+        "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+        "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "郭二娃被执行死刑",
+        "hot": "AI一天 人间一年",
         "hot_src": "微博热搜榜",
-        "src": "澎湃·热闻",
-        "title": "郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域",
-        "title_cov": 0.516,
-        "body_cov": 0.581
-      },
-      {
-        "hot": "马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "马拉多纳死亡案宣判：6名医护人员都有罪，最高被判10年",
-        "title_cov": 0.393,
-        "body_cov": 0.536
-      },
-      {
-        "hot": "如果让 AI 给你写一封 2026 年度总结信，它会说什么？",
-        "hot_src": "知乎热榜",
         "src": "爱范儿",
-        "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命",
-        "title_cov": 0.267,
-        "body_cov": 0.533
+        "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+        "title_cov": 0.2,
+        "body_cov": 0.6
       },
       {
-        "hot": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-        "hot_src": "财联社电报",
-        "src": "中新网·社会",
-        "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "hot": "如何评价孟加拉国官宣采购 20 架歼 -10？",
+        "hot_src": "知乎热榜",
+        "src": "澎湃·热闻",
+        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+        "title_cov": 0.615,
+        "body_cov": 0.615
       },
       {
-        "hot": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
-        "hot_src": "财联社电报",
-        "src": "中新网·社会",
-        "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
-        "title_cov": 1.0,
-        "body_cov": 1.0
+        "hot": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
+        "hot_src": "36氪最新文章",
+        "src": "爱范儿",
+        "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
+        "title_cov": 0.231,
+        "body_cov": 0.538
+      },
+      {
+        "hot": "山西新绛德鑫化工发生爆炸，曾多次被查出问题隐患",
+        "hot_src": "澎湃·热闻",
+        "src": "澎湃·热闻",
+        "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
+        "title_cov": 0.263,
+        "body_cov": 0.632
+      },
+      {
+        "hot": "持刀侵闯中国驻日使馆凶犯被判18个月监禁，缓刑4年",
+        "hot_src": "澎湃·热闻",
+        "src": "澎湃·热闻",
+        "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+        "title_cov": 0.444,
+        "body_cov": 0.833
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 7,
-    "direct_failed": 33,
+    "direct_filled": 5,
+    "direct_failed": 35,
     "direct_pairs": [
       {
-        "hot": "会稽山再换“啤酒”主帅，股价未续“四连板”疯狂，市场观望",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "税务总局：拟要求互联网财税软件企业报送涉税信息",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "暴雪冻雨下的消费分化：蔬菜价格温和上涨，火锅与保暖服饰生意升温",
+        "hot": "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
         "hot": "不接听税务机关来电，潘石屹妻子被税务催缴离岸信托个税",
+        "src": "第一财经",
+        "host": "www.yicai.com"
+      },
+      {
+        "hot": "会稽山再换“啤酒”主帅，股价未续“四连板”疯狂，市场观望",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -141,13 +136,8 @@
         "hot": "深度｜上海出租车公司的“失意十年”与转机",
         "src": "第一财经",
         "host": "www.yicai.com"
-      },
-      {
-        "hot": "俞浩敲开了刘强东的门",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 544
+  "analyzed": 539
 }

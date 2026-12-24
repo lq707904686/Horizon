@@ -4094,46 +4094,106 @@
           "selected": 0
         }
       }
+    },
+    {
+      "date": "2026-12-25",
+      "total_items": 15,
+      "candidate_pool_total": 539,
+      "max_score": 9.0,
+      "count_ge_7": 4,
+      "count_ge_5": 15,
+      "bands": {
+        "below_5": 0,
+        "5.0-5.9": 7,
+        "6.0-6.9": 4,
+        "7.0-7.9": 2,
+        "8.0+": 2
+      },
+      "funnel": {
+        "fetched": 539,
+        "analyzed": 539,
+        "ge_5": 15,
+        "ge_7": 4
+      },
+      "opening_types": {
+        "真实案例": 7,
+        "热点": 7,
+        "其他": 1
+      },
+      "per_source_unit": "条目数（简报内带分条目，按条目计）",
+      "per_source": {
+        "澎湃": 7,
+        "头条推荐(OpenCLI)": 2,
+        "第一财经": 2,
+        "Google News": 2,
+        "知乎热榜": 1,
+        "中新网": 1
+      },
+      "kept_source_shares": [
+        {
+          "source": "澎湃",
+          "count": 12,
+          "share": 1.0,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        }
+      ],
+      "source_quota_warn": [
+        "澎湃"
+      ],
+      "per_column": {
+        "看职场": {
+          "items": 5,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "带队伍": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做生意": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做销售": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "去创业": {
+          "items": 1,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "过日子": {
+          "items": 9,
+          "ge_7": 3,
+          "selected": 9
+        },
+        "其他": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        }
+      },
+      "per_line": {
+        "职场里的人性": {
+          "selected": 4
+        },
+        "生活里的人性": {
+          "selected": 7
+        },
+        "人情和过日子": {
+          "selected": 1
+        },
+        "其他": {
+          "selected": 0
+        }
+      }
     }
   ],
   "brief_runs": {
-    "2026-11-25": {
-      "log": [
-        {
-          "at": "2026-11-25T02:36:58",
-          "action": "first",
-          "new": {
-            "items": 15,
-            "ge7": 15,
-            "max": 9.0
-          },
-          "pub": null,
-          "published_source": "git:gh-pages（当天无已发布版）"
-        },
-        {
-          "at": "2026-11-25T17:17:48",
-          "action": "keep",
-          "new": {
-            "items": 15,
-            "ge7": 8,
-            "max": 8.0
-          },
-          "pub": {
-            "items": 15,
-            "ge7": 15,
-            "max": 9.0
-          },
-          "published_source": "git:gh-pages"
-        }
-      ],
-      "generations": 2,
-      "overwrites": 0,
-      "kept": 1,
-      "version": 1,
-      "final_ge7": 15,
-      "final_max": 9.0,
-      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
-    },
     "2026-11-26": {
       "log": [
         {
@@ -4830,6 +4890,28 @@
       "version": 1,
       "final_ge7": 8,
       "final_max": 8.5,
+      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
+    },
+    "2026-12-25": {
+      "log": [
+        {
+          "at": "2026-12-25T02:43:42",
+          "action": "first",
+          "new": {
+            "items": 15,
+            "ge7": 4,
+            "max": 9.0
+          },
+          "pub": null,
+          "published_source": "git:gh-pages（当天无已发布版）"
+        }
+      ],
+      "generations": 1,
+      "overwrites": 0,
+      "kept": 0,
+      "version": 1,
+      "final_ge7": 4,
+      "final_max": 9.0,
       "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
     }
   }
