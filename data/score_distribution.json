@@ -4191,46 +4191,131 @@
           "selected": 0
         }
       }
+    },
+    {
+      "date": "2026-12-26",
+      "total_items": 15,
+      "candidate_pool_total": 513,
+      "max_score": 9.0,
+      "count_ge_7": 10,
+      "count_ge_5": 15,
+      "bands": {
+        "below_5": 0,
+        "5.0-5.9": 0,
+        "6.0-6.9": 5,
+        "7.0-7.9": 7,
+        "8.0+": 3
+      },
+      "funnel": {
+        "fetched": 513,
+        "analyzed": 513,
+        "ge_5": 15,
+        "ge_7": 10
+      },
+      "opening_types": {
+        "真实案例": 7,
+        "热点": 6,
+        "反常识": 1,
+        "其他": 1
+      },
+      "per_source_unit": "条目数（简报内带分条目，按条目计）",
+      "per_source": {
+        "澎湃": 5,
+        "中新网": 4,
+        "虎嗅网热文": 1,
+        "爱范儿": 1,
+        "第一财经": 1,
+        "虎嗅": 1,
+        "头条热榜": 1,
+        "Google News": 1
+      },
+      "kept_source_shares": [
+        {
+          "source": "中新网",
+          "count": 11,
+          "share": 0.3929,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "澎湃",
+          "count": 8,
+          "share": 0.2857,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "爱范儿",
+          "count": 3,
+          "share": 0.1071,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "第一财经",
+          "count": 3,
+          "share": 0.1071,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        },
+        {
+          "source": "虎嗅网热文",
+          "count": 3,
+          "share": 0.1071,
+          "unit": "话题数（入选 hotspots 话题，按话题计）"
+        }
+      ],
+      "source_quota_warn": [],
+      "per_column": {
+        "看职场": {
+          "items": 4,
+          "ge_7": 2,
+          "selected": 5
+        },
+        "带队伍": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做生意": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        },
+        "做销售": {
+          "items": 1,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "去创业": {
+          "items": 1,
+          "ge_7": 1,
+          "selected": 3
+        },
+        "过日子": {
+          "items": 9,
+          "ge_7": 6,
+          "selected": 17
+        },
+        "其他": {
+          "items": 0,
+          "ge_7": 0,
+          "selected": 0
+        }
+      },
+      "per_line": {
+        "职场里的人性": {
+          "selected": 11
+        },
+        "生活里的人性": {
+          "selected": 17
+        },
+        "人情和过日子": {
+          "selected": 0
+        },
+        "其他": {
+          "selected": 0
+        }
+      }
     }
   ],
   "brief_runs": {
-    "2026-11-26": {
-      "log": [
-        {
-          "at": "2026-11-26T04:53:05",
-          "action": "first",
-          "new": {
-            "items": 15,
-            "ge7": 10,
-            "max": 8.5
-          },
-          "pub": null,
-          "published_source": "git:gh-pages（当天无已发布版）"
-        },
-        {
-          "at": "2026-11-26T16:19:33",
-          "action": "keep",
-          "new": {
-            "items": 15,
-            "ge7": 5,
-            "max": 7.5
-          },
-          "pub": {
-            "items": 15,
-            "ge7": 10,
-            "max": 8.5
-          },
-          "published_source": "git:gh-pages"
-        }
-      ],
-      "generations": 2,
-      "overwrites": 0,
-      "kept": 1,
-      "version": 1,
-      "final_ge7": 10,
-      "final_max": 8.5,
-      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
-    },
     "2026-11-27": {
       "log": [
         {
@@ -4911,6 +4996,28 @@
       "kept": 0,
       "version": 1,
       "final_ge7": 4,
+      "final_max": 9.0,
+      "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
+    },
+    "2026-12-26": {
+      "log": [
+        {
+          "at": "2026-12-26T02:32:45",
+          "action": "first",
+          "new": {
+            "items": 15,
+            "ge7": 10,
+            "max": 9.0
+          },
+          "pub": null,
+          "published_source": "git:gh-pages（当天无已发布版）"
+        }
+      ],
+      "generations": 1,
+      "overwrites": 0,
+      "kept": 0,
+      "version": 1,
+      "final_ge7": 10,
       "final_max": 9.0,
       "rule": "≥7.0 条数更少且最高分不更高 → 不覆盖"
     }

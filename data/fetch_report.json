@@ -4,113 +4,89 @@
   "successful": 3,
   "empty": 0,
   "failed": 0,
-  "item_count": 539,
+  "item_count": 513,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 456,
-      "duration_sec": 228.48,
+      "item_count": 426,
+      "duration_sec": 206.71,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 71,
-      "duration_sec": 13.32,
+      "item_count": 79,
+      "duration_sec": 8.67,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 12,
-      "duration_sec": 1.18,
+      "item_count": 8,
+      "duration_sec": 0.92,
       "empty_streak": 0,
       "dead_candidate": false
     }
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 362,
-    "short_total": 482,
-    "filled_hotlist": 5,
-    "pool": 57,
-    "filled": 8,
+    "hotlist_short": 328,
+    "short_total": 452,
+    "filled_hotlist": 3,
+    "pool": 61,
+    "filled": 5,
     "pairs": [
       {
-        "hot": "货车高速起火 路过大学生协助扑救",
+        "hot": "美国会通过芯片出口管制法案有何影响",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "人民锐评：美国的出口管制，中国的突破阶梯",
+        "title_cov": 0.25,
+        "body_cov": 0.625
+      },
+      {
+        "hot": "河南新野通报小学教师吃空饷",
         "hot_src": "头条热榜",
         "src": "中新网·社会",
-        "title": "高速上一辆运载新能源汽车的半挂货车轮胎起火，4名“00后”大学生教科书式救火：“喊我们一声爷们！”",
-        "title_cov": 0.385,
-        "body_cov": 0.462
+        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
+        "title_cov": 0.909,
+        "body_cov": 0.909
       },
       {
-        "hot": "京冀首条跨省地铁周六通车",
+        "hot": "柯洁谈AI焦虑",
         "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "柯洁发文谈AI时代的思考：围棋比赛未因AI的出现而变得更加精彩",
+        "title_cov": 0.5,
+        "body_cov": 0.75
+      },
+      {
+        "hot": "澎湃回声｜河南新野县通报公立小学在编教师“吃空饷”：全县专项排查整治，对孙某及相关责任人依法处置",
+        "hot_src": "澎湃·热闻",
         "src": "中新网·社会",
-        "title": "北京地铁22号线周六通车",
-        "title_cov": 0.364,
-        "body_cov": 0.818
-      },
-      {
-        "hot": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
-        "hot_src": "微信24h热文榜",
-        "src": "澎湃·热闻",
-        "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
-        "title_cov": 1.0,
-        "body_cov": 1.0
-      },
-      {
-        "hot": "AI一天 人间一年",
-        "hot_src": "微博热搜榜",
-        "src": "爱范儿",
-        "title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
-        "title_cov": 0.2,
-        "body_cov": 0.6
-      },
-      {
-        "hot": "如何评价孟加拉国官宣采购 20 架歼 -10？",
-        "hot_src": "知乎热榜",
-        "src": "澎湃·热闻",
-        "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
-        "title_cov": 0.615,
-        "body_cov": 0.615
-      },
-      {
-        "hot": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
-        "hot_src": "36氪最新文章",
-        "src": "爱范儿",
-        "title": "大疆用无人机给世界文化遗产「哈尼梯田」做了一个数字备份，想让它实现赛博永生",
-        "title_cov": 0.231,
-        "body_cov": 0.538
-      },
-      {
-        "hot": "山西新绛德鑫化工发生爆炸，曾多次被查出问题隐患",
-        "hot_src": "澎湃·热闻",
-        "src": "澎湃·热闻",
-        "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产",
-        "title_cov": 0.263,
-        "body_cov": 0.632
-      },
-      {
-        "hot": "持刀侵闯中国驻日使馆凶犯被判18个月监禁，缓刑4年",
-        "hot_src": "澎湃·热闻",
-        "src": "澎湃·热闻",
-        "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
-        "title_cov": 0.444,
+        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
+        "title_cov": 0.278,
         "body_cov": 0.833
+      },
+      {
+        "hot": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI - 爱范儿",
+        "hot_src": "google_news",
+        "src": "爱范儿",
+        "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+        "title_cov": 0.895,
+        "body_cov": 0.895
       }
     ]
   },
   "fulltext_fill_direct": {
     "direct_candidates": 40,
-    "direct_filled": 5,
-    "direct_failed": 35,
+    "direct_filled": 6,
+    "direct_failed": 34,
     "direct_pairs": [
       {
         "hot": "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？",
@@ -118,26 +94,31 @@
         "host": "www.yicai.com"
       },
       {
-        "hot": "不接听税务机关来电，潘石屹妻子被税务催缴离岸信托个税",
+        "hot": "独家｜宏胜多部门降薪，娃哈哈新的董事会已在筹备",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "会稽山再换“啤酒”主帅，股价未续“四连板”疯狂，市场观望",
+        "hot": "1.5万亿医保个账入局商保：可买哪些产品、有无支付上限",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
       {
-        "hot": "袁冰妍被判赔超2500万元，影视剧换掉一位女主角有多贵？",
-        "src": "第一财经",
-        "host": "www.yicai.com"
+        "hot": "上海最大的贸易伙伴，换人了",
+        "src": "虎嗅",
+        "host": "www.huxiu.com"
       },
       {
-        "hot": "深度｜上海出租车公司的“失意十年”与转机",
-        "src": "第一财经",
-        "host": "www.yicai.com"
+        "hot": "少卖了500万辆，2026车市的“痛苦之王”",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
+      },
+      {
+        "hot": "聊聊最近突然爆火的“大睡理论”",
+        "src": "虎嗅网热文",
+        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 539
+  "analyzed": 513
 }
