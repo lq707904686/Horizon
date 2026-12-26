@@ -4,21 +4,21 @@
   "successful": 3,
   "empty": 0,
   "failed": 0,
-  "item_count": 513,
+  "item_count": 507,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 426,
-      "duration_sec": 206.71,
+      "item_count": 429,
+      "duration_sec": 232.99,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 79,
-      "duration_sec": 8.67,
+      "item_count": 70,
+      "duration_sec": 11.43,
       "empty_streak": 0,
       "dead_candidate": false
     },
@@ -26,70 +26,70 @@
       "source": "Bilibili",
       "status": "success",
       "item_count": 8,
-      "duration_sec": 0.92,
+      "duration_sec": 1.21,
       "empty_streak": 0,
       "dead_candidate": false
     }
   ],
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 328,
-    "short_total": 452,
-    "filled_hotlist": 3,
-    "pool": 61,
+    "hotlist_short": 345,
+    "short_total": 455,
+    "filled_hotlist": 4,
+    "pool": 51,
     "filled": 5,
     "pairs": [
       {
-        "hot": "美国会通过芯片出口管制法案有何影响",
-        "hot_src": "头条热榜",
+        "hot": "关于元旦春节，中央纪委发文！",
+        "hot_src": "微信24h热文榜",
         "src": "澎湃·热闻",
-        "title": "人民锐评：美国的出口管制，中国的突破阶梯",
-        "title_cov": 0.25,
-        "body_cov": 0.625
+        "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
+        "title_cov": 0.4,
+        "body_cov": 0.7
       },
       {
-        "hot": "河南新野通报小学教师吃空饷",
-        "hot_src": "头条热榜",
-        "src": "中新网·社会",
-        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
-        "title_cov": 0.909,
-        "body_cov": 0.909
-      },
-      {
-        "hot": "柯洁谈AI焦虑",
-        "hot_src": "头条热榜",
+        "hot": "《四时令》回归祖国",
+        "hot_src": "微信24h热文榜",
         "src": "澎湃·热闻",
-        "title": "柯洁发文谈AI时代的思考：围棋比赛未因AI的出现而变得更加精彩",
-        "title_cov": 0.5,
-        "body_cov": 0.75
+        "title": "流失80载国宝终合璧，子弹库帛书《四时令》回归祖国",
+        "title_cov": 1.0,
+        "body_cov": 1.0
       },
       {
-        "hot": "澎湃回声｜河南新野县通报公立小学在编教师“吃空饷”：全县专项排查整治，对孙某及相关责任人依法处置",
-        "hot_src": "澎湃·热闻",
+        "hot": "中纪委印发通知",
+        "hot_src": "微信24h热文榜",
+        "src": "澎湃·热闻",
+        "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "智利北部发生5.5级地震",
+        "hot_src": "财联社电报",
         "src": "中新网·社会",
-        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
-        "title_cov": 0.278,
-        "body_cov": 0.833
+        "title": "四川泸县发生4.5级地震 暂无人员伤亡",
+        "title_cov": 0.375,
+        "body_cov": 0.5
       },
       {
-        "hot": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI - 爱范儿",
+        "hot": "佳节临近推动年宵花市场消费升温 - 中国青年网",
         "hot_src": "google_news",
-        "src": "爱范儿",
-        "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
-        "title_cov": 0.895,
-        "body_cov": 0.895
+        "src": "中新网·社会",
+        "title": "佳节临近推动年宵花市场消费升温 企业赶制“国风”花卉出海订单忙",
+        "title_cov": 0.824,
+        "body_cov": 0.824
       }
     ]
   },
   "fulltext_fill_direct": {
-    "direct_candidates": 40,
-    "direct_filled": 6,
-    "direct_failed": 34,
+    "direct_candidates": 37,
+    "direct_filled": 2,
+    "direct_failed": 35,
     "direct_pairs": [
       {
-        "hot": "2亿元卖掉年收入9亿元的中国业务，燕麦奶网红Oatly为何放手？",
+        "hot": "财政部：明年优化“国补”支持范围和补贴标准",
         "src": "第一财经",
         "host": "www.yicai.com"
       },
@@ -97,28 +97,8 @@
         "hot": "独家｜宏胜多部门降薪，娃哈哈新的董事会已在筹备",
         "src": "第一财经",
         "host": "www.yicai.com"
-      },
-      {
-        "hot": "1.5万亿医保个账入局商保：可买哪些产品、有无支付上限",
-        "src": "第一财经",
-        "host": "www.yicai.com"
-      },
-      {
-        "hot": "上海最大的贸易伙伴，换人了",
-        "src": "虎嗅",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "少卖了500万辆，2026车市的“痛苦之王”",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
-      },
-      {
-        "hot": "聊聊最近突然爆火的“大睡理论”",
-        "src": "虎嗅网热文",
-        "host": "www.huxiu.com"
       }
     ]
   },
-  "analyzed": 513
+  "analyzed": 506
 }
