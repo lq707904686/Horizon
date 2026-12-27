@@ -259,6 +259,30 @@
         "content_extractor": "trafilatura"
       },
       {
+        "category": "社会",
+        "enabled": true,
+        "name": "人民网·社会·法治",
+        "profile": "renxing",
+        "url": "https://www.sinrowa.com/people/society?limit=20",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "category": "社会",
+        "enabled": true,
+        "name": "新华网·新华社新闻",
+        "profile": "renxing",
+        "url": "https://www.sinrowa.com/news/xhsxw?limit=20",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "category": "社会",
+        "enabled": true,
+        "name": "央视新闻",
+        "profile": "renxing",
+        "url": "https://www.sinrowa.com/cctv/news?limit=20",
+        "content_extractor": "trafilatura"
+      },
+      {
         "category": "视频",
         "enabled": false,
         "name": "YouTube·躺平叔",
