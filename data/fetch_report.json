@@ -4,101 +4,224 @@
   "successful": 3,
   "empty": 0,
   "failed": 0,
-  "item_count": 507,
+  "item_count": 546,
   "sources": [
     {
       "source": "RSS Feeds",
       "status": "success",
-      "item_count": 429,
-      "duration_sec": 232.99,
+      "item_count": 457,
+      "duration_sec": 205.26,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Google News",
       "status": "success",
-      "item_count": 70,
-      "duration_sec": 11.43,
+      "item_count": 76,
+      "duration_sec": 12.48,
       "empty_streak": 0,
       "dead_candidate": false
     },
     {
       "source": "Bilibili",
       "status": "success",
-      "item_count": 8,
-      "duration_sec": 1.21,
+      "item_count": 13,
+      "duration_sec": 0.42,
       "empty_streak": 0,
       "dead_candidate": false
     }
   ],
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "dead_candidates": [],
   "fulltext_fill": {
     "version": "fulltext-fill-v1",
-    "hotlist_short": 345,
-    "short_total": 455,
-    "filled_hotlist": 4,
-    "pool": 51,
-    "filled": 5,
+    "hotlist_short": 329,
+    "short_total": 466,
+    "filled_hotlist": 13,
+    "pool": 80,
+    "filled": 21,
     "pairs": [
       {
-        "hot": "关于元旦春节，中央纪委发文！",
-        "hot_src": "微信24h热文榜",
-        "src": "澎湃·热闻",
-        "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
-        "title_cov": 0.4,
-        "body_cov": 0.7
+        "hot": "美军大批空中加油机调往佛罗里达",
+        "hot_src": "头条热榜",
+        "src": "新华网·新华社新闻",
+        "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机",
+        "title_cov": 0.286,
+        "body_cov": 0.786
       },
       {
-        "hot": "《四时令》回归祖国",
-        "hot_src": "微信24h热文榜",
+        "hot": "美国会对古巴复刻委内瑞拉模式吗",
+        "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "流失80载国宝终合璧，子弹库帛书《四时令》回归祖国",
+        "title": "圆桌｜古巴国家主席誓言不会投降，“委内瑞拉模式”在古巴行得通吗？",
+        "title_cov": 0.429,
+        "body_cov": 0.571
+      },
+      {
+        "hot": "江西省委原常委任珠峰被查",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "江西省委原常委、原常务副省长任珠峰被查",
+        "title_cov": 0.909,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "央视起底“不怕查”的物流园",
+        "hot_src": "头条热榜",
+        "src": "澎湃·热闻",
+        "title": "央视起底“不怕查”的物流园：检查前有人通风报信，商户停工清扫迎检",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "中纪委印发通知",
-        "hot_src": "微信24h热文榜",
+        "hot": "古巴国家主席：不会投降",
+        "hot_src": "头条热榜",
         "src": "澎湃·热闻",
-        "title": "做好元旦春节期间正风肃纪工作，中纪委印发通知",
+        "title": "圆桌｜古巴国家主席誓言不会投降，“委内瑞拉模式”在古巴行得通吗？",
         "title_cov": 1.0,
         "body_cov": 1.0
       },
       {
-        "hot": "智利北部发生5.5级地震",
+        "hot": "美国或对古巴进行特种突袭",
+        "hot_src": "微博热搜榜",
+        "src": "新华网·新华社新闻",
+        "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机",
+        "title_cov": 0.2,
+        "body_cov": 0.6
+      },
+      {
+        "hot": "明起上海⇌北京更快了，京沪高铁一站直达",
+        "hot_src": "36氪最新文章",
+        "src": "澎湃·热闻",
+        "title": "明起上海至北京更快了！京沪高铁一站直达，全程4小时08分",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "尼日利亚发生踩踏事故 已致12人死亡",
+        "hot_src": "财联社电报",
+        "src": "新华网·新华社新闻",
+        "title": "喀麦隆首都发生踩踏事件致21死31伤",
+        "title_cov": 0.308,
+        "body_cov": 0.538
+      },
+      {
+        "hot": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+        "hot_src": "财联社电报",
+        "src": "新华网·新华社新闻",
+        "title": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "喀麦隆首都发生踩踏事件致21死31伤",
+        "hot_src": "财联社电报",
+        "src": "新华网·新华社新闻",
+        "title": "喀麦隆首都发生踩踏事件致21死31伤",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击",
+        "hot_src": "财联社电报",
+        "src": "新华网·新华社新闻",
+        "title": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "湖南平江成立联合调查组 整改酒厂废水肆意外排问题",
+        "hot_src": "财联社电报",
+        "src": "央视新闻",
+        "title": "总台报道有反馈丨湖南平江成立联合调查组 整改酒厂废水肆意外排问题",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
         "hot_src": "财联社电报",
         "src": "中新网·社会",
-        "title": "四川泸县发生4.5级地震 暂无人员伤亡",
-        "title_cov": 0.375,
-        "body_cov": 0.5
+        "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+        "title_cov": 1.0,
+        "body_cov": 1.0
       },
       {
-        "hot": "佳节临近推动年宵花市场消费升温 - 中国青年网",
-        "hot_src": "google_news",
+        "hot": "沙特主导联军称胡塞武装袭击吉达一变电站",
+        "hot_src": "财联社电报",
+        "src": "新华网·新华社新闻",
+        "title": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击",
+        "title_cov": 0.778,
+        "body_cov": 0.778
+      },
+      {
+        "hot": "江西省委原常委任珠峰接受审查调查",
+        "hot_src": "人民网·社会·法治",
+        "src": "澎湃·热闻",
+        "title": "江西省委原常委、原常务副省长任珠峰被查",
+        "title_cov": 0.533,
+        "body_cov": 0.8
+      },
+      {
+        "hot": "新华社消息丨商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+        "hot_src": "新华网·新华社新闻",
+        "src": "澎湃·热闻",
+        "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
+        "title_cov": 0.615,
+        "body_cov": 0.692
+      },
+      {
+        "hot": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+        "hot_src": "新华网·新华社新闻",
+        "src": "澎湃·热闻",
+        "title": "商务部：对美两起贸易壁垒调查结论将适时公布",
+        "title_cov": 0.8,
+        "body_cov": 0.9
+      },
+      {
+        "hot": "楼道堆物屡禁不止 该如何治理？",
+        "hot_src": "央视新闻",
         "src": "中新网·社会",
-        "title": "佳节临近推动年宵花市场消费升温 企业赶制“国风”花卉出海订单忙",
-        "title_cov": 0.824,
-        "body_cov": 0.824
+        "title": "楼道堆物屡禁不止 该如何治理？",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "总台报道有反馈丨海南省严查海口市南北通物流园违规生产弄虚作假问题",
+        "hot_src": "央视新闻",
+        "src": "中新网·社会",
+        "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+        "title_cov": 0.733,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "研究发现海龟可将体内微塑料传递给后代",
+        "hot_src": "央视新闻",
+        "src": "新华网·新华社新闻",
+        "title": "研究发现海龟可将体内微塑料传递给后代",
+        "title_cov": 1.0,
+        "body_cov": 1.0
+      },
+      {
+        "hot": "江西省委原常委任珠峰接受审查调查",
+        "hot_src": "央视新闻",
+        "src": "澎湃·热闻",
+        "title": "江西省委原常委、原常务副省长任珠峰被查",
+        "title_cov": 0.533,
+        "body_cov": 0.8
       }
     ]
   },
   "fulltext_fill_direct": {
-    "direct_candidates": 37,
-    "direct_filled": 2,
-    "direct_failed": 35,
+    "direct_candidates": 40,
+    "direct_filled": 1,
+    "direct_failed": 39,
     "direct_pairs": [
       {
         "hot": "财政部：明年优化“国补”支持范围和补贴标准",
         "src": "第一财经",
         "host": "www.yicai.com"
-      },
-      {
-        "hot": "独家｜宏胜多部门降薪，娃哈哈新的董事会已在筹备",
-        "src": "第一财经",
-        "host": "www.yicai.com"
       }
     ]
   },
-  "analyzed": 506
+  "analyzed": 546
 }
