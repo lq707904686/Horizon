@@ -567,6 +567,9 @@ def filter_topics(scored):
     event_group, rumor_stance}（P317 新增的 6 个键：旧简报无对应行时为
     null；rumor_stance 只在被封顶时为 "传闻/待核实"，其余为 null）。
     P319-1 再加 opening_type（旧简报无对应行时为 null）。
+    2026-12-29 低推荐方案 D 项再加 source_count / sources / dual_source：
+    按 event_group 跨条目统计 distinct 来源数（口径见下方 event_sources
+    注释），供 human_weight 双源/一手门判 longform_ok；不改分数。
     video_score 为 None 表示 radar run 未输出，由助理按 rubric 补评。
     video_feasibility 为 None 表示该条未复核（旧简报无此字段 / 分析
     失败）；有值时为 可视化可行 / 部分可行 / 不可行，原因见
@@ -587,6 +590,20 @@ def filter_topics(scored):
                   if s is not None and t]
     if not with_score:
         return None, None, stats  # 调用方回退旧行为
+
+    # ★ 2026-12-29 低推荐方案 D 项（用户拍板五项全执行）：长文只做双源/
+    # 一手题，单源只进视频号。双源口径：同一 event_group 跨条目统计
+    # distinct 来源（source 名去空白后去重），>=2 即 dual_source。
+    # 跨条目含未过 7.0 线、未入选的条目——第二源过不过线与事实是否
+    # 双源无关；同源多条、同条目多话题只算 1 个来源。event_group 为空
+    # 的题无从判双源，按单源计（source_count=1，source 也空时为 0）。
+    # 不做标题相似匹配（D 项已接受长文池变窄的代价）。
+    event_sources = {}
+    for _s, _v, _c, _src, _u, _cap, _f, _fr, _t, _e in scored:
+        _eg = (_e or {}).get("event_group")
+        _src = (_src or "").strip() if isinstance(_src, str) else _src
+        if _eg and _src:
+            event_sources.setdefault(_eg, set()).add(_src)
 
     tiers = sorted({s for s, *_ in with_score}, reverse=True)
     line = MIN_SCORE
@@ -629,6 +646,12 @@ def filter_topics(scored):
             continue
         seen.add(_norm(topic))
         topics.append(topic)
+        _eg = extra.get("event_group")
+        if _eg:
+            _sources = sorted(event_sources.get(_eg, ()))
+        else:
+            _sources = [source.strip()] if isinstance(source, str) and source.strip() else (
+                [source] if source else [])
         sets.append({
             "topic": topic,
             "score": score,
@@ -648,6 +671,10 @@ def filter_topics(scored):
             "dimension_scores": extra.get("dimension_scores"),
             "evidence_level": extra.get("evidence_level"),
             "event_group": extra.get("event_group"),
+            # 2026-12-29 D 项：双源判定三字段（口径见 event_sources 注释）。
+            "source_count": len(_sources),
+            "sources": _sources,
+            "dual_source": len(_sources) >= 2,
             # P319-1：开头类型进 sets（旧简报无对应行时为 null）——66.1%
             # 开头规律从此可度量；分类本身只透传模型输出，不二次判断。
             "opening_type": extra.get("opening_type"),
@@ -830,6 +857,8 @@ def main():
             "已按条目分数硬过滤 (低于 min_score 的条目不进), 使用前请人工过一遍: "
             "只选用与人性（三条线）主题真实相关的话题, 不硬蹭无关热点。"
             "Set 规则：同一话题的文章+视频构成一个 Set；文章线按 score 挑，"
+            "且只挑 longform_ok=true 的双源/一手题（2026-12-29 D 项：单源/"
+            "无 source_url 题 longform_ok=false、只进视频号）；"
             "视频线只拍 video_score >= 7 的话题；video_score 为 null 表示"
             " radar run 未输出，由助理按 rubric 补评后再定拍不拍。"
             "video_feasibility 为 null 表示未复核；“不可行”表示文章没有"
@@ -915,7 +944,8 @@ def main():
         print(f"警告: IP 契合计算失败 ({_exc})，hotspots 分数与过滤不受影响", file=sys.stderr)
 
     # ★ 人/处境/两难 加权进主分 + 视频专用标记（2026-11-29 人性化改造，用户「就是这个味，按这个改流水线」）：
-    #   7.0 硬过滤之后才加（≤+0.5，score_model 保留模型原分），纯政策/关税/财报/行业数据题标 longform_ok=false。
+    #   7.0 硬过滤之后才加（≤+0.5，score_model 保留模型原分），纯政策/关税/财报/行业数据题标 longform_ok=false；
+    #   2026-12-29 D 项再加双源/一手门：单源/无 source_url 题同样标 longform_ok=false（只进视频号，不改分）。
     #   必须在 radar_v4 打标之后（读 topic_type）；HORIZON_HUMAN_WEIGHT=off 可关；失败只告警、分数保持原样。
     try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
