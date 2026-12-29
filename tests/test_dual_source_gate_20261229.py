@@ -77,3 +77,25 @@ def test_filter_then_annotate_longform_gate():
         assert s["longform_ok"] is False
         assert s["form_hint"] == "视频专用（单源/无source_url）"
     assert by_topic["双源题"]["score_model"] == 8.0   # 原分口径不动
+
+
+def test_source_urls_retained_across_entries():
+    """2026-12-29 八项 A 路：同事件多源链接全保留（含未过线条目），去重保序。"""
+    scored = [
+        _entry(8.0, "澎湃", "话题甲", event_group="evt:1", url="https://e.com/a"),
+        _entry(6.0, "中新网", "陪跑题", event_group="evt:1", url="https://e.com/b"),
+        _entry(6.5, "澎湃", "同源第二条", event_group="evt:1", url="https://e.com/a2"),
+        _entry(6.5, "澎湃", "重复链接", event_group="evt:1", url="https://e.com/a"),
+        _entry(7.5, "虎嗅", "单源题", url="https://e.com/c"),
+        _entry(7.5, "虎嗅", "无链题", url=None),
+    ]
+    _topics, sets, _stats = make_hotspots.filter_topics(scored)
+    by_topic = {s["topic"]: s for s in sets}
+    a = by_topic["话题甲"]
+    assert a["source_urls"] == ["https://e.com/a", "https://e.com/b", "https://e.com/a2"]
+    assert a["source_links"] == [{"source": "澎湃", "url": "https://e.com/a"},
+                                 {"source": "中新网", "url": "https://e.com/b"},
+                                 {"source": "澎湃", "url": "https://e.com/a2"}]
+    assert a["dual_source"] is True and a["source_count"] == 2  # 同源多链不虚增源数
+    assert by_topic["单源题"]["source_urls"] == ["https://e.com/c"]
+    assert by_topic["无链题"]["source_urls"] == []

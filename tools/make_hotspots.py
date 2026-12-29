@@ -570,6 +570,9 @@ def filter_topics(scored):
     2026-12-29 低推荐方案 D 项再加 source_count / sources / dual_source：
     按 event_group 跨条目统计 distinct 来源数（口径见下方 event_sources
     注释），供 human_weight 双源/一手门判 longform_ok；不改分数。
+    2026-12-29 八项 A 路再加 source_urls / source_links：同事件多源链接
+    全保留（跨条目含未过线条目，去重保序），供选题后人工补源直接开第二源
+    原文核对；dual_source 口径不变（仍按 distinct 来源名计）。
     video_score 为 None 表示 radar run 未输出，由助理按 rubric 补评。
     video_feasibility 为 None 表示该条未复核（旧简报无此字段 / 分析
     失败）；有值时为 可视化可行 / 部分可行 / 不可行，原因见
@@ -599,11 +602,20 @@ def filter_topics(scored):
     # 的题无从判双源，按单源计（source_count=1，source 也空时为 0）。
     # 不做标题相似匹配（D 项已接受长文池变窄的代价）。
     event_sources = {}
+    # ★ 2026-12-29 八项 A 路：同事件多源链接保留。event_source_links[eg] 为
+    # [{"source": 来源名, "url": 原文链接}]，跨条目（含未过线）按 url 去重保序；
+    # 无链接条目不进链接表（来源名统计照旧）。供人工补源开第二源核对。
+    event_source_links = {}
     for _s, _v, _c, _src, _u, _cap, _f, _fr, _t, _e in scored:
         _eg = (_e or {}).get("event_group")
         _src = (_src or "").strip() if isinstance(_src, str) else _src
         if _eg and _src:
             event_sources.setdefault(_eg, set()).add(_src)
+        _url = (_u or "").strip() if isinstance(_u, str) else _u
+        if _eg and _url:
+            _links = event_source_links.setdefault(_eg, [])
+            if _url not in {x["url"] for x in _links}:
+                _links.append({"source": _src or None, "url": _url})
 
     tiers = sorted({s for s, *_ in with_score}, reverse=True)
     line = MIN_SCORE
@@ -649,9 +661,11 @@ def filter_topics(scored):
         _eg = extra.get("event_group")
         if _eg:
             _sources = sorted(event_sources.get(_eg, ()))
+            _links = list(event_source_links.get(_eg, ()))
         else:
             _sources = [source.strip()] if isinstance(source, str) and source.strip() else (
                 [source] if source else [])
+            _links = [{"source": source, "url": url}] if url else []
         sets.append({
             "topic": topic,
             "score": score,
@@ -675,6 +689,9 @@ def filter_topics(scored):
             "source_count": len(_sources),
             "sources": _sources,
             "dual_source": len(_sources) >= 2,
+            # 2026-12-29 八项 A 路：同事件多源链接全保留（人工补源用）。
+            "source_urls": [x["url"] for x in _links],
+            "source_links": _links,
             # P319-1：开头类型进 sets（旧简报无对应行时为 null）——66.1%
             # 开头规律从此可度量；分类本身只透传模型输出，不二次判断。
             "opening_type": extra.get("opening_type"),
